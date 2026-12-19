@@ -11,7 +11,7 @@
 
 The Ranch is unlocked at day 500 and is accessible through the [[World Map]].
 
-Here you can walk around, pick one of 10 starter available pets, Buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with that pet.
+Here you can walk around, pick one of 10 starter available pets, buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with your unlocked pets.
 
 ==NPCs==
 
@@ -23,7 +23,7 @@ Here you can walk around, pick one of 10 starter available pets, Buy additional 
 
 ===Reek===
 
-Reek the Farmer {{Icon|Farmer_Npc.png}} is the only NPC currently available in the Ranch. Currently, he is a dialogue only npc with 5 lines of dialogue that activate one after the other when interacting with him. Note the following lines of dialogue only trigger once you've chosen a pet:
+Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available in the Ranch. Currently, he is a dialogue only NPC with 5 lines of dialogue that activate one after the other when interacting with him. Note the following lines of dialogue only trigger once you've chosen a pet:
 
 {|class="wikitable"
 
@@ -53,7 +53,7 @@ Reek the Farmer {{Icon|Farmer_Npc.png}} is the only NPC currently available in t
 
 The '''Manifest''' is a cartwheel next to Reek {{Icon|Farmer_Npc.png}}. Interacting with it opens the '''Manifest''' menu, which allows you obtain Hay by sending resources to different locations. Currently, the only available location is the '''Graveyard''' which requires shipments of Fossils {{Icon|Fossil_Resource.png}}.
 
-The first '''Graveyard''' shipment costs 10000 Fossils {{Icon|Fossil_Resource.png}}, with every subsequent shipment costing 10 times as much as the previous. Each shipment rewards you with 1 Hay.
+The first '''Graveyard''' shipment costs 10.00K Fossils {{Icon|Fossil_Resource.png}}, with every subsequent shipment costing 10 times as much as the previous. Each shipment rewards you with 1 Hay.
 
 Note that more manifest locations are planned in the future, as more pets come out.
 
@@ -70,7 +70,7 @@ When initially entering the Ranch and clicking the "Pets" menu, you will be pres
 
 You can also get pets from the Shopkeeper; taming them costs 1 hay and they can be upgraded up to 4 times with each level costing 1 hay (max level being 5). Currently, the only shopkeeper pet you can purchase is the Rabbit.
 
-Lastly, there are also seasonal pets; The only that currently exists is the '''Reindeer''' pet, which is obtainable in the [[Christmas Event]].
+Lastly, there are also seasonal pets; The only one that currently exists is the '''Reindeer''' pet, which is obtainable during the [[Christmas Event]].
 
 You may also give your pets a name; doing so for the first time is free, and each subsequent name change will cost 200 Rubies {{Icon|Ruby Resource.png}}.
 
