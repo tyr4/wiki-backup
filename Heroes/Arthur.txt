@@ -1,0 +1,147 @@
+{{Hero infobox
+|title=Arthur
+|image=ArthurEvo_Icon.gif
+
+|Rarity= <span class="rare-gradient"> Rare </span>
+|Archetype=Support, Marker
+|Labyrinth Element=<span style="color: #5cb1d9;">'''Slow'''</span>
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|SpiritualHerb Catalyst.png}} 
+
+
+|Damage=Arthur: x2.0 / x3.82T / x3.33ab 
+Arthur Pendragon: x2.0 / x30.6T / x26.6ab
+|Attack Speed=4.0s /2.5s /2.5s 
+}}
+
+Arthur is one of the 6 <span class="rare-gradient"> Rare </span> heroes available from the very start of the game. He is obtainable in [[Banners|Both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}.
+
+<details> 
+<summary> Lore </summary>
+Arthur:
+Arthur roams the lands in search of the
+legendary Excalibur.
+It is said that for a thousand men who attempt
+to wield Excalibur, all will fail. The kid has
+heart, he'll take his chances.
+
+Arthur Pendragon: 
+While roaming the lands, a young Arthur was
+taken in by the Mikhail Squadron, and
+thereafter served as Mikhail's squire for
+years. They pitied the boy, all alone in the
+world, and did not judge him for his dubious
+origins.
+Life with the Squadron was far better than
+Arthur had ever known. The Paladins were a
+tight-knit brotherhood and welcomed Arthur
+as one of their own. Over the years, Arthur
+trained tirelessly by their side, joining them on
+perilous missions and learning the ways of
+Knighthood.
+Time flew by and before long, Arthur was
+already of age. He felt that it was finally time
+for him to set out to resume his journey. That
+he was compelled by destiny to do so.
+Mikhail and the Paladins, though they cherished
+Arthur, had always known that this day would
+come. They accepted his decision with quiet
+understanding, recognizing that his path lay
+elsewhere.
+And so, before Arthur departed, the Squadron
+honored him with a grand farewell
+celebration, a testament to their unbreakable
+bond. Arthur set off, heart full of purpose,
+knowing that his true journey had only just
+begun.
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Arthur / Arthur Pendragon has 3 abilities, the 3rd being unique to Arthur Pendragon. These are '''Clean Sweep''', '''The Holy Sword''' and '''Excalibur's Mark.'''
+
+
+'''Clean Sweep''' - Arthur's projectiles <span style="color: #00e6e6;">'''mark'''</span> enemies, making them take <span style="color: #FFEE00;">'''200%'''</span> additional damage for <span style="color: #FFEE00;">'''3.0s'''</span> .
+
+'''The Holy Sword''' - If <span style="color: #FFEE00;">'''Excalibur'''</span>  has been discovered, Arthur's projectiles gain <span style="color: #00e6e6;">'''Piercing'''</span>.
+
+'''Excalibur's Mark''' - Arthur Pendragon increase ALL damage dealt by <span style="color: #FFEE00;"> '''100%''' </span> multaplicatively for every <span style="color: #FFEE00;"> '''Excalibur''' </span> variant discovered.
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Arthur SkillsImage.png|class=responsive-image]]
+</details>
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Is a <span class="rare-gradient"> Rare </span> hero, so you will gain his copies naturally when summoning most other heroes.
+
+* Great early game marker thanks to his <span style="color: #00e6e6;">'''Piercing'''</span> conditional, assuming you have <span style="color: #FFEE00;">'''Excalibur'''</span> {{Icon|Excalibur_Icon.png}} discovered.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Requires <span style="color: #FFEE00;">'''Excalibur'''</span> {{Icon|Excalibur_Icon.png}} to be discovered for his marking capabilities to be impactful.
+
+=== Is Arthur good as a support? ===
+Arthur can be a decent marker but but once you have access to stackers such as [[Zeus]] {{Icon | Zeus_Icon.png}} or [[Joan of Arc]] {{Icon | Joan of Arc_Icon.png}}, Arthur becomes more redundant. Generally Arthur is only useful as an early game marker if you have <span style="color: #FFEE00;">'''Excalibur'''</span> {{Icon|Excalibur_Icon.png}} discovered in Campaign, or against [[Vermillion]]
+
+=== Is Arthur Pendragon good as a support? ===
+At this point, you will have access to much better options, in the form of stackers such as [[Zeus]] {{Icon | Zeus_Icon.png}} or markers such as [[Ophelia]] {{Icon | Ophelia_Icon.png}}, so he isn't worth a spot in your team for most cases
+
+=== Recommended Path ===
+
+All 3 of his end nodes are the same, but you should generally get the top and middle paths first, as his evolution prefers the top end node.
+
+=== Evolution Tips ===
+*Just do hunts with Arthur {{Icon | Arthur_Icon.png}} in your party. [[Leviathan]] {{Icon | Leviathan_Icon.png}} is the fastest hunt boss to kill, as they have little to no invulerability phases. Do the highest level of [[Leviathan]] {{Icon | Leviathan_Icon.png}} where you can one shot the mobs/boss itself, as each tier grants an additional hunt, towards arthur's 1000 hunts. (i.e. doing T10 [[Leviathan]] {{Icon | Leviathan_Icon.png}} counts as 10 hunts, instead of 1)
+
+=== Hero Teams ===
+
+===== Campaign =====
+[[Arthur]] {{icon|Arthur_Icon.png}} 🟢🟢🟢🟢🟢
+
+Arthur is an alright marker but for the mostpart, you would likely trade him for esther or another CC option, as the 200% mark is not really worthwhile in place of these options
+
+===== Hunt =====
+
+Early on, where Arthur would likely be chosen, you can just use your campaign team when doing hunts, and so it isn't really worth to use him
+
+===== Vermilion =====
+Arthur can be used here as a marker, as your goal in Vermillion is to maximise your damage output, therefore you will use markers.
+
+===== Cyber =====
+Don't bother.
+
+===== Void =====
+Don't bother.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Arthur SkinsImage.png]]|class=responsive-image]]
+
+</details>
+
+{| class="wikitable"
+|+ Arthur Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Darthur || 600 {{Icon|Ruby_Resource.png}} || 60 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|}
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.0
+|
+* Added Arthur.
+
+|}
+
+[[category:Heroes]]
