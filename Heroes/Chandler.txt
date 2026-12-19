@@ -1,0 +1,110 @@
+{{Hero infobox
+|title=Chandler
+|image=Chandler_Icon.png
+
+|Rarity= <span class="rare-gradient"> Rare </span>
+|Archetype=Support
+|Labyrinth Element=<span style="color: #5cb1d9;">'''Ice'''</span>
+|Catalysts={{Icon|AzureBead Catalyst.png}} {{Icon|AncientRoot Catalyst.png}} 
+
+|Damage=x2.2 / x383B / x333aa
+|Attack Speed=5.0s /3.0s / 3.0s
+}}
+
+Chandler is one of the 6 <span class="rare-gradient"> Rare </span> heroes available from the very start of the game. He is obtainable in [[Banners|Both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}.
+
+<details> 
+<summary> Lore </summary>
+Chandler roams the lands in search of his lost brother Cusack.
+
+Before all this, Chandler and his brother used to be on top of the world, destroying anyone and
+anything standing in their way and breaking anyone who would dare to stop them. However, everything changed when they encountered Lilith Devilkin. Chandler vows to find his brother and together, take their revenge.
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Cusack has two abilities, being '''Devastating Strikes''' and '''Unstoppable Force.'''
+
+
+'''Chilled Swings''' - Chandler's axes <span style="color: #00e6e6;">'''Pierce'''</span> through enemies.
+
+'''Immovable Object''' - If <span style="color: #FFEE00;">'''Cusack'''</span>  is in the party, Chandler's axes critically strike <span style="color: #00e6e6;">'''frozen'''</span> enemies for <span style="color: #FFEE00;">'''20%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> and extends their <span style="color: #00e6e6;">'''freeze'''</span> by <span style="color: #FFEE00;">'''1.0s'''</span>.
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Chandler SkillsImage.png|class=responsive-image]]
+</details>
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Is a <span class="rare-gradient"> Rare </span> hero, so you will gain his copies naturally when summoning most other heroes.
+
+* Can be somewhat useful when paired with [[cusack]] {{icon|Cusack Icon.png}}, especially in [[Labyrinth]] and early on before you get a copy of [[Luna]] {{icon|Luna Icon.png}} or [[Dewitt]] {{icon|Dewitt Icon.png}}.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Requires [[Cusack]] {{icon|Cusack Icon.png}} to be in the party for his axes to deal critical damage.
+
+=== Is Cusack good as a support? ===
+In most scenarios, no. His <span style="color: #00e6e6;">'''Critical damage'''</span> is far too weak and inconsistent, and requires [[cusack]] {{icon|Cusack Icon.png}} to be in the party.
+However, he can be situationally useful due to extending freezes with [[Cusack]] in the party, being very useful against the [[Hunt]] boss [[Hunt#Mammon|Mammon]] {{icon|Mammon Icon.png}}.
+
+=== Recommended Path ===
+
+Middle is recommended before Top and Bottom as it gives Chandler two extra projectiles and a reduced cooldown making him more consistent.
+
+=== Hero Teams ===
+
+===== Campaign and Expedition =====
+Chandler {{icon|Chandler Icon.png}} [[cusack]] {{icon|Cusack Icon.png}} 🟢🟢🟢🟢
+
+The two can be somewhat nice early on in [[Campaign]] and [[Expedition]] as they are an easily accessible source of freeze. However, once you get either [[Luna]] {{icon|Luna Icon.png}} or [[Dewitt]] {{icon|Dewitt Icon.png}}, don't bother.
+
+===== Hunt =====
+
+Chandler {{icon|Chandler Icon.png}} [[cusack]] {{icon|Cusack Icon.png}} [[Dewitt]] {{icon|Dewitt Icon.png}} 🟢🟢🟢
+
+Chandler and [[Cusack]] have a rather nice interaction against [[Hunt#Mammon|Mammon]] {{icon|Mammon Icon.png}}. when paired with [[Dewitt]]. Due to [[Chandler]]'s effect to extend freezes with Cusack in the party, it becomes possible to permanently freeze the boss with [[Dewitt]], effectively cheesing the fight provided you can kill the first batch of mobs [[Hunt#Mammon|Mammon]] {{icon|Mammon Icon.png}} spawns.
+
+Note [[Dewitt]] must be at least 10 {{icon|StarRed Resource.png}} and have his bottom end node for this to work. It is also recommended to have both [[Chandler]] and Cusack at 10 {{icon|StarRed Resource.png}} stars and fully noded to make the cheese more consistent.
+
+===== Vermilion =====
+Don't bother. The enemies in here can't be freezed normally, and they are just a waste of two slots.
+
+===== Cyber =====
+Don't bother. By now you should have access to a much better freezing hero.
+
+===== Void =====
+Don't bother. [[Void#Voidmaw|Voidmaw]] is immune to freeze and they are once again a waste of two slots.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Chandler SkinsImage.png|class=responsive-image]]
+
+</details>
+
+
+{| class="wikitable"
+|+ Chandler Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Vagabond || 200 {{Icon|Ruby_Resource.png}} || -
+|}
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.0
+|
+* Added Cusack.
+
+|}
+
+[[category:Heroes]]

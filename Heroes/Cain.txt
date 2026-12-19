@@ -1,0 +1,73 @@
+{{Hero infobox
+|title=Cain
+|image=Cain_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS, Marker
+|Labyrinth Element=None
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|CursedShackle Catalyst.png}}
+
+|Damage=x10 / x36.3T
+|Attack Speed=0.5s / 0.2s
+}}
+<!-- TODO: Labyrinth Element. Catalysts taken from the old Fandom wiki (2024). -->
+Cain is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Cain chains up to 8 enemies and pulls them towards your base. Chained enemies are marked, deal less damage, and take more damage every time Cain hits them, which makes Cain the fastest ramping hero against a few tough targets. His skill tree is a "flower" instead of the usual three paths.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Cain has three abilities, being '''Mayhem Awaits''', '''Terror's Clutch''' and '''Eternal Torment'''.
+
+'''Mayhem Awaits''' (Attack) - Cain attaches his chains to <span style="color: #FFEE00;">'''5'''</span> (up to <span style="color: #FFEE00;">'''8'''</span>) enemies, reeling them towards your base.
+
+'''Terror's Clutch''' (Passive) - Cain critically strikes enemies attached to his chain for <span style="color: #FFEE00;">'''10%'''</span> (up to <span style="color: #FFEE00;">'''100%'''</span>) <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+'''Eternal Torment''' (Passive) - Enemies attached to Cain's chains are <span style="color: #e50505;">'''marked'''</span> and take <span style="color: #FFEE00;">'''100%'''</span> additional damage.
+
+
+=== Skills & Artifact ===
+
+<details>
+<summary> Skills & Artifact </summary>
+[[File:Cain_SkillsImage.png|class=responsive-image]]
+[[File:Cain_Artifact.png|class=responsive-image]]
+</details>
+
+Cain's skill tree is shaped like a flower:
+* '''5 nodes''' - Cain's mark damage on a chained enemy is increased by an additional +20% each time Cain hits that enemy (+100% per hit with all 5 nodes).
+* '''1 node''' - +90% critical damage.
+* '''1 node''' - +3 chain targets.
+
+==== Artifact ====
+'''Cat-O-Nine-Tails''' {{Icon|Cain_Artifact.png}} - Chained enemies deal <span style="color: #FFEE00;">'''50%'''</span> less damage. At 15{{Icon|StarRainbow Resource.png}}, Cain's <span style="color: #e50505;">'''mark'''</span> stacking effect is doubled.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* The fastest ramp against a single tough target, which makes him one of the best heroes for [[Vermillion]].
+* Chained enemies deal 50% less damage.
+* Pulls enemies to your base, which gives more hits for heroes like [[Abel]] {{Icon|Abel_Icon.png}} who stack from hits taken.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Limited to 8 chained enemies, so he falls behind heroes that hit the whole battlefield on large waves.
+* Pulls the target towards your base. Even though he decreases the damage of a target the bosses pulled by him deal damage significantly more often.
+* Can't be a main DD in the late game.
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Cain_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Cain Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Wight || 800 {{Icon|Ruby_Resource.png}} || 60 {{Icon|Sock_Resource.png}} ([[Christmas Event]])
+|-
+| Unchained || 1000 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]
