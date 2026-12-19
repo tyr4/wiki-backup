@@ -1,0 +1,78 @@
+{{Hero infobox
+|title=Lilith
+|image=Lilith_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS
+|Labyrinth Element=None
+|Catalysts={{Icon|CursedShackle Catalyst.png}} {{Icon|TwistedFang Catalyst.png}}
+
+|Damage=x6/x71.8T/
+|Attack Speed=6.5s/3.0s/
+}}
+<!-- TODO: Damage and Attack Speed ( maxed+).  -->
+Lilith is one of the <span class="legendary-gradient"> Legendary </span> Heroes. She can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Lilith is a DPS hero whose blade hits every enemy on the battlefield. She always critically strikes marked enemies, chains extra hits on critical strikes, and at 15{{Icon|StarRainbow Resource.png}} deals ×200 damage to heavily exposed enemies. She is weak before 15{{Icon|StarRainbow Resource.png}}.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Lilith has three abilities, being '''Unseen Blade''', '''True Nature''' and '''Devil's Mark'''.
+
+'''Unseen Blade''' (Attack) - Lilith's blade reaches <span style="color: #FFEE00;">'''ALL'''</span> enemies on the battlefield.
+
+'''True Nature''' (Passive) - Lilith's cuts have a <span style="color: #FFEE00;">'''50%(up to 66%)'''</span> chance to critically strike for <span style="color: #FFEE00;">'''16%(up to 100%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+'''Devil's Mark''' (Passive) - Lilith is guaranteed to critically strike against <span style="color: #e50505;">'''marked'''</span> targets.
+
+=== Skills & Artifact ===
+
+<details>
+<summary> Skills & Artifact </summary>
+[[File:Lilith_SkillsImage.png|class=responsive-image]]
+[[File:Lilith_Artifact.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +42% critical damage each.
+* '''Third node''' - +16% critical chance for Lilith.
+* '''Bottom path''' - when Lilith critically strikes, she strikes again (up to 6 times).
+* '''Top path''' - marks deal +100% more damage per hit.
+
+==== Artifact ====
+'''Daryon's Eye''' {{Icon|Lilith_Artifact.png}} - Lilith's stacks of Expose persist even if the enemy's <span style="color: #e50505;">'''mark'''</span> expires. At 15{{Icon|StarRainbow Resource.png}}, Lilith deals <span style="color: #FFEE00;">'''×200'''</span> damage to enemies that have been exposed more than <span style="color: #FFEE00;">'''66'''</span> times.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Hits every enemy on the battlefield.
+* With a marker in the party, every hit is a critical strike, and the bottom path chains up to 6 hits, quickly building Expose for the ×200 bonus.
+* Excellent second DPS next to [[Roland]] {{Icon|Roland_Icon.png}}.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Weak before 15{{Icon|StarRainbow Resource.png}}.
+* Needs a marker ([[Lilibeth]] {{Icon|Lilibeth_Icon.png}}, [[Ophelia]] {{Icon|Ophelia_Icon.png}}) to reach her full potential.
+
+== Hero Teams ==
+=== Campaign ===
+Lilith {{Icon|Lilith_Icon.png}} [[Lilibeth]] {{Icon|Lilibeth_Icon.png}} [[Ophelia]] {{Icon|Ophelia_Icon.png}} 🟢 🟢 🟢
+
+Lilibeth (15{{Icon|StarRainbow Resource.png}}) and Ophelia keep the whole screen marked, so Lilith always critically strikes, chains her hits and quickly exposes enemies more than 66 times.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Lilith_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Nero Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Cyber Fiend || 800 {{Icon|Ruby_Resource.png}} || 80 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|-
+| Kunoichi || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

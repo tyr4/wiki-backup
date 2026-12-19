@@ -1,0 +1,84 @@
+{{Hero infobox
+|title=Roland
+|image=Roland_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS
+|Labyrinth Element=None
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|TwistedFang Catalyst.png}}
+
+|Damage=x10/x957T/
+|Attack Speed=10.0s/8.5s/
+}}
+<!-- TODO:  Damage and Attack Speed ( maxed+). -->
+
+Roland is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#New Age|New Age]] banner or obtained from check-ins.
+
+Roland is a DPS hero whose blades hit '''every''' enemy on the battlefield. His critical damage scales with the number of enemies, his kills heal your base, and with [[Weapons|Durendal]] discovered every kill buffs the damage of all Heroes in the party, which makes him one of the strongest heroes for large waves.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Roland has three abilities, being '''The Strongest Human''', '''Flying Heavenly Sword Style''' and '''The Manslayer'''.
+
+'''The Strongest Human''' (Attack) - Roland's blades reach <span style="color: #FFEE00;">'''ALL'''</span> enemies on the battlefield. If '''Durendal''' has been discovered, Roland's kills heal your base for <span style="color: #FFEE00;">'''1%'''</span> of your maximum health and reduce the cooldown of his next attack by <span style="color: #FFEE00;">'''0.2s'''</span> per enemy killed.
+
+'''Flying Heavenly Sword Style''' (Passive) - Roland critically strikes based on the number of enemies on the battlefield, dealing up to <span style="color: #FFEE00;">'''20%(up to 1000%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> at <span style="color: #FFEE00;">'''50(down to 20)'''</span> enemies.
+
+'''The Manslayer''' (Buff) - If '''Durendal''' has been discovered, Roland's kills increase the damage of all Heroes in the party by <span style="color: #FFEE00;">'''+2%'''</span> per enemy killed.
+
+=== Skills & Artifact ===
+
+<details>
+<summary> Skills & Artifact </summary>
+[[File:Roland_SkillsImage.png|class=responsive-image]]
+[[File:Roland_Artifact.png|class=responsive-image]]
+</details>
+
+* '''First three nodes''' - +160% critical damage.
+* '''Top path''' - reduces the number of enemies needed for maximum damage by 30 (from 50 to 20).
+* '''Bottom path''' - +500% critical damage.
+
+==== Artifact ====
+'''The Strongest Ale''' {{Icon|Roland_Artifact.png}} - Bosses count as <span style="color: #FFEE00;">'''10'''</span> enemies. At 15{{Icon|StarRainbow Resource.png}}, Roland heals your base even when he does not kill, for <span style="color: #FFEE00;">'''1%'''</span> of your missing health, up to a maximum of <span style="color: #FFEE00;">'''100'''</span> procs.
+
+=== Recommended Path ===
+The top path is the most important one: without it Roland needs 50 enemies on screen for his maximum critical damage, with it only 20. Since a boss counts as 10 enemies, a lone boss already gives him half of his maximum.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Hits every enemy on the battlefield.
+* The Manslayer gives +2% damage to all Heroes per kill, which grows very large in long fights such as [[Expedition]].
+* Heals your base on kills (and, at 15{{Icon|StarRainbow Resource.png}}, even without kills), which feeds [[Ophelia]] {{Icon|Ophelia_Icon.png}}'s Healing Spring stacks.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Needs '''Durendal''' discovered for his healing, cooldown reduction and The Manslayer.
+* Weaker against a single boss, since his critical damage depends on the number of enemies. Pair him with a marker or a second DPS.
+* His damage is not <span style="color: #FF0000;">'''Fire'''</span> (even though his attack looks like a wall of fire), so he cannot kill Ghouls in [[Vermillion]] and his on-kill effects do not trigger there. For the same reason he deals no damage in the [[Halloween Event]].
+
+== Hero Teams ==
+=== Campaign ===
+Roland {{Icon|Roland_Icon.png}} [[Lilith]] {{Icon|Lilith_Icon.png}} [[Ophelia]] {{Icon|Ophelia_Icon.png}} [[Lilibeth]] {{Icon|Lilibeth_Icon.png}} 🟢 🟢
+
+Roland and Lilith both hit the whole battlefield. Lilibeth's and Ophelia's marks give Lilith guaranteed critical strikes, Ophelia turns Roland's healing into damage stacks. The last two slots are free for supports such as [[Abel]] {{Icon|Abel_Icon.png}} or [[Orsted]] {{Icon|Orsted_Icon.png}}.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Roland_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Roland Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Agent || 800 {{Icon|Ruby_Resource.png}} || -
+|-
+| Rogue || 1000 {{Icon|Ruby_Resource.png}} || -
+|-
+| War God || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

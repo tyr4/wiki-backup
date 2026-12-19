@@ -1,0 +1,51 @@
+=== What are the Walls? ===
+The walls are a collectable that grants you an additive buff to either your damage, gold, or elixir. These can be purchased through rubies. After you have purchased all of the walls, you gain +250% <span style="color: #a249ff;">'''Damage'''</span>, +165% <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon | Elixir_Resource.png}}, and +75% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}} in total. 
+
+There are also <span class="legendary-gradient">'''Limited Edition'''</span> Walls, which include the Halloween and Christmas Walls. These do not grant a bonus, and are merely comestic.
+
+=== Gold Walls ===
+
+{|Class="wikitable"
+|-
+|Wall Name
+|Wall Image
+|Day Unlock
+|Stat Bonus
+|Ruby Cost
+|-
+|Fence
+| {{Icon | Fence_Wall.png}}
+|Base (Day 0)
+| +0% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+|0 {{Icon | Ruby_Resource.png}}
+|-
+|Cobble
+| {{Icon | Cobble_Wall.png}}
+|Day 25
+| +5% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+| 0 {{Icon | Ruby_Resource.png}}
+|-
+|Steel
+|{{Icon | Steel_Wall.png}}
+|Day 50
+| +10% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+|0 {{Icon | Ruby_Resource.png}}
+|-
+|Legion
+|{{Icon | Legion_Wall.png}}
+|Day 100
+| +15% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+| 100 {{Icon | Ruby_Resource.png}}
+|-
+|Vanguard
+|{{Icon | Vanguard_Wall.png}}
+|Day 200
+| +20% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+| 150 {{Icon | Ruby_Resource.png}}
+|-
+|Regalia
+|{{Icon | Regalia_Wall.png}}
+|Day 500
+| +25% <span class="gold-gradient">'''Gold'''</span> {{Icon | Gold_Stat.png}}
+| 200 {{Icon | Ruby_Resource.png}}
+|}

@@ -1,0 +1,281 @@
+{{General infobox
+|title=Ranch
+|image=ranch_world.png
+
+|Type=Location
+|Day Requirement=500
+|Notes=The "RANCH" banner is not official and was made for the wiki. You will not find it in game.
+}}
+
+
+
+The Ranch is unlocked at day 500 and is accessible through the [[World Map]].
+
+Here you can walk around, pick one of 10 starter available pets, Buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with that pet.
+
+==NPCs==
+
+[[File:Ranch.png|thumb|right|The ranch area in game.]]
+
+[[File:Shipment_Image.png|thumb|right|The '''Manifest''' screen.]]
+
+[[File:PetShop_Image.png|thumb|right|The '''Pet Shop'''.]]
+
+===Reek===
+
+Reek the Farmer {{Icon|Farmer_Npc.png}} is the only NPC currently available in the Ranch. Currently, he is a dialogue only npc with 5 lines of dialogue that activate one after the other when interacting with him. Note the following lines of dialogue only trigger once you've chosen a pet:
+
+{|class="wikitable"
+
+|+Reek's dialogue
+
+! Dialogue line number
+
+! Dialogue
+|-
+|1
+| Looks like (pet name) has taken a shine to you! It'll follow you across the continents.
+|-
+|2
+| When you head into battle, (pet name) comes along, right by your side.
+|-
+|3
+| The more time you spend battling together, the closer you and (pet name) become.
+|-
+|4
+| Pets go from Strangers all the way to Best Friends. Tap '''PETS''', then your pet, to see how close you are!
+|-
+|5
+| You can give your pet a name of it's own. tap '''PETS''', then your pet.
+|}
+
+===Manifest===
+
+The '''Manifest''' is a cartwheel next to Reek {{Icon|Farmer_Npc.png}}. Interacting with it opens the '''Manifest''' menu, which allows you obtain Hay by sending resources to different locations. Currently, the only available location is the '''Graveyard''' which requires shipments of Fossils {{Icon|Fossil_Resource.png}}.
+
+The first '''Graveyard''' shipment costs 10000 Fossils {{Icon|Fossil_Resource.png}}, with every subsequent shipment costing 10 times as much as the previous. Each shipment rewards you with 1 Hay.
+
+Note that more manifest locations are planned in the future, as more pets come out.
+
+===Shopkeeper===
+
+The '''Shopkeeper''' is an NPC located next to Reek {{Icon|Farmer_Npc.png}}. Interacting with him opens the '''Pet Shop''', where you can buy pets for Hay.
+If you've bought all the pets in the '''Pet Shop''', the Shopkeeper will display the dialogue: "You've adopted every pet I have! Come back later for new ones."
+
+==Pets==
+
+[[File:Ranch_PickPet.png|thumb|right|The "Pick a Starter" menu reserved for picking 1 of the 10 basic pets.]]
+
+When initially entering the Ranch and clicking the "Pets" menu, you will be presented with the option to pick one pet out of 10 different pets, 5 cats and 5 dogs.
+
+You can also get pets from the Shopkeeper; taming them costs 1 hay and they can be upgraded up to 4 times with each level costing 1 hay (max level being 5). Currently, the only shopkeeper pet you can purchase is the Rabbit.
+
+Lastly, there are also seasonal pets; The only that currently exists is the '''Reindeer''' pet, which is obtainable in the [[Christmas Event]].
+
+You may also give your pets a name; doing so for the first time is free, and each subsequent name change will cost 200 Rubies {{Icon|Ruby Resource.png}}.
+
+
+===List of available pets=== 
+
+====Starter Pets====
+
+<details>
+<summary> List of Starter pets </summary>
+{|class="wikitable"
+
+|+ These pets are cosmetic and have no special effects.
+
+|-
+
+! Name
+
+! Effect
+
+|-
+|Brown Dog {{Icon|Dog_Brown.png}}
+| {{Icon|x.png}}
+|-
+|Classic Dog {{Icon|Dog_Classic.png}}
+| {{Icon|x.png}}
+|-
+|Golden Dog {{Icon|Dog_Golden.png}}
+| {{Icon|x.png}}
+|-
+|Black Dog {{Icon|Dog_Black.png}}
+| {{Icon|x.png}}
+|-
+|Husky {{Icon|Dog_Husky.png}}
+| {{Icon|x.png}}
+|-
+|Tabby Cat {{Icon|Cat_Tabby.png}}
+| {{Icon|x.png}}
+|-
+|Tabby Cat {{Icon|Cat_Tabby.png}}
+| {{Icon|x.png}}
+|-
+|Grey Cat {{Icon|Cat_Grey.png}}
+| {{Icon|x.png}}
+|-
+|Black Cat {{Icon|Cat_Black.png}}
+| {{Icon|x.png}}
+|-
+|Charcoal Cat {{Icon|Cat_Charcoal.png}}
+| {{Icon|x.png}}
+|-
+|Brown Cat {{Icon|Cat_Brown.png}}
+| {{Icon|x.png}}
+|-
+|}
+</details>
+
+====Shopkeeper Pets====
+
+<details>
+<summary> List of Shopkeeper pets </summary>
+{|class="wikitable"
+
+|-
+
+! Name
+
+! Effect
+
+! Adoption Cost
+
+! Level up cost
+
+! Max level
+
+! Notes
+
+|-
+|Rabbit
+| +4% Keys {{Icon|Key_Resource.png}} per level (20% at level 5)
+|1 Hay
+|1 Hay
+|5
+|This effect is additive with the [[Tome#Chapter 1 | Tome]] upgrade '''The Shackles of Humanity'''.
+|}
+</details>
+
+====Seasonal Pets====
+
+<details>
+<summary> List of Seasonal pets </summary>
+{|class="wikitable"
+
+|-
+
+! Name
+
+! Effect
+
+! Adoption Cost
+
+! Level up cost
+
+! Max level
+
+! Notes
+
+|-
+|Reindeer
+| Unknown 
+|45 {{Icon|Sock Resource.png}}
+|Unknown
+|Unknown
+|Almost everything about the Reindeer will remain Unknown until a few days after December 21st, when players will be able to purchase it and discover what it does.
+|}
+</details>
+
+
+===Pet Closeness Levels and animations===
+
+Once you pick a pet, you'll be able to earn Pet Closeness {{Icon|PetCloseness Resource.png}}. Note this is '''NOT''' the Amity resource {{Icon|Amity Resource.png}}, but a different one reserved for pets.
+
+You get Pet Closeness {{Icon|PetCloseness Resource.png}} passively while playing the game, at a rate of 1 point per minute. Note you have to be in an active to earn these points; Idling in the main menu, staying at the defeat/complete screen of a gamemode, or [[Idling]] will not grant you Pet Closeness {{Icon|PetCloseness Resource.png}}. 
+
+Note that pet levels do '''NOT''' increase the effects of pets, if they have any. They are purely cosmetic.
+
+
+{|class="wikitable"
+|+Pet closeness levels
+
+! Level name
+
+! Closeness requirement
+
+! Level effect
+|-
+|Strangers
+|0 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
+|Acquaintances
+|10 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
+|Pals
+|60 {{Icon|PetCloseness Resource.png}}
+| Unlocks the "Sits by your side" animation.
+|-
+|Buddies
+|240 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
+|Mates
+|600 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
+|Friends
+|1500 {{Icon|PetCloseness Resource.png}}
+| Unlocks the "Naps by your side" animation.
+|-
+|Good Friends
+|3000 {{Icon|PetCloseness Resource.png}}
+| Unlocks the "Plays by your side" animation.
+|-
+|Best Friends
+|6000 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
+|}
+
+
+==Strategy Guides==
+
+===Obtaining Hay===
+
+Because there is currently only one location being the '''Graveyard''', getting 5 Hay to max out the Rabbit pet costs 111 million Fossils {{Icon|Fossil_Resource.png}}. You shouldn't aim to get the pet maxed as soon as possible, instead opting to get it one Hay at a time, whenever you can comfortably afford the shipment:
+
+* The first Hay should be obtained around days 3000-4000, once you've gotten your tier 11 damage '''[[Runes]]'''; while you can afford it earlier than that  you're much better off focusing on your '''[[Runes]]''' as '''[[Runes#Unleashes|Unleashes]]''' will help you progress immensely, and 4% more Keys {{Icon|Key_Resource.png}} won't make that big of a difference.
+
+* The second Hay should be obtained around days 7000-8000; By that point you should be able to get the 100k Fossils {{Icon|Fossil_Resource.png}} required from 3 nightmares.
+
+* The third Hay should be obtained around day 19000, with the help of some Fossil {{Icon|Fossil_Resource.png}} boosting '''[[Void#Augments|Void Augments]]''', '''All Fossils''' and '''Nightmare Fossils'''.
+
+* The fourth Hay can be obtained around days 22000-23000 once you've beat [[Void 100]] and have maxed the '''All Fossils''' and '''Nightmare Fossils''' augments, but you should delay it to around the same time as the 5th Hay (Post day 36500) if your '''[[Runes]]''' are behind your '''[[Runes#Unleashes|Unleashes]]'''.
+
+* The fifth Hay should be obtained after you have gotten your 3 damage '''[[Runes]]''' to V7 (void 7), since you'd be done with unleashes for a while after that, and by that point the shipment shouldn't take you more than 3 '''[[Expedition#Nightmare|Nightmare]]''' runs to complete.
+===Miscellaneous===
+
+Make sure you give your pets names you won't end up regretting, as paying the 200 Ruby {{Icon|Ruby Resource.png}} rename price is not recommended.
+
+==Changelog==
+
+{| class="wikitable"
+! Game Version
+! Content
+|-
+|v2.11.0
+|Added the Ranch.
+|-
+|v2.11.1
+|Added the Pet shop, the Rabbit, hay, the Manifest and the Graveyard location. 
+
+You can now see other player's pets when travelling to Continents.
+
+The world map has been updated with a banner for the Ranch area on the map.
+|}
+
+[[category:Ranch]]

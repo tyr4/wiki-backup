@@ -1,0 +1,86 @@
+{{Hero infobox
+|title=Merlin
+|image=Merlin_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS
+|Labyrinth Element=<span style="color: #FF0000;">'''Fire'''</span>
+|Catalysts={{Icon|AncientRoot Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=x6 / x2.66aa /
+|Attack Speed=9.0s / 5.5s /
+}}
+<!-- TODO: maxed+ Damage and Attack Speed. -->
+Merlin is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Merlin is a <span style="color: #FF0000;">'''Fire'''</span> DPS who throws lines of Fireballs(essentially hitting the whole screan) that deal <span style="color: #FF0000;">'''maximum health'''</span> damage. He critically strikes regular mobs, and with his artifact Siege mobs as well.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Merlin has three abilities, being '''Pyroblast''', '''Cull The Meek''' and '''The Morning Star'''.
+
+'''Pyroblast''' - Merlin casts <span style="color: #FF0000;">'''Fireballs'''</span> in a line, each dealing an additional <span style="color: #FFEE00;">'''2%(up to 6%)'''</span> <span style="color: #FF0000;">'''of their maximum health'''</span> as damage to enemies hit. At 15{{Icon|StarRainbow Resource.png}}, Merlin's Fireballs make '''Siege''' mobs <span style="color: #e50505;">'''bleed'''</span>, reducing their healing by <span style="color: #FFEE00;">'''100%'''</span> for <span style="color: #FFEE00;">'''5.5s'''</span>.
+
+'''Cull The Meek''' - Merlin critically strikes '''Non-Siege''' mobs for <span style="color: #FFEE00;">'''10%(up to 100%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+'''The Morning Star''' - If '''Aldan''' has been discovered, Merlin casts twice as many <span style="color: #FF0000;">'''Fireballs'''</span>.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Merlin SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +2% <span style="color: #FF0000;">'''maximum health'''</span> damage each.
+* '''First middle node''' - +90% critical damage.
+* '''Top path''' - enemies hit cannot revive (counters Blobs).
+* '''Bottom path''' - enemies hit cannot go into stealth (counters Shades; does not work on the Siege mob Indura).
+
+===[[Fates#Artifacts|Artifact]]===
+
+'''Blade of Ember''' {{icon|Merlin Artifact.png}} - <span style="color: #FFEE00;">'''+900%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>. Merlin also critically strikes '''Siege''' mobs, and suppresses '''Non-Siege''' mobs even when not in the party.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* <span style="color: #FF0000;">'''Fire'''</span> <span style="color: #FF0000;">'''maximum health'''</span> damage: one of the few heroes that can kill the Ghouls in [[The Fates#Vermillion|Vermillion]], and one of the best heroes in the [[Halloween Event]] (6 damage per Fireball).
+* With his artifact he critically strikes every mob, Siege mobs included.
+* At 15{{Icon|StarRainbow Resource.png}}, his bleed shuts down Siege mob healing.
+* His end nodes counter Blobs and Shades.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Useless against enemies immune to <span style="color: #FF0000;">'''maximum health'''</span> damage (Manaeaters, Sentinels, Banshees, Lucifer, Vermillion herself, Voidmaw). Banshees also resist fire.
+* Without his artifact he cannot critically strike Siege mobs, which clashes with [[Abel]] {{icon|Abel Icon.png}}'s Harbinger.
+
+=== Recommended Path ===
+Top path first: Blobs can revive several times, even right next to your wall, while Shades stop using stealth once they reach your base.
+
+=== Hero Teams ===
+
+===== Campaign =====
+Merlin {{icon|Merlin_Icon.png}} [[Daryon Devilkin]] {{icon|Daryon Devilkin_Icon.png}} [[Harrow]] {{icon|Harrow_Icon.png}} 🟢🟢🟢
+
+Merlin's <span style="color: #FF0000;">'''maximum health'''</span> damage stacks Daryon's Hellfire (see [[Daryon Devilkin]]).
+
+===== Vermilion =====
+Merlin {{icon|Merlin_Icon.png}} 🟢🟢🟢🟢🟢
+
+Kills the Ghouls with <span style="color: #FF0000;">'''Fire'''</span> damage.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Merlin SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Merlin Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Godflame || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

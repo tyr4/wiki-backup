@@ -1,0 +1,76 @@
+{{Hero infobox
+|title=Ophelia
+|image=Ophelia_Icon.png
+
+|Rarity=World
+|Archetype=Support, Marker
+|Labyrinth Element=None
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|TwistedFang Catalyst.png}}
+
+|Damage=x2/x12.2T/
+|Attack Speed=2.5s/1.0s/
+}}
+<!-- TODO: Damage and Attack Speed ( maxed+). -->
+
+Ophelia is a World hero unlocked in the [[Wasteland]] (Day 5475, requires [[Saul]] {{Icon|Saul_Icon.png}}).
+
+Ophelia is one of the strongest supports in the game. She marks enemies, and every bit of health your base regenerates gives all Heroes more damage. The catch: with her in the party, every battle starts at 50% health.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Ophelia has three abilities, being '''Consecration''', '''Healing Spring''' and '''Shattered'''.
+
+'''Consecration''' (Attack) - Ophelia creates a '''Room''' surrounding a target enemy. All enemies within the Room are <span style="color: #e50505;">'''marked'''</span>, taking <span style="color: #FFEE00;">'''100%(up to 400%)'''</span> additional damage.
+
+'''Healing Spring''' (Buff) - Ophelia accumulates lifeforce, increasing <span style="color: #FFEE00;">'''ALL'''</span> damage by <span style="color: #FFEE00;">'''+1%(up to +5%)'''</span> for every <span style="color: #00ff88;">'''10 Health'''</span> regenerated, up to a maximum of <span style="color: #FFEE00;">'''10000'''</span> stacks.
+
+'''Shattered''' (Special) - Ophelia requires tremendous amounts of lifeforce to maintain her corporeal form. If Ophelia is in the party, the battle starts with <span style="color: #FFEE00;">'''50%'''</span> Health.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Ophelia_SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First three nodes''' - +100% mark damage each.
+* '''Bottom path''' - Healing Spring's effect is doubled at 10, 100 and 1000 stacks (×8 in total).
+* '''Top path''' - +4% damage per stack.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Huge damage buff for the whole party, which can reach its 10000 stack cap in long fights such as [[Expedition]].
+* Starting at 50% health means there is room to heal from the very first second, so Healing Spring starts stacking immediately instead of waiting for your base to take damage.
+* For the same reason, the [[World Tree]] node '''Astaroth's Curse''' (which counts lost health) starts with many stacks right away.
+* Her marks give guaranteed critical strikes to [[Lilith]] {{Icon|Lilith_Icon.png}}.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Needs a healing source to build Healing Spring. [[Roland]] {{Icon|Roland_Icon.png}} (heals on kills, and at 15{{Icon|StarRainbow Resource.png}} even without kills) or any healer works.
+
+== Hero Teams ==
+=== Campaign ===
+Ophelia {{Icon|Ophelia_Icon.png}} [[Roland]] {{Icon|Roland_Icon.png}} [[Lilith]] {{Icon|Lilith_Icon.png}} [[Lilibeth]] {{Icon|Lilibeth_Icon.png}} 🟢 🟢
+
+Roland's healing feeds Healing Spring, and Ophelia's and Lilibeth's marks give Lilith guaranteed critical strikes.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Ophelia_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Ophelia Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Solaris || 800 {{Icon|Ruby_Resource.png}} || -
+|-
+| Goth || 800 {{Icon|Ruby_Resource.png}} || -
+|-
+| Glitch || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

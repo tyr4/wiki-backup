@@ -1,0 +1,238 @@
+{{General infobox
+|title=World Tree
+|image=World_Tree_Icon.svg
+
+|Type=Location
+|Day Requirement=10220
+}}
+== World Tree ==
+World Tree (WT) is unlocked once you have awakened all 28 Skills (Day 10220). You're given 3 different paths (Traveler, Defender and Conjurer, just like a Skill tree) to choose from, each of which let you play the game in different ways.
+
+You're given one apple {{Icon|Apple_Resource.png}} every 365 days starting from day 10220 which you can use on nodes like Skill points. These nodes either give you DMG, HP, Mana or other, similar benefits, which will completely change how the game is played.
+
+=== World Tree Nodes ===
+Flat nodes refer to WT nodes whose cost does not increase per level. Some flat nodes will have you simply fill up a requirement for the full effect, and other nodes that do not need any conditions will always give you some amount of damage
+
+Scaling nodes refer to WT nodes whose cost grows per level, as opposed to Flat nodes. This increase is consistent across all nodes, the cost of upgrading being the same as the level you'd upgrade the node to. (i.e Level 1 = 1 Apple, Level 2 = 2 Apples, etc.) In exchange, most of these nodes bring a stronger buff compared to Flat nodes, and with the appropriate requirements, some also fall off slower than other Flat nodes.
+
+<u>'''Traveler'''</u>
+* Influence (INF)
+** Depends on the Inspire {{Icon|Inspire Skill.png}} skill level
+** This node is a flat node
+* Time Dilation (TD)
+** Constant Hero damage increase
+** This node is a scaling node
+* Acceleration Gate (AG)
+** Increases Idle Speed by 5%
+** (not to be confused with Accelerated Growth! {{Icon|AcceleratedGrowth_Skill.png}}
+* Astral Travel (AT)
+** Increases hero damage by 1.40x based on ascension level
+** This node is a scaling node
+* Gawain's Grace (GW)
+** Increases Hero damage by a specific multiplier every stack up to a maximum of 60 stacks
+** Starts off at 1 stack per second but can be upgraded to 2,3, and 4 stacks per second in Void (Grace of the Void)
+** This node is a scaling node
+* Raison D'etre (RD)
+** Increases Hero damage by 1.03x per Starforce level (Total Hero Ascensions)
+** Caps out at 69 days per level (150 StarForce)
+** This node is a flat node
+* Ascende Superius (AS)
+** Increases damage by 2x per Maxforce level (Total 15* Heros)
+** Caps out at 108 days per level (10 Maxforce)
+** This node is a flat node
+
+<u>'''Defender'''</u>
+* TE = Third Eye
+* BL = Bloodlust
+* BT = Bloodthirster
+* EA = Excruciating Agonye
+* BV = Blood Vessel
+* AC = Astaroth's Curse
+
+<u>'''Conjurer'''</u>
+* FA = Forbidden Arts
+* AP = Arcane Pulse
+* MSiphon, or MS = Mana Siphon
+* MS = Mana Surge (Not to be confused with Mob Slayer! {{Icon|MobSlayer_Skill.png}})
+* LB = Limit Break
+* SM = Spell Master
+
+<u>'''Enhancer'''</u>
+* PS = Perfect Storm
+* WS/CS/HS = Wind/Cold/Holy Smite
+* RT/CT/GT = Raythirster/Chillthirster/Galethirster
+* Epilepsy/Hypothermia/Suffocation - Usually not abbreviated as they are quite niche nodes which don't get discussed a lot
+
+<u>'''Other important terms'''</u>
+* Starforce - The amount of total stars you have across ALL heroes. Can be checked by pressing the blue ℹ️ on the RD node.
+* Maxforce - The amount of total heroes who have 15 stars or above. Can be checked by pressing the blue ℹ️ on the AS node.
+* Abbreviations like "GW2" or "BT4" just mean the second level of GW or the fourth level of BT.
+<!--
+OLD MULTI INFO BOX, LOW QUALITY IMAGES SO NOT USED
+{{MultiInfobox
+|title=Skill Trees
+
+|image1=Defender tree.png
+|image1_size=400px
+|tab1=Defender Tree
+|caption1=Defender Tree
+
+|image2=Traveller Tree.png
+|image2_size=400px
+|tab2=Traveler Tree
+|caption2=Traveler Tree
+
+|image3=Conjurer Tree.png
+|image3_size=400px
+|tab3=Conjurer Tree
+|caption3=Conjurer Tree
+
+|image4=Enhancer Tree.png
+|image4_size=400px
+|tab4=Enhancer Tree
+|caption4=Enhancer Tree
+}}
+-->
+<gallery mode="packed" widths="370px" heights="270px"> 
+File:Defender tree.png|Defender Tree 
+File:Traveller Tree.png|Traveler Tree 
+File:Conjurer Tree.png|Conjurer Tree 
+File:Enhancer Tree.png|Enhancer Tree
+</gallery>
+
+
+
+==Noteworthy World Tree nodes==
+
+* Gawain's Grace (GW)
+: GW is a buff that goes up by 1 stack per in-game second (rate can be increased with grace of the void)
+: Each tick increases your damage by a lot but it has a cap of 60 seconds in every game mode and 600 in Nightmare
+: Not recommended early on since its limitation of needing 60 seconds to get to full damage locks you out of using Abel {{Icon|Abel Icon.png}}
+: It does however allow you to do easy 10 minute nightmares without needing a leveled up {{Icon|CriticalChance Rune.png}}, despite this, it is generally only worth considering after purchasing the first GOTV level (grace of the void).
+
+* Astaroth's Curse (AC)
+
+: This node functions as a buff which increases your damage by damage taken up to a max of (1000 + 1000*AC level) stacks, with each stack being a single health point lost. Do note that it tracks your lowest HP all time and not your current lowest, so healing lost health will NOT take away your AC stacks.
+
+* Smite
+: It is a unique node that has a small chance ((0.01% of crit chance above 200%) to inflict a debuff on enemies causing them to take 100x more damage.)
+: The debuff can only be applied by the defender, 15* Dash {{Icon|Dash Icon.png}} with his artifact, and King Arthur {{Icon|King Arthur Icon.png}} with the mimic node.
+
+* Blood Thirster (BT)
+: BT is the most impactful This node is a scaling node because the amount of days per apple barely decreases as you upgrade it unlike others such as AC, GW and AT. 
+: It increases your damage up to a max of (50 + 50*BT level) stacks with each stack being a smite inflicted. You can get multiple bt stacks from the same enemy but the initial smite debuff is only applied once.
+: It increases damage dealt to all enemies regardless of whether or not the enemy has been smited
+: However, it needs a good {{Icon|CriticalChance Rune.png}} to work, around T15 or T16 but can be less depending on the hero's used
+: It can be used to do 10 minute nightmares due it's cap being 1000 in nightmares, but requires bt3 or bt2 if underpushed to work
+
+* Excruciating Agony (EA)
+: Increases the smite debuff by 100x each level (always worth 72 days)
+: However, it will always half your smite chance with every level past EA1, meaning it can hurt your pushing capabilities if you do not have a good enough {{Icon|CriticalChance Rune.png}} 
+: EA1 is required to unlock the enhancer tree
+
+
+== Mage Playstyle (Conjurer Guide)==
+'''Gala to write'''
+
+
+
+== The Enhancer Tab==
+* The Enhancer Tab is a 4th world tree tab you can unlock after reaching year 100 (Day 36500), it adds 3 new paths that you can take, but you'll have to choose wisely, since you can only take one of them at a time!
+* They are very similar to the normal smite and bloodthirster nodes but with a twist, they can either slow, freeze, or knock up enemies
+* Half of the smites inflicted will be normal smites, and the other half will be enhancer smites
+* The last nodes in each path only boost Spell damage
+* As mentioned earlier, EA1 is needed to take any of the enhancer nodes
+
+*  How do I unlock this path?
+: When you reach day 36500, you can talk to a new NPC that appears in the labyrinth. After paying 500 rubies, you can do a short 10 question quiz about the games lore, and retrying it costs 50 rubies.
+
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+! style="text-align:left;" | Wanderer's Timeline Quiz Answers
+|-
+|
+# Which of the following is the Blackforge ancestral hammer? '''Crisis'''
+# Who taught Job the ways of the storm? '''Esther'''
+# Who was one of the 4 original founders of the School of Wizardry? '''Harrow'''
+# Who murdered Dash's parents? '''Lilith'''
+# Who single-handedly destroyed and wiped out the Elven and Orc villages? '''Saul'''
+# Who was the first person to unite all 4 dark clans? '''Nero'''
+# What was Garp known as in his village? '''The Hero of the Village'''
+# Why was Elaine separated from the Seven? '''It was Dark Merlin's doing'''
+# Why did Merlin kill Saul? '''It was all a ruse to join the Dark Side'''
+# Who was Cherry's childhood friend, whom she met after she was sent away from her village? '''Dash'''
+# Who's claim to the throne does Elden support? '''Prince Dewitt Verglas'''
+# Who in the School of Wizardry has the potential to surpass even Merlin? '''Esther'''
+# Who forged Durendal? '''Zare'''
+# Who was Hank's brother? '''Walt'''
+# Who taught Roland the Flying Heavenly Sword style? '''A passing wanderer.'''
+# What did Merlin have to do to become Dark Merlin? '''Give life to Cain and Abel.'''
+# What is Tristan Bittersteel's motivation? '''To put an end to the injustice and suffering in this world.'''
+# What is Lilith's vow? '''To annihilate the Humans.'''
+# How did Luna Verglas turn the tides during the Devilkin War? '''She grabbed a hold of Lilith Devilkiin.'''
+# Why was King Arthur missing for the majority of the Great War? '''He was in the Void Continent.'''
+# Which of the following is the Verglas family heirloom? '''Fairfrozen'''
+# What was Ophelia's role in the Dawn Order? '''Head Recruiter'''
+# What happened to Clarissa's top student? '''He was killed in action'''
+# Who did NOT run from their village? '''Cherry'''
+# Why was Cherry sent away from her village? '''Her village contracted a plague'''
+# Who turned Cherry's village into ash and rubble? '''Maximus'''
+# Where is Pike currently stationed at? '''Verhold'''
+# Who did Lilibeth grow up with? '''Dash'''
+# Why was Chandler and Cusack separated? '''They encountered Lilith'''
+# Who was Roland's old friend, who grew up in the fightning pits with him? '''Saul'''
+# Why is Mikhail a highly revered figure in the Dawn Order? '''He is one of the very few survivors of the Devilkin War'''
+# What was Percival's promise? '''To kill Voidmaw'''
+# What are the odds someone can wield Excalibur? '''Zero'''
+# Who caused the Mana Incursion in the land now known as the Wasteland? '''Orsted'''
+# What did Fred find in the ancient vault? '''Armor.'''
+# What did the Slayer live as, after King Uther's reign? '''Paul Monroe'''
+# Why did Gwen leave the School of Wizardry? '''She found the Book of Prophecies'''
+# Who brought a plague to his own village? '''Greg'''
+# What is Cain's weakness? '''Nightingales'''
+|}
+
+
+==Enhancer Mechanics==
+* Enhancer has three paths to pick from with each of them having a slightly different effect on your gameplay, due to the different effects of the smites.
+
+# Holy smite
+: 
+
+
+* Which path should I pick?
+: The most recommended path is the Holy Smite one, due to the 20% damage reduction from enemies that have been holy smitten as well as a 60% slow. It's a very welcome survivability upgrade in any gamemode.
+
+
+: The cold smite path is not as useful, mainly due to the fact it's ability to freeze has a cooldown, but since it also gets you 30 extra mana if an enemy is already frozen in the area. It's not too bad either and can be considered if you are looking to play something a bit more off meta.
+
+: Finally, the wind smite path is generally only used with Percival {{Icon|Percival Icon.png}} DPS compositions and is generally regarded to be a little weaker than the other two paths, due to the knockup not being that useful all things considered, as well as Percival already being an incredibly niche DPS hero.
+
+
+== World Tree Respecs ==
+
+*What is respeccing?
+: Respeccing is when you reset your entire tree and get all of your apples on hand
+: It Costs 50 rubies per apple up to a maximum of 1000 rubies
+
+* When should I respec?
+: The general consensus is to respec when every apple available to you is worth less than 50 days
+
+* How do I know what to respec into?
+: This is where we use what is called a World Tree Planner
+⚠️ '''To do next'''
+
+
+== Your First Tree==
+*    The current recommended first WT build is: 
+TE1, BV1, AC1, AC2, IN1, RD1, RD2, BL1, TD1, IN2, TE2, SMITE, BT1, BT2, IN3 and finally TE3.
+
+* If you have more than nine '''15* Heroes''', you should instead go for:
+: IN1, RD1, AS1, RD2, TE1, BV1, AC1, AC2, BL1, TD1, IN2, TE2, SMITE, BT1, BT2, IN3 and finally TE3.
+: '''Note: Most players nowadays do not have the resources to get RD3 or AS1. If you have enough maxforce and starforce for these two nodes to be worth at least 60 days, it is recommended to take them as well.'''
+
+* This is a 18-20 apple path depending on if you took RD3 and AS1. Thanks to the abbreviations above, you now know what nodes to take, but I would like to explain this guide a little more in detail.
+
+* After the guide, how can I know which node I should take next?
+: It really isn't rocket science so don't worry! Just click on every available node and see which gives you the most days. There are some exceptions, but if you keep reading you should be able to understand what they are.e
+[[category:World Tree]]

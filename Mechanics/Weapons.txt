@@ -1,0 +1,400 @@
+'''Weapons''' are one of the main mechanics in ''Days Bygone''. They become available for purchase after defeating the Caveman boss {{Icon|Caveman Icon.png}} on Day 5.
+
+== Overview ==
+
+=== Starting weapon ===
+Every save begins with a {{Icon|TrainingSword Icon.png}} Training Sword, a level 1 Common weapon. Exactly one Training Sword currently exists per account, and there is no known way to obtain a second copy. Players interested in collecting are advised not to sell it.
+
+Each weapon has a level, a rarity, and a set of stats. A weapon's level is generally tied to the maximum day reached at the time it is obtained, typically within ±2 levels; exceptions are listed under [[#World Weapons|World Weapons]] below. Stats improve with level, so a level 100 weapon generally outperforms a level 50 weapon of the same type. Certain stats are capped to prevent unlimited scaling, with critical chance modifiers being a common example.
+
+=== Acquiring weapons ===
+{{Icon|Crate Resource.png}} Weapon crates are the primary way to obtain weapons. One crate is awarded for every boss defeated in Campaign, roughly once every 5 days of progress. The reward can be doubled by watching a rewarded ad or, with the Ad Supporter pack, by pressing the "2x" button. Crates are one of the best sources of {{Icon|Ruby Resource.png}} Rubies, so doubling them is recommended whenever possible.
+
+A '''Golden Spin''' converts 50 crates into one guaranteed, random Legendary weapon, similar to a guaranteed Epic 10-pull in other gacha systems. There are no weapon banners or rate-ups, so every Legendary weapon has an equal chance of being selected. A Golden Spin also returns a random amount of rubies, ranging from 50 to 100 with a median around 80, representing the rubies that would otherwise come from selling the 50 crates' worth of weapons individually. Opening the same 50 crates one at a time can yield slightly more rubies on average, but without a guaranteed Legendary and at a significant time cost, so Golden Spins are generally recommended whenever a new weapon is needed.
+
+{{Icon|CrateVoid Resource.png}} '''Void Crates''' are a separate crate type available in the Daily Deals shop after reaching Void 10, priced at 150 to 200 regular crates depending on the deal's rarity. Each Void Crate yields one [[#World weapons unlocked in Void|Void weapon]]. See [[#Void Crate buying]] in the Strategy section below for guidance on which price point to buy at.
+
+== Rarities and scaling ==
+Weapons are grouped into five rarities: Common, Rare, Epic, Legendary, and World. Higher rarities generally have stronger scaling, and rarities below Legendary become largely redundant past approximately day 500.
+
+Scaling can still vary within the same rarity, and even between rarities. For example, the Common rarity Glock has a higher base +Damage stat than the Legendary Mjolnir, though this is a direct result of Glock's Compress ability funnelling all of its damage into a single projectile, not a sign that Glock is actually the stronger weapon overall (see [[#Weapon abilities|Weapon abilities]] below).
+
+Galatine is a notable exception in the opposite direction: its scaling is extremely strong early on, and the earlier it is obtained, the more overpowered it is relative to same-level weapons. It remains arguably stronger than the average Legendary weapon until around day 3500. After that point its +Damage scaling gradually falls behind, eventually reaching roughly 10x less +Damage than an average Legendary weapon by around day 8000. Its unique ability is intended to help offset this later falloff.
+
+For most of the game, a weapon's +Damage stat functions as an additive damage source that is then multiplied by skills such as [[Untapped Power]] {{Icon|UntappedPower Skill.png}}. It remains the stat to prioritize until the Smite and Bloodthirster nodes are unlocked in [[World Tree]], around day 14000 (see [[#Smite and Bloodthirster]]).
+
+=== Weapon abilities ===
+Most weapons have a unique ability that changes how they function. The table below lists which ability (if any) each weapon carries. Common, Rare, Epic, and Legendary weapons are fully documented; World weapon abilities are still being filled in.
+
+Note that Beginner Sword below is a regular, repeatable Common weapon, and is a different item from the unique starting Training Sword described above.
+
+{| class="wikitable"
+! Icon !! Weapon !! Rarity !! Stat bonuses !! Ability
+|-
+| {{Icon|TrainingSword Icon.png}} || Training Sword || Common || +Damage, +1% Crit Chance || -
+|-
+| {{Icon|BeginnerSword Icon.png}} || Beginner Sword || Common || +Damage, +Agility || -
+|-
+| {{Icon|Cleaver Icon.png}} || Cleaver || Common || +Damage || Cleave
+|-
+| {{Icon|Axe Icon.png}} || Axe || Common || +Damage || -
+|-
+| {{Icon|Pickaxe Icon.png}} || Pickaxe || Common || +Damage, +Knockback || -
+|-
+| {{Icon|Shuriken Icon.png}} || Shuriken || Common || +Damage, +Crit || Shadow
+|-
+| {{Icon|MakeshiftBow Icon.png}} || Makeshift Bow || Common || +Damage, +Agility || -
+|-
+| {{Icon|Boomerang Icon.png}} || Boomerang || Common || +Agility || Bouncy
+|-
+| {{Icon|Glock Icon.png}} || Glock || Common || +Damage || Compress
+|-
+| {{Icon|Longsword. Icon.png}} || Longsword || Rare || +Damage, xCrit Damage || -
+|-
+| {{Icon|WushuSpear Icon.png}} || Wushu Spear || Rare || +Damage, +Crit || -
+|-
+| {{Icon|CrimsonBow Icon.png}} || Crimson Bow || Rare || +Damage, +Agility, +Health || -
+|-
+| {{Icon|P90 Icon.png}} || P90 || Rare || +Agility || Piercing
+|-
+| {{Icon|Mk2Grenade Icon.png}} || Mk 2 Grenade || Rare || +Damage || Explosive
+|-
+| {{Icon|Kunai Icon.png}} || Kunai || Rare || +Damage, +Crit || Shadow II
+|-
+| {{Icon|Sharanga Icon.png}} || Sharanga || Epic || +Damage || Levitation
+|-
+| {{Icon|Harlott Icon.png}} || Harlott || Epic || +Damage, +Mana, +Projectile || Homing
+|-
+| {{Icon|Rhongomiant Icon.png}} || Rhongomiant || Epic || +Damage, +Crit || Floating
+|-
+| {{Icon|Ascalon Icon.png}} || Ascalon || Epic || +Damage, +Agility, +Projectile || Bouncy
+|-
+| {{Icon|AK47 Icon.png}} || AK-47 || Epic || +Damage || Piercing
+|-
+| {{Icon|SkySabre Icon.png}} || Skysaber || Epic || +Damage || Pulsing
+|-
+| {{Icon|Mjolnir Icon.png}} || Mjolnir || Legendary || +Damage, +Crit || Return
+|-
+| {{Icon|Stormbreaker Icon.png}} || Stormbreaker || Legendary || +Damage, +Health || Storm
+|-
+| {{Icon|Dragunov Icon.png}} || Dragunov || Legendary || +Damage, +Crit || Compress II
+|-
+| {{Icon|Durendal Icon.png}} || Durendal || Legendary || +Damage, +Projectile || Levitation II
+|-
+| {{Icon|Bazooka Icon.png}} || Bazooka || Legendary || +Damage, xCrit Damage || Explosive II
+|-
+| {{Icon|Minigun Icon.png}} || Minigun || Legendary || +Damage, +Agility || Ramp Up
+|-
+| {{Icon|EternalGauntlet Icon.png}} || Eternal Gauntlet || Legendary || +Damage, xCrit Damage || Beam
+|-
+| {{Icon|Aldan Icon.png}} || Aldan || Legendary || +Damage, +Mana || Magic
+|-
+| {{Icon|Galatine Icon.png}} || Galatine || Legendary || +Damage || Sunshine
+|-
+| {{Icon|Caladbolg Icon.png}} || Caladbolg || Legendary || +Damage, +Crit || Cleave II
+|-
+| {{Icon|Excalibur Icon.png}} || Excalibur || Legendary || +Damage, +Agility || Piercing II
+|-
+| {{Icon|RuinedExcalibur Icon.png}} || Ruined Excalibur || World (Cyber) || x4 Agility || Piercing III
+|-
+| {{Icon|Nullsaber Icon.png}} || Nullsaber || World (Cyber) || x1.2 Health, x1.2 Mana || Pulsing II
+|-
+| {{Icon|InvertedSpearOfHell Icon.png}} || Inverted Spear of Hell || World (Dark) || x8 Agility || Invertion
+|-
+| {{Icon|RightHandOfGod Icon.png}} || Right Hand of God || World (Dark) || x8 Agility || Providence
+|-
+| {{Icon|VoidExcalibur Icon.png}} || Void Excalibur || World (Void) || x8 Agility || Prismatic
+|-
+| {{Icon|GaeBolg Icon.png}} || Gae Bolg || World (Void) || x16 Crit, -16x Damage || Compress III
+|-
+| {{Icon|Voidan Icon.png}} || Voidan || World (Void) || +1000 Mana, x1.5 Mana || Magic
+|-
+| {{Icon|VoidSaber Icon.png}} || Voidsaber || World (Void) || x1.3 Health, x1.3 Mana || Pulsing III
+|-
+| {{Icon|Vollstandig Icon.png}} || Vollstandig || World (Void) || x1.5 Health || Stand
+|}
+
+Stat bonuses and abilities for Common, Rare, Epic, and Legendary weapons are fully documented from the in-game weapon Journal.
+
+Each ability's effect is explained below:
+
+{| class="wikitable"
+! Ability !! Effect
+|-
+| Beam || Concentrates damage into a single beam.
+|-
+| Bouncy || Bounces off the edges of the screen.
+|-
+| Cleave || Cleaves through enemies upon dealing the killing blow, dealing 20% damage per enemy pierced.
+|-
+| Cleave II || When the killing blow is dealt, the weapon stays behind and cleaves nearby enemies.
+|-
+| Compress || Compresses damage into a single projectile, fired at the weapon's base Agility rate.
+|-
+| Compress II || Compresses damage into a single piercing projectile, fired at the weapon's base Agility rate.
+|-
+| Compress III || Compresses damage into a single projectile, fired at the weapon's base Agility rate.
+|-
+| Explosive I || Deals 10% damage to nearby enemies on impact.
+|-
+| Explosive II || Deals 50% damage to nearby enemies on impact.
+|-
+| Floating || Floats towards the targeted location.
+|-
+| Homing || Homes in on the targeted location.
+|-
+| Inversion || +100% Dodge for the first 30s of the battle, before gradually decaying to +0% Dodge for the next 30s of the battle.
+|-
+| Levitation || Lets the player control a single levitating projectile.
+|-
+| Levitation II || Lets the player control levitating projectiles that spin faster based on Agility.
+|-
+| Magic || Deals 100% damage to nearby enemies over 1.0s at the target location.
+|-
+| Piercing I || Deals 20% damage per enemy pierced.
+|-
+| Piercing II || Deals 90% damage per enemy pierced.
+|-
+| Piercing III || Deals 90% damage per enemy pierced + ignoring orbitals.
+|-
+| Prismatic || King Arthur's light-imbued projectiles also apply ice, fire, and lightning stacking effects.
+|-
+| Providence || Grants the user protection against Mana threats.
+|-
+| Pulsing || Compresses damage into a single piercing projectile that pulses once per second.
+|-
+| Pulsing II || Compresses damage into a two piercing projectiles that pulses twice per second.
+|-
+| Pulsing III || Compresses damage into a three piercing projectiles that pulses thrice per second.
+|-
+| Ramp Up || Damage and Agility ramp up from 50% to 200% the longer the weapon keeps firing.
+|-
+| Return || Projectiles arc back toward the defender, piercing enemies along the way, dealing 90% damage per enemy pierced.
+|-
+| Shadow || Projectiles gain a shadow that deals an additional 25% damage.
+|-
+| Shadow II || Projectiles gain a shadow that deals an additional 50% damage.
+|-
+| Stand || Shoots a singular piercing projectile that has a chance to summon up to 4 additional piercing projectiles at random, when an enemy is hit. 
+|-
+| Storm || A combination of Piercing I, Explosive I, and Bouncy.
+|-
+| Sunshine || Damage gradually grows up to 500% throughout the battle, briefly becoming an invincible incarnation of power for 1.0s, before gradually falling back to 100%.
+|}
+
+Several abilities have multiple levels, with the higher-level version generally appearing on a higher-rarity weapon and carrying a stronger effect: Compress / Compress II, Cleave / Cleave II, Piercing / Piercing II, Explosive / Explosive II, Levitation / Levitation II, and Shadow / Shadow II, etc.
+
+Piercing weapons are particularly valuable for Smite and Bloodthirster stacking (see [[#Smite and Bloodthirster]]).
+
+== Caladbolg ==
+Aside from the Training Sword, Caladbolg is the only weapon in the game not obtained from crates. It can be bought for 200 {{Icon|Fossil Resource.png}} Fossils in the Expedition shop, a requirement that becomes achievable around day 300.
+
+Caladbolg's scaling falls behind other Legendary weapons over time. By day 1500 it scales comparably to an Epic weapon, and most players stop using it from that point onward. It is also capped at level 3000. Its ability, Cleave II, causes it to stay behind after a killing blow and cleave nearby enemies (see [[#Weapon abilities|Weapon abilities]] above).
+
+<!-- CATATAN: menurut Death ini "a really weird weapon in the early game sense"
+dan ada banyak hal lain yang perlu dibahas soal Caladbolg, tapi detailnya belum
+disebutin di screenshot. Tambahin di sini kalau lo punya infonya. -->
+
+For guidance on whether to save crates instead of relying on Golden Spins or Caladbolg, see [[#Crate-saving and Golden Spin frequency]].
+
+== Gold stat ==
+Reaching day 3000 unlocks the '''Gold''' stat, a second additive damage source alongside weapons. Community testing indicates that Gold does not actually overtake weapons as a damage source as long as new weapons are obtained reasonably often, which there is generally little reason not to do by that point in the game; in that case, weapons continue to outscale Gold. Gold mainly serves as a fallback additive damage source for players who are not regularly rolling for new weapons.
+
+== World Weapons ==
+'''World weapons''' are obtained outside the Golden Spin pool, typically through an upfront crate cost or a crafting process. They do not refund rubies when purchased, so their crate cost is a direct opportunity cost: on average, 1 crate is worth approximately 1.6 rubies.
+
+{| class="wikitable"
+! Weapon !! Unlock !! Cost !! Key effect
+|-
+| Ruined Excalibur || Cyber 0 || 50 crates || x4 Agility; counts as an Excalibur for [[King Arthur]]
+|-
+| Nullsaber || Cyber 10 || 50 crates || x1.2 Health, x1.2 Mana; required to unlock [[Orsted]]
+|-
+| Inverted Spear of Hell (ISOH) || Day 8000 || 25% of total crates + 150 crates + Ruined Excalibur + Cursed Shackle || Immune to all damage for the first 30s of a day; x8 Agility; counts as an Excalibur
+|-
+| Right Hand of God (RHOG) || Day 8000 || 25% of total crates + 150 crates + Ruined Excalibur + Ancient Root || Prevents Manaeaters from siphoning Mana; x8 Agility; counts as an Excalibur
+|-
+| Void Excalibur || Void 10 (~day 18750) || 1 Void Crate || x8 Agility; Prismatic lets King Arthur stack for Joan of Arc, Zeus, Boreas, Daryon Devilkin
+|-
+| Gae Bolg || Void 10 (~day 18750) || 1 Void Crate || x16 Critical Chance, -16x damage; key for Abel Nightmares Fossil gain
+|-
+| Voidan || Void 10 (~day 18750) || 1 Void Crate || +1000 flat Mana, x1.5 total Mana; large AoE, strong BT stacker
+|-
+| Voidsaber || Void 10 (~day 18750) || 1 Void Crate || x1.3 Health, x1.3 Mana; weak BT stacking
+|-
+| Vollstandig || Void 10 (~day 18750) || 1 Void Crate || x1.5 Health; strong Ophelia/Bellona/Cyber synergy, above-average BT stacking
+|}
+
+=== World weapons unlocked in Cyber ===
+
+==== Ruined Excalibur ====
+Ruined Excalibur is intended to give [[King Arthur]] {{Icon|King Arthur Icon.png}} users a consistent Excalibur without relying on Golden Spin luck. It also multiplies Agility by 4, providing a moderate damage increase.
+
+Since the introduction of King Arthur's {{Icon|King Arthur Icon.png}} ''Book of Prophecies'' {{Icon|Artifact KA BookOfProphecies(1).svg}} artifact, Ruined Excalibur has become significantly less essential. Buying more than one copy is not recommended.
+
+'''Cost:''' 50 {{Icon|Crate Resource.png}} crates<br>
+'''Unlocks after:''' Cyber 0
+
+==== Nullsaber ====
+Nullsaber is not especially strong relative to its crate cost, but its x1.2 Health and x1.2 Mana multipliers make it a reasonable survivability pick. A copy is also required to unlock [[Orsted]] {{Icon|Orsted Icon.png}}. Since it is not significantly stronger than a typical Golden Spin weapon, buying more than one is not recommended.
+
+'''Cost:''' 50 {{Icon|Crate Resource.png}} crates<br>
+'''Unlocks after:''' Cyber 10
+
+=== World weapons unlocked in Dark ===
+Dark-tier World weapons are crafted 200 levels ahead of the player's maximum day. For example, crafting one at day 10000 produces a level 10200 weapon. Both weapons listed here also contribute to [[Arthur Pendragon]] {{Icon|Arthur Icon.png}}'s passive ability.
+
+==== Inverted Spear of Hell ====
+Inverted Spear of Hell (ISOH) is a powerful weapon that pairs particularly well with [[Abel]] {{Icon|Abel Icon.png}}. Its ability grants immunity to all damage for the first 30 seconds of each day, and it also provides x8 Agility while counting as an Excalibur for [[King Arthur]] {{Icon|King Arthur Icon.png}} users.
+
+Its crate cost is very high, making it mainly worthwhile for players already low on crates who want to push quickly toward [[World Tree]]. If purchased, buying more than one copy is not recommended.
+
+'''Cost:''' 25% of total {{Icon|Crate Resource.png}} crates + 150 crates + a Ruined Excalibur + {{Icon|CursedShackle Catalyst.png}} Cursed Shackle (amount scales with maximum day)<br>
+'''Unlocks at:''' Day 8000
+
+==== Right Hand of God ====
+Right Hand of God (RHOG) is a later-game alternative to ISOH, sharing its x8 Agility bonus and Excalibur classification. Its ability instead fully prevents {{Icon|Manaeater Icon.png}} Manaeaters from siphoning Mana.
+
+RHOG's extremely high cost makes it difficult to justify, and it is weaker than ISOH during the early game.
+
+'''Cost:''' 25% of total {{Icon|Crate Resource.png}} crates + 150 crates + a Ruined Excalibur + {{Icon|AncientRoot Catalyst.png}} Ancient Root (amount scales with maximum day)<br>
+'''Unlocks at:''' Day 8000
+
+=== World weapons unlocked in Void ===
+Like Dark weapons, Void weapons are crafted 200 levels ahead of the player's maximum day. Buying one at day 20000 produces a level 20200 weapon. See [[#Void Crate buying]] in the Strategy section for guidance on when to buy a Void Crate.
+
+==== Void Excalibur ====
+Void Excalibur offers little for most heroes but is by far the strongest weapon for [[King Arthur]] {{Icon|King Arthur Icon.png}} users. It multiplies Agility by 16x, and its Prismatic ability lets King Arthur stack for [[Joan|Joan of Arc]] {{Icon|Joan of Arc Icon.png}}, [[Zeus]] {{Icon|Zeus Icon.png}}, [[Boreas]] {{Icon|Boreas Icon.png}}, and [[Daryon Devilkin]] {{Icon|Daryon Devilkin Icon.png}}, making King Arthur one of the strongest late-game DPS options.
+
+It also contributes to [[Arthur Pendragon]] {{Icon|Arthur Icon.png}}'s passive, which scales damage per Excalibur discovered. Due to the ruby opportunity cost, repeated Void weapon purchases are not recommended until progress slows significantly, around day 40000.
+
+==== Gae Bolg ====
+Gae Bolg (GB) is one of the most important weapons in the game due to its role in boosting Fossil gain through [[Abel Nightmares]]. It multiplies critical chance by 16x while dealing 16x less damage per hit; the increased critical chance keeps its overall scaling roughly in line with other weapons. Gae Bolg is generally recommended as the first Void weapon purchase (see [[#Void weapon acquisition order]]).
+
+==== Voidan ====
+Voidan is a strong Bloodthirster stacker thanks to its large AoE. It also grants +1000 flat Mana and multiplies total Mana by 1.5x, for a minimum of 2250 Mana, improving survivability through spells and pairing well with [[Orsted]] {{Icon|Orsted Icon.png}}. It is not the highest priority Void weapon, but it remains strong throughout.
+
+==== Voidsaber ====
+Voidsaber is generally considered the weakest Void weapon, primarily due to poor Bloodthirster stacking. It remains usable in [[Cyber]] and other modes, but buying more than one is not recommended. Purchasing it shortly before a [[World Tree]] respec, once a sufficiently high-tier Critical Chance rune is already available, can help offset its stacking weakness.
+
+==== Vollstandig ====
+Vollstandig is considered the best Void weapon for non-King Arthur users, and one of the strongest overall late-game weapons. Its 1.5x Health bonus benefits survivability, [[Ophelia]] {{Icon|Ophelia Icon.png}} and [[Bellona]] {{Icon|Bellona Icon.png}} stacks, and [[Cyber]], alongside above-average Bloodthirster stacking. It is typically the Void weapon purchased most often in the late game.
+
+'''All Void weapons cost:''' 1 {{Icon|CrateVoid Resource.png}} Void Crate (150 to 200 regular crates)<br>
+'''Unlocks after:''' Void 10, approximately day 18750
+
+== Smite and Bloodthirster ==
+'''Smite''' is a [[World Tree]] node that gives a small chance to inflict a permanent debuff causing an enemy to take 100x more damage. The chance scales at 0.01% per 1% of critical chance above 200%, so a strong {{Icon|CriticalChance Rune.png}} Critical Chance rune is required to proc it consistently.
+
+'''Bloodthirster''' (BT) grants additional damage for every active Smite debuff on the map, and becomes a major source of damage starting around day 14000. This makes it one of the most important World Tree nodes, and makes weapons that can distribute Smite widely extremely valuable.
+
+Smite can normally only be distributed by the defender's weapon, by [[King Arthur]] {{Icon|King Arthur Icon.png}} via his 4-star Mimic node, or by 15-star [[Dash]] {{Icon|Dash Icon.png}} via his Artifact. Because Smite needs to reach the entire map, any weapon that cannot pierce is unsuitable for Bloodthirster stacking.
+
+=== Weapons to avoid after unlocking Bloodthirster ===
+After unlocking BT1, the following Golden Spin weapons are no longer recommended for Campaign:
+* Dragunov fires only one projectile per second, making it poor for BT stacking.
+* Galatine remains strong in Expedition (see [[#Galatine stalling]]), but is no longer recommended in Campaign.
+* Bazooka is theoretically viable, but impractical to use effectively.
+* Durendal spins too slowly to stack BT effectively.
+* Minigun is viable with [[King Arthur]] as the main DPS hero, since it also increases his attack speed, but not recommended for other heroes.
+
+After reaching BT3+, GW2+, or SM2+ in [[World Tree]], Galatine becomes unnecessary specifically in Nightmares, since heroes become the primary damage source and a dedicated stacking weapon can be used instead. Galatine remains the strongest weapon for non-Nightmare Expedition modes.
+
+=== Weapons for low Critical Chance runes ===
+If a Critical Chance rune is too weak to stack Bloodthirster reliably, the following weapons can help:
+* Eternal Gauntlet provides x4 Critical Chance, though its beam attack fires relatively slowly.
+* Stormbreaker's Storm ability provides strong stacking, and its Bouncy ability is also powerful.
+* Aldan's 200 Mana aids stalling, and it has a large AoE.
+
+Golden Spin weapons not listed above are generally fine for Bloodthirster stacking.
+
+=== World weapons for Bloodthirster stacking ===
+Most World weapons stack Bloodthirster well, with the exception of Nullsaber and Voidsaber.
+
+{| class="wikitable"
+! Tier !! Weapons !! Notes
+|-
+| Best || Voidan, Gae Bolg || Strongest BT stackers among World weapons
+|-
+| Strong || Vollstandig || Next-best option
+|-
+| Equal, moderate || RHOG, ISOH, Ruined Excalibur || All count as Excaliburs; stack BT at the same rate
+|-
+| Weakest || Nullsaber, Voidsaber || Slowed by their Compress ability
+|}
+
+== Strategy ==
+
+=== Crate-saving and Golden Spin frequency ===
+Saving crates is less important than it used to be, since crates and Golden Spins are a fast way to accumulate rubies for awakening rerolls, Elixir walls, Elixir generation upgrades in [[Cyber]], and other purchases. It is still worth keeping a reserve of crates as an emergency ruby source for situations requiring immediate spending.
+
+A reasonable guideline is to roll for a new Legendary weapon via Golden Spin every 300 to 500 days, though rolling more frequently is also viable. Caladbolg can be skipped entirely as long as crate supply is managed carefully.
+
+The specific Legendary weapon obtained generally does not matter, except for a Galatine obtained after roughly day 3500. Before that point, Galatine is very strong, and often stronger than other Legendary weapons, in Campaign. Afterward it should be kept specifically for Galatine stalling (see below) rather than used as a main weapon, with another Legendary rolled in its place.
+
+=== Void Crate buying ===
+Void Crates are generally best bought when priced at 150 regular crates, sometimes referred to in the community as a 150 crate deal, though this is just a loose guideline rather than a strict rule, and exceptions exist.
+
+If the next 150 deal is still far away, paying up to around 160 crates for a first Void weapon, typically Gae Bolg, can be a reasonable trade-off rather than waiting it out. Players who buy rubies with real money generally do not need to worry about crate cost at all, and can buy Void weapons regardless of price.
+
+=== Galatine stalling ===
+Galatine stalling is a strategy primarily used in Expedition, particularly for Nightmares and for extending push time in other Expedition modes to gain additional {{Icon|FatesOffering Resource.png}} offerings. It relies on heroes with heavy crowd control to repeatedly trigger Galatine's ability, letting it deal far more damage than other weapons and yielding more bones and additional time.
+
+Galatine is the strongest weapon for Expedition, and is also arguably the strongest Legendary weapon in Campaign while its scaling holds up, roughly until day 3500. After that point its damage falls off relative to other Legendary weapons, eventually reaching roughly 10x lower by around day 8000. From then on it is no longer viable as a main Campaign weapon, though it remains the strongest option for stalling and for non-Nightmare Expedition modes.
+
+=== Heroes that benefit from discovered weapons ===
+[[Voidsmith Zare]] {{Icon|Voidsmith Zare Icon.png}} is one of the main reasons to eventually collect every Void weapon, even the comparatively weak ones. At 15-star, Zare's evolution (100 {{Icon|TicketVoid Resource.png}} Void Tickets) increases Fossil gain by 7% per Void weapon discovered while he is in the active party.
+
+For comparison, a 13-star [[Abel]] {{Icon|Abel Icon.png}} with every loot node active provides roughly a 15% Fossil boost, but also makes Nightmares noticeably harder and additionally boosts Key gain. Zare's bonus comes with less downside, and the two heroes can be combined for a stronger overall boost, making Void rune farming considerably easier.
+
+[[Arthur Pendragon]] {{Icon|Arthur Icon.png}} similarly benefits from discovered weapons: at 15-star, he provides a free 2x damage boost per Excalibur discovered. This bonus is smaller than Zare's and more expensive to fully unlock, since ISOH and RHOG also count as Excaliburs. The regular, Ruined, and Void Excalibur are relatively easy to obtain, but the two Dark-tier Excaliburs are generally not worth pursuing before day 40000 unless rubies are spent directly to accelerate them.
+
+=== Void weapon acquisition order ===
+There is no strict required order for Void weapons, but a few priorities are commonly recommended:
+* Obtain Gae Bolg first, as early as possible, for its role in [[Abel Nightmares]]; it remains one of the best Nightmare weapons in the game long-term.
+* Time a Voidsaber purchase close to a [[World Tree]] respec, once a sufficiently high-tier Critical Chance rune is already available, to offset its weak BT stacking.
+* Keep Vollstandig once obtained, since its Health bonus can help clear certain T11 Hunt bosses.
+* Hold each Void weapon for at least 1000 days before purchasing another, and avoid additional Void weapon purchases before roughly day 40000. Gae Bolg specifically may need to be refreshed around day 20000.
+
+== Changelog ==
+{| class="wikitable"
+! Game Version !! Content
+|-
+| 1.13.13 || New Legendary Weapon: Galatine.
+|-
+| 1.14 || Weapon inventory max slots up to 40.<br>Fixed Galatine at low wave counts.<br>Galatine's effect now pierces through orbitals.
+|-
+| 1.17.8 || Weapon Runes opened up for all rarities (4). Legendary Weapons damage up (Galatine down starting from around 3.3k to 3.4k, up prior).
+|-
+| 1.23 || New Weapon Crate "Golden Spin": for 50 crates, obtain a guaranteed Legendary + 50 to 100 rubies.
+|-
+| 1.24.0 || Added a new weapon exclusive to the Void continent: Void Excalibur.
+|-
+| 1.25.0 || Added a new Void weapon: Void Aldan.<br>Added a new Epic weapon: AK-47 (Piercing ability).<br>Added Piercing III to Void Excalibur, now ignores orbitals.
+|-
+| 1.28.0 || Added Legendary Weapon: Ruined Excalibur, unlocked by clearing Cyber 0. Usable with King Arthur's Mimic ability.
+|-
+| 1.29.0 || Updated Mk 2 Grenade sprite.<br>Added a new weapon archetype: Pulsing.<br>Added 3 new Pulsing weapons: an Epic weapon (Skysaber), a Wasteland weapon, and a Void weapon.
+|-
+| 1.33.0 || When doubling loot, the next screen now shows the multiplied total instead of "x2" (e.g. 2 instead of 1x2 Weapon Crates).<br>Voidsaber now fires 3 piercing projectiles instead of a single global projectile (Nullsaber now fires 2 piercing projectiles).
+|-
+| 1.35.0 || Added Gae Bolg, a new Void weapon.<br>Increased Voidsaber Crit from 240% to 8.00K%.
+|-
+| 1.36.0 || Added Vollstandig, a new Void weapon.<br>Updated Void Weapon Merchant.<br>Void Weapons now have Difficulty, BT, and Smite ratings, plus a brief description as a general guide.
+|-
+| 1.38.0 || Voidsaber damage brought in line with other Void Weapons.<br>Voidan now gives 2.00K Mana instead of 200 Mana.<br>Void Excalibur now gives x16 Agility instead of 70 to 80 Agility.
+|-
+| 1.39.0 || Ruined Excalibur +Agility changed from flat Agility to x4 Agility.<br>Minigun +Agility is now capped at 30.
+|-
+| 2.4.0 || Nullsaber: removed +Crit, added x1.2 Health and x1.2 Mana.<br>Vollstandig: removed +2.60K Health.<br>Voidan: +2000 Mana changed to +1000 Mana, added x1.5 Mana.<br>Voidsaber: removed +Crit, added x1.3 Health and x1.3 Mana.
+|-
+| 2.6.0 || Excalibur and Durendal visual update.<br>Added a new Legendary Weapon: Eternal Gauntlet.
+|-
+| 2.6.4 || Mjolnir visual update.<br>Mjolnir now applies Knockback.<br>Added a new Legendary Weapon: Stormbreaker.
+|-
+| 2.9.0 || Void Excalibur gained a new passive, Prismatic: King Arthur's light-imbued projectiles also apply ice, fire, and lightning stacking effects.
+|-
+| 2.10.0 || Void Excalibur Agility x16 > x8.
+|}
+
+[[Category:Mechanics]]

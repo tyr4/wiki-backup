@@ -1,0 +1,238 @@
+WIP 
+
+<big>Spells in Days Bygone can have a variety of uses 
+<br>❗NOTE: All stats below assume MAX level at 5 stars & awakened Inner Demons {{Icon|InnerDemons_Skill.png}}.</big>
+
+== Tier 1 Spells ==
+{{Icon|Gust_Icon.png}} '''<big>Gust</big>''' ''- Deals x1.5 damage to enemies in a horizontal line and knocks them back by 3.0 units.''
+
+<br><span style="color:#0bb8e0;">'''<small>🔵</small> 32 Mana</span> ⠀⠀|⠀  <small>⌛</small> <span style="color:#f5a356;"> <span style="color:#f5a356;">2.5 sec cooldown</span>'''
+
+* Very low cooldown spell that is useful for knocking back enemies such as Ghouls & Caveman boss in Labyrinth in order to live longer 
+* {{Icon|FatesOffering Resource.png}} '''Labyrinth''':  
+
+{{Icon|IceShard_Icon.png}} '''<big>Ice Shard</big>''' ''- Deals x2.0 damage to enemies in a target area and freezes them for 5.0s.''
+
+<br><span style="color:#0bb8e0;">'''<small>🔵</small> 34 Mana</span>  ⠀|⠀  <small>⌛</small> <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* One of the most useful spells in the entire game with its low Mana</span> cost & low cooldown with great CC capability
+* {{Icon|FatesOffering Resource.png}} '''Labyrinth''':  
+
+{{Icon|Genesis_Icon.png}} '''<big>Genesis</big>''' ''- Deals x4.0 damage over 3.0s to enemies in a vertical line and slows them for 60%.''
+
+<br><span style="color:#0bb8e0;">'''<small>🔵</small> 32 Mana</span>  ⠀|⠀  <small>⌛</small> <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* Niche low cooldown spell that is useful for slowing enemies in Labyrinth such as Ghouls, Lucifer boss, and helpful for slowing enemies for Clarissa in order to deal Crit Dmg
+* {{Icon|FatesOffering Resource.png}} '''Labyrinth''':  
+ 
+{{Icon|Zap_Icon.png}} '''<big>Zap</big>''' ''- Deals x4.0 (+20% enemy current Health) damage to all enemies within a small radius.''
+
+<br><span style="color:#0bb8e0;">'''<small>🔵</small> 10% Mana or 32 Mana</span>  ⠀|⠀  <small>⌛</small> <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* Extremely valuable low cooldown currentHP% spell 
+* {{Icon|FatesOffering Resource.png}} '''Labyrinth''':  
+
+{{Icon|Fireball_Icon.png}} '''<big>Fireball</big>''' ''- Deals x3.0 (+3% enemy maximum Health) damage to enemies in a target area.''
+
+<br><span style="color:#0bb8e0;">'''<small>🔵</small> 10% Mana or 42 Mana'''</span>  ⠀|⠀  <small>⌛</small> <span style="color:#f5a356;"> 2.0 sec cooldown'''
+
+* Useful in the ultra earlygame(first 1 or 2 hundred days) to crit when you you have low crit chance/low firerate of projectiles.
+* Generally a very weak max hp% option, only being used in '''Labyrinth.'''
+* {{Icon|FatesOffering Resource.png}} '''Labyrinth''':
+
+== Tier 2 Spells ==
+{{Icon|Gale_Icon.png}} '''<big>Gale</big>''' ''- Deals x2.5 damage to all enemies in the battlefield and knocks them back by 4.0 units.''
+<br><span style="color:#0bb8e0;">'''🔵 50 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* Decent spell with a low cooldown that can knockback all enemies, particularly useful for warmongers
+
+{{Icon|GlacialPrison_Icon.png}} '''<big>Glacial Prison</big>''' ''- Deals x2.5 damage to enemies ina vertical line and freezes them for 5.0s.''
+<br><span style="color:#0bb8e0;">'''🔵 50 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* Generally worse version of '''Ice Shard''' {{Icon|IceShard_Icon.png}}, being more expensive while covering only a slightly greater area.
+* Usefull lategame for double freeze strats due to it's low cooldown.
+
+{{Icon|Deuteronomy_Icon.png}} '''<big>Deuteronomy</big>''' ''- Two rays intersect, each dealing x5.0 damage over 5.0s to enemies and slow them for 60%.''
+<br><span style="color:#0bb8e0;">'''🔵 50 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 4.0 sec cooldown'''</span>
+
+* Useless
+* Do not use this anywhere but ToT(flashbacks)
+
+{{Icon|Thunderbolt_Icon.png}} '''<big>Thunderbolt</big>''' ''- Deals x5.0 (+30% enemy current Health) damage to all enemies in a target area.''
+<br><span style="color:#0bb8e0;">'''🔵 15% Mana or 64 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 5.0 sec cooldown'''</span>
+
+* Good current hp option, greater value than '''Thunderstorm'''{{Icon|Thunderstorm_Icon.png}} on bosses and mobs '''if''' you do not struggle with non max hp immune enemies.
+
+{{Icon|Flamelance_Icon.png}} '''<big>Flame Lance</big>''' ''- Deals x4.0 (+2% enemy maximum Health) critical damage to enemies in a straight line, bouncing off walls twice.''
+<br><span style="color:#0bb8e0;">'''🔵 15% Mana or 64 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 2.0 sec cooldown'''</span>
+
+* Great max hp spell option
+* Able to be lined up for 3 consecutive hits
+* To be used in cyber to deplete excess mana(over 425 mana flamelance cost increases)
+
+== Tier 3 Spells ==
+{{Icon|Tornado_Icon.png}} '''<big>Tornado</big>''' ''- Pulls and deals x5.0 damage to all enemies in the battlefield towards the center over the next 4.0s.''
+<br><span style="color:#0bb8e0;">'''🔵 74 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Amazing spell, while it's cc ability might seem underwhelming in the early game, once you unlock stacking heroes(more specifically the fate hero zeus), this spell becomes a must have and the difference between using it and not using it is night and day.
+
+{{Icon|Blizzard_Icon.png}} '''<big>Blizzard</big>''' ''- A barrage of ice shards fall onto the battlefield, dealing x4.5 damage to all enemies and freezes them for 5.0s.''
+<br><span style="color:#0bb8e0;">'''🔵 74 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Map wide freeze spell with little use outside of the earlygame when lacking cc. Does not bypass Freeze immunity unlike as Dewitt's  {{Icon|Dewitt_Icon.png}} freeze attack(with the bottom node).
+
+{{Icon|Revelation_Icon.png}} '''<big>Revelation</big>''' ''- Blinding rays of light engulf the battlefield, dealing x5.0 damage to all enemies over 10.0s and slowing them for 60%.''
+<br><span style="color:#0bb8e0;">'''🔵 74 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Good cc option due to it's long duration and relatively low cost making it sustainable.
+* More cost effective than '''Chronicles''' {{Icon|Chronicles_Icon.png}} if you are willing to active push.
+* Effective at stalling Lucifer
+
+{{Icon|Thunderstorm_Icon.png}} '''<big>Thunderstorm</big>''' ''- A storm of thunderbolts devastate the battlefield, dealing x3.0 (+25% enemy current Health) damage to all enemies.''
+<br><span style="color:#0bb8e0;">'''🔵 25% Mana or 84 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Decent current hp option
+* Map wide attack helps if you are struggling with all mob types instead of being held back by sentinels, mana eaters and banshees.
+
+{{Icon|Armageddon_Icon.png}} '''<big>Armageddon</big>''' ''- Meteors shower the battlefield, dealing x6.0 (+3% enemy maximum Health) critical damage to all enemies.''
+<br><span style="color:#0bb8e0;">'''🔵 25% Mana or 84 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Mediocre max hp option
+* Usefull for wiping out ghouls during the Vermlion fight due to it's map wide range
+
+== Tier 4 Spells ==
+
+{{Icon|Updraft_Icon.png}} '''<big>Updraft</big>''' ''- Deals x1.0 critical damage to all enemies in the battlefield, knocking themback for 2.0 units and knocking them up for 2.0s.''
+<br><span style="color:#0bb8e0;">'''🔵 15% Mana or 64 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 5.0 sec cooldown'''</span>
+
+* Great CC spell for knocking up enemies
+* Most reliable way to knockup all mobs/bosses 
+* Only way to interrupt '''Trojan's''' minigun attack 
+
+{{Icon|Fimbulwinter_Icon.png}} '''<big>Fimbulwinter</big>''' ''- Toggle to repeatedly cast 1-3  Ice Shards {{Icon|IceShard_Icon.png}} at random, dealing x2.0 damage to enemies in a target area and freezes them for 5.0s.''
+<br>🔁<span style="color:#0bb8e0;">'''🔵 50 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 3.0 sec cooldown'''</span>
+
+* Higher Mana</span> cost version of Ice Shard {{Icon|IceShard_Icon.png}}, but has the added benefit of enabling AFK casts.
+* Decent CC option for AFK pushing if you lack cc in your team or have a great deal of mana from tome.
+* Great spell for accumulating stacks AFK for Orsted {{Icon|Orsted_Icon.png}} and Boreas {{Icon|Boreas_Icon.png}}(especially in expedition).
+
+{{Icon|Polymorph_Icon.png}} '''<big>Polymorph</big>''' ''- Converts 100% of all non-siege mobs within a radius into a fallen Angel siege that cannot be rendered immobile.''
+<br><span style="color:#0bb8e0;">'''🔵 100 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 5.0 sec cooldown'''</span>
+
+* Can be helpful in squeezing a few extra bones out of Nightmare before you die, as every mob you polymorph into a Fallen Angel counts as a kill, which in turn drops bones
+* If you are running Dash as a DPS Hero, this spell gives you the ability to manually polymorph mobs into Sieges so he can hit everything (Abel {{Icon|Abel_Icon.png}} does this automatically)
+
+{{Icon|Ragnarok_Icon.png}} '''<big>Ragnarok</big>''' ''- A storm of 100 thunderbolts devastate the battlefield, each dealing x1.0 (+10% enemy current Health) critical damage to enemies hit.''
+<br><span style="color:#0bb8e0;">'''🔵 50% Mana or 150 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* Great currentHP% spell that is extremely useful in a variety of game modes
+* 🧙‍♂️ This spell is the best Mage option to pair with Job {{Icon|Job_Stormborn_Icon.png}} for AFK play in every game mode as a Mage, and is essential for AFK rewinding & 10 minute Nightmares
+
+{{Icon|Incinerate_Icon.png}} '''<big>Incinerate</big>''' ''- Deals x10.0 (+15% enemy maximum Health) critical damage to enemies in a horizontal line.''
+<br><span style="color:#0bb8e0;">'''🔵 50% Mana or 150 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 5.0 sec cooldown'''</span>
+
+* Great maximumHP% spell that is useful in certain situations
+* Best spell to bring to take full advantage of the Cyberhex node Firewall
+
+== Void Spells ==
+
+These are all Spells that can be unlocked when you beat various Void levels. The spells do not have further upgrades needing to be bought like previous Tier 1-4 Spells. 
+
+{{Icon|Vortex_Icon.png}} '''<big>Vortex</big>''' ''- Toggle to continuously pull and deal x5.0 damage to all enemies in the battlefield towards the center over the next 4.0s.''
+<br>🔁<span style="color:#0bb8e0;">'''🔵 100 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 4.0 sec cooldown'''</span>
+
+* This spell can be unlocked for 1000 Void Shards when you reach Void 35 (Day 20000)
+* Higher Mana</span> cost version of Tornado {{Icon|Tornado_Icon.png}}, but has the added benefit of enabling AFK casts along lower cooldown, allowing for constant casting and thus faster grouping of mobs(leading to zeus ramping up more swiftly) and fae stacking.
+
+{{Icon|Seal_Icon.png}} '''<big>Seal</big>''' ''- Deals x2.0 damage to enemies in a target area and freezes them for 10.0s.''
+<br><span style="color:#0bb8e0;">'''🔵 34 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 8.0 sec cooldown'''</span>
+
+* This spell can be unlocked for 1000 Void Shards when you reach Void 105 (Day 23500)
+* More Mana</span> efficient version of Ice Shard {{Icon|IceShard_Icon.png}}, with a far longer freeze duration, but higher spell cooldown so it has less availability on-demand.
+
+{{Icon|Chronicles_Icon.png}} '''<big>Chronicle</big>''' ''- Toggle to engulf the battlefield in blinding light, dealing x5.0 damage to all enemies over 7.5 seconds and slowing them for 60%.''
+<br>🔁<span style="color:#0bb8e0;">'''🔵 74 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 7.5 sec cooldown'''</span>
+
+* This spell can be unlocked for 1000 Void Shards when you reach Void 175 (Day 27000)
+* Less Mana</span> efficient version of Revelation {{Icon|Revelation_Icon.png}}, but has the added benefit of enabling AFK casts.
+
+{{Icon|HollowPurple_Icon.png}} '''<big>Hollow Purple</big>''' ''- A destructive blast engulfs the battlefield, dealing x5.0 (+10.0% enemy current Health) critical damage to all enemies 20 times.''
+<br><span style="color:#0bb8e0;">'''🔵 90% Mana or 250 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 15.0 sec cooldown'''</span>
+
+* This spell can be unlocked for 1000 Void Shards when you reach Void 245 (Day 30500)
+* A very powerful currentHP% spell that guarantees 20 hits on all enemies on the battlefield.
+* When fighting Voidmaw {{Icon|Voidmaw_Icon.png}}, Ragnarok {{Icon|Ragnarok_Icon.png}} is actually still more effective due to how large the boss's hitbox is, she will get hit more from its 100 random bolts over Hollow Purple's 20, while being cheaper.
+* Really great spell option to utilize during Orsted's '''Seco'''</span>'''nd Wind'''
+* 🧙‍♂️ This spell is the strongest option available for Mages as a finisher spell against bosses such as Vermilion {{Icon|Vermilion_Icon.png}}.
+
+== Dark: Phase 1 Spells ==
+
+These are all Spells that can be found in the Dark Constellation skill tree, exclusively used for the Phase 1 game mode within the respective class chosen (Warrior/Magician/Archer).
+
+{{Icon|AxeThrow_Icon.png}} '''<big>Axe Throw</big>''' ''- (Warrior) Consume 24 Mana</span> to deal 100% physical damage to all enemies in a line and knock them back.''
+<br><span style="color:#0bb8e0;">'''🔵 24 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 4.0 sec cooldown'''</span>
+
+* aa
+
+{{Icon|HiltSmash_Icon.png}} '''<big>Hilt Smash</big>''' ''- (Warrior) Consume 32 Mana</span> to deal 100% physical damage to all enemies in an area.''
+<br><span style="color:#0bb8e0;">'''🔵 32 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 2.0 sec cooldown'''</span>
+
+* aa
+
+{{Icon|IronGuard_Icon.png}} '''<big>Iron Guard</big>''' ''- (Warrior) Consume 20 Mana</span> to reduce all incoming damage taken by 50% for the next 30s.''
+<br><span style="color:#0bb8e0;">'''🔵 20 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 2.0 sec cooldown'''</span>
+
+* aa
+
+{{Icon|ShootingStar_Icon.png}} '''<big>Shooting Star</big>''' ''- (Magician) Consume 16 Mana</span> to deal 150% magical damage across all enemies hit.''
+<br><span style="color:#0bb8e0;">'''🔵 16 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 2.0 sec cooldown'''</span>
+
+* aa
+
+{{Icon|BlackMass_Icon.png}} '''<big>Black Mass</big>''' ''- (Magician) Consume 32 Mana</span> to deal 100% magical damage to all enemies in an area.''
+<br><span style="color:#0bb8e0;">'''🔵 32 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 8.0 sec cooldown'''</span>
+
+* aa
+
+{{Icon|Petrify_Icon.png}} '''<big>Petrify</big>''' ''- (Magician) Consume 40 Mana</span> to deal 100% magical damage and freezes all targets in an area for 2.5s.''
+<br><span style="color:#0bb8e0;">'''🔵 40 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 8.0 sec cooldown'''</span>
+
+* 
+
+
+{{Icon|Surge_Icon.png}} '''<big>Surge</big>''' ''- (Archer) Consume 40 Mana</span> to gain +100% DEX for 10s.''
+<br><span style="color:#0bb8e0;">'''🔵 40 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 2.0 sec cooldown'''</span>
+
+* A 
+
+{{Icon|LifeFlask_Icon.png}} '''<big>Life Flask</big>''' ''- (Archer) Restores 35 Health over 3s. Killing enemies reduces cooldown by 2s per enemy killed.''
+<br><span style="color:#0bb8e0;">'''🔵 0 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 14.0 sec cooldown'''</span>
+
+* A good healing spell that can be used a number of times after killing enemies
+
+{{Icon|ManaFlask_Icon.png}} '''<big>Mana Flask</big>''' ''- (Archer) Restores 70 Health over 3s. Killing enemies reduces cooldown by 2s per enemy killed.''
+<br><span style="color:#0bb8e0;">'''🔵 0 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 14.0 sec cooldown'''</span>
+
+* A good Mana recovery spell that can be used a number of times after killing enemies
+
+== Misc. Spells ==
+
+{{Icon|Flourish_Icon.png}} '''<big>Flourish</big>''' ''- If Updraft {{Icon|Updraft_Icon.png}} is equipped, it becomes a toggeable spell that casts Flourish, dealing Adaptive damage if Morgan Le Fay {{Icon|MorganLeFay_Icon.png}} is on your team. 
+<br>🔁<span style="color:#0bb8e0;">'''🔵 15% Mana or 64 Mana</span>  ⠀|⠀  ⌛ <span style="color:#f5a356;"> 5.0 sec cooldown'''</span>
+
+* A modified version of Updraft {{Icon|Updraft_Icon.png}} that has all the same effects as the normal spell, except it is now a toggleable spell that can be casted while AFK.
+
+== Spell Strategy & Usage ==
+=== Labyrinth ===
+* {{Icon|Gust_Icon.png}} '''Gust''' and {{Icon|Genesis_Icon.png}} '''Genesis''' can both be used to stall {{Template:Text Siege Phantom}} Phantoms, allowing you to buy more time to build stacks or kill the boss.
+* The following bosses ({{Template:Text Boss Dragon}} {{Template:Text Boss Caveman}} {{Template:Text Boss Minotaur}}  can all be affected and killed solely with HP% independant of any Hero damage  {{Text Spell Zap}} '''Zap''' and {{Text Spell Fireball}} '''Fireball'''
+* ⠀⠀⠀⠀ {{Template:Text Boss Minotaur}} Minotaur can be taken care of by spamming {{Icon|IceShard_Icon.png}} and keeping all 3 permanently frozen in the back, if a Sentinel spawns you will have to Restart as they are immune to maxHP% dmg. 
+* ⠀⠀⠀⠀ {{Template:Text Boss Caveman}} Caveman will do a decent amount of damage running/bouncing off your wall but using {{Icon|Gust_Icon.png}} to push them all back can help stall. Bring along any additional CC heroes as you see fit to help buy more time.
+* {{Icon|Genesis_Icon.png}} '''Genesis''' can be used to proc Luna or Clarissa's crit condition on all labyrinth bosses allowing them to solo a room. {{Icon|IceShard_Icon.png}} '''Ice Shard''' can be used to proc Pike's as well as Luna's crit condition on freezeable bosses such as Zombies, Lucifer(with multiple attempts) and The Ancient.
+* When paired with Mikhail, {{Icon|Gust_Icon.png}} '''Gust''' allows for stalling for long periods of time on '''Neandarthal''' room without a healer which can be used to save them for later rooms.
+
+=== Vermilion ===
+* The fire spell Armageddon {{Icon|Armageddon_Icon.png}} is the most efficient way to kill Ghouls so you don't need a dedicated hero with Max hp% damage to take them out
+* {{Icon|Zap_Icon.png}} '''Zap''' is the simplest/cheapest way to stagger Vermilion when he holds his hand out and starts channeling, where Phantoms all become invincible to being killed until he stops channeling.
+* Freeze and Slow spells both affect Ghouls {{Template:Text Siege Phantom}} so you can keep them alive to build BT stacks if you are struggling, but in general you are better off outright killing them with Fire spells
+[[category:Game Mechanics]]

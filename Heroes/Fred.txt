@@ -1,0 +1,170 @@
+{{Hero infobox
+|title=Fred/Siegfried
+|image=FredEvo_Icon.gif
+
+|Rarity=Common
+|Archetype=Support
+|Catalysts={{Icon|CursedShackles Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=x1.10 / x12.2T / x10.7ab
+|Attack Speed=4.0s / 2.5s / 2.5s
+}}
+Fred is a common hero who can be evolved into '''Siegfried'''. He focuses on marking enemies and increasing the damage dealt to marked enemies.
+
+Siegfried is also able to permanently increase all mark damage globally through his '''Kakuja''' ability by killing Ghouls in Vermillion.
+
+<details> 
+<summary> Lore </summary>
+Frederick is a conceited, egocentric and spineless miner in the Miner's Guild. He has been plotting a coup for many years and plans to overthrow the current leader.
+
+One fateful day, many years ago, while delving deep into the treacherous mines, a young Fred and his crew stumbled upon an ancient vault. Entering this hidden sanctuary would end up altering the course of Fred's destiny forever.
+
+The next thing he knew, Fred found himself bruised, battered, and in a ditch outside of the mines. He never saw his crew or the treasure trove again.
+
+Feeling betrayed and abandoned, Fred was never the same after this incident and it would go on to shape him into the man he is today.
+
+----
+
+Siegfried's identity and very existence have always been shrouded in mystery. The little that is known about him, even his name, is all based on rumors.
+
+Siegfried hunts down and mercilessly slays anyone who crosses his path, as if by instinct. Those who live to tell the tale recount a figure enveloped in ancient armor, adorned with intricate engravings depicting dragons. An armor that should have been lost in the annals of time.
+
+Silent as the shadows that accompany his every step, Siegfried is a man of few words. The only time he speaks, he mutters to himself as if he's in a world of his own. His actions, his purpose, and everything about him remain concealed within the ancient armor that has become his eternal guise.
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Fred has abilities focused around marking enemies and healing.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Siegfried_SkillsImage.png|class=responsive-image]]
+</details>
+
+=== Recommended Path ===
+
+'''Bottom + Middle > Top''' is recommended.
+
+== Strategies ==
+
+=== <span style="color:#00ff88;">Pros</span> ===
+
+* Common hero, making copies easy to obtain naturally through summoning.
+* Increases all mark damage.
+* <span style="color:#00ff88;">[EVOLVED]</span> Marks never expire while Siegfried is in the party.
+* <span style="color:#00ff88;">[EVOLVED]</span> Kakuja provides a permanent global boost to mark damage, with stacks exclusively earned in Vermillion.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Weakest healer in the game, as he can only heal 10% of your missing health.
+
+=== Is Fred good? ===
+
+No. Fred has very little AoE for applying his mark, and there are much better options available.
+
+=== Is Siegfried good? ===
+
+Yes. Siegfried is useful for several reasons:
+
+* He heals for less than other options such as [[Clarissa]] {{Icon|Clarissa_Icon.png}} and [[Griflet]] {{Icon|Griflet_Icon.png}}, but he can be obtained more consistently due to being a Common hero, making him a good option during the earlier parts of the game.
+* His '''Kakuja''' provides a permanent global mark damage boost. Every Ghoul killed in Vermillion permanently increases all mark damage taken by +0.1%, even when Siegfried is not in the party. Over time, this adds up to a significant damage increase for teams that rely on marks.
+
+=== How to evolve Fred into Siegfried ===
+
+==== Purchase Requirements ====
+
+* 300 {{Icon|Amity Resource.png}}
+* Fred must be ascended to at least 5{{Icon|StarGold Resource.png}}
+
+==== Evolution Quest Guide ====
+
+# Equip Fred and [[Zare]] {{Icon|Zare_Icon.png}}. If you have [[Job Stormborn]] {{Icon|Job Stormborn_Icon.png}} with T1 Lightning {{Icon|Zap Icon.png}}, equip him as well. Fill the remaining slots with as much stall and crowd control as possible.
+# Start a dungeon floor where you cannot kill the mobs and simply survive while Zare's explosions deal damage.
+# Repeat until the quest is complete.
+
+== Kakuja – How It Works ==
+
+'''Whenever a Ghoul dies in the presence of Siegfried, he permanently absorbs them, globally increasing the damage taken of all marked enemies by +0.1% per Ghoul.'''
+
+* '''Where to gain stacks:''' Ghouls appear only in the Vermillion World Boss. Siegfried must be in the party when the Ghouls are killed, and each Ghoul killed adds to his permanent counter.
+* '''Where the bonus applies:''' The increased mark damage taken applies globally to all gamemodes and does not require Siegfried to be in the party.
+
+Because the bonus works everywhere, Siegfried is a strong long-term investment. The more you farm Vermillion, the stronger he makes all mark-based damage dealers.
+
+'''Note: Kakuja stacks can only be gained from the 3 weekly Vermillion attempts. Practice runs do NOT count.'''
+
+== Hero Team ==
+
+Siegfried {{Icon|Siegfried_Icon.png}} fits into almost any composition that needs a healer or permanent mark support. Before 11{{Icon|StarRed Resource.png}}, his attack cooldown matches the base mark duration of 3 seconds, meaning he needs another marker to keep marks active consistently.
+
+=== Vermillion ===
+
+Siegfried {{Icon|Siegfried_Icon.png}} should be used in Vermillion because Kakuja stacks can only be obtained there.
+
+[[Titor]] {{Icon|Titor_Icon.png}} can also be used to make Vermillion runs last longer. Vermillion is effectively hard-locked at 1:30, but Titor still speeds up the game, allowing more Ghouls to spawn and making Kakuja farming easier.
+
+'''Note: It is currently unknown whether this interaction is considered an exploit and it may be patched in a future update.'''
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Siegfried SkinsImage.png|class=responsive-image]]
+
+</details>
+
+{| class="wikitable"
+|+ Siegfried Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Gunmetal || 600 {{Icon|Ruby_Resource.png}} || 60 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|}
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.21.9
+|
+*Introduced Fred
+|-
+| 1.34.0
+| 
+*Expanded Lore & New Evoultion: Siegfried!
+|-
+| 1.35.0
+|
+*10% critical damage > 1% critical damage
+|-
+| 1.39.0
+|
+*Reworked Heightened Senses and Healing.
+*Heightened Senses is no longer a stacking buff, instead it now increases the mark damage of all party members by +100%.
+*Siegfried now heals you for 10% of your missing health each time his projectile lands on a marked enemy.
+*Cooldown at Maxed: 2.5s > 1.5s
+|-
+| 2.0.0
+|
+*Reverted Cooldown nodes
+*Cooldown at Maxed: 1.5s > 2.5s
+|-
+| 2.6.0
+|
+*Added Gunmetal Siegfried Skin
+|-
+| 2.8.0
+|
+*Reworked Heightened Senses into Kakuja, a new global permanent stockpiling passive that increases mark damage.
+*Kakuja gains a stack whenever a Ghoul dies in the presence of Siegfried.
+*Stacks get saved at a end of a World Boss runs and are multiplied by the number of Totem entries. Practice runs do not count.
+*Kakuja stacking officially starts on the week of 9 Feb.
+*Hero Visual Update
+
+|}
+
+[[category:Heroes]]

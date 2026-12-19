@@ -1,0 +1,191 @@
+{{General infobox
+|title=Fates
+|image=Fates Cover.png
+
+|Type=Location
+|Day Requirement=2000
+}}
+
+'''Fates''' is a continent unlocked at day '''2000''' and accessible through the World Map. It introduces two new game modes and several ways to increase ticket and Elixir gain, along with a slight boost to damage and Fossils.
+
+Fates has 10 NPCs. The first four are named after the Horsemen of the Apocalypse: Death, Pestilence, Famine, and War. Each representing one Expedition difficulty and awarding 1 {{Icon|FatesOffering Resource.png}} Offering per milestone reached.
+
+== Milestones ==
+A milestone is awarded for surviving a set amount of time in Expedition:
+
+* Every 2 hours on 🟢 Easy
+* Every 1 hour on 🔵 Normal
+* Every 30 minutes on 🟡 Hard
+* Every 15 minutes on 🔴 Hell
+
+Offerings are spent at the '''Eye of Sauron''', located between the four Horsemen, in exchange for a small reward.
+
+=== Estimating Expedition progress ===
+A [https://docs.google.com/spreadsheets/d/1x0aiaSuKNd4GlgjgZMBcXthd3KNCHxd1yeGaTyoH9xM/edit#gid=0 community-made spreadsheet] estimates how far a player should be able to reach in each Expedition difficulty, based on on-screen hit damage. Actual reachable distance is usually somewhat further than the estimate.
+
+For a Galatine stall team, Sunshine damage should be used instead of hero hit damage. For any other team, the DPS hero's hit damage is used. '''Damage Numbers''' must be enabled in the settings menu for this value to be visible.
+
+=== Hit damage ===
+Hit damage is the floating damage number that appears near an enemy when the defender or a hero attacks it. It can be measured by entering a dungeon or Expedition with only the DPS hero (or only the defender, when testing Galatine) and attacking a single enemy until the number appears.
+
+For heroes that deal MAX %HP damage alongside their normal damage, such as Nero {{Icon|Nero Icon.png}} or Saul {{Icon|Saul Icon.png}}, testing against Banshees or Manaeaters gives a more accurate reading, since both enemy types resist MAX %HP damage. For heroes that deal CURRENT %HP damage, such as Elden {{Icon|Elden Icon.png}} and Dash {{Icon|Dash Icon.png}}, testing in [[Cyber]] (if unlocked) is more accurate, since enemies there are immune to CURRENT %HP damage.
+
+== Other NPCs ==
+* The '''Frog NPC''', located at the orange door, unlocks the [[#Vermilion, the Unkillable Demon King|Vermilion]] {{Icon|Vermilion Icon.png}} fight after 1 Offering has been spent at the Eye of Sauron.
+
+[[File:Image0-1.png|thumb|Frog NPC]]
+
+* The '''Fates Merchant NPC''' shows the current hero rate-up and Labyrinth rate-up (once that mode is unlocked), and allows trading Fate Tickets {{Icon|TicketFates Resource.png}} obtained from the Labyrinth for hero copies. The Labyrinth itself unlocks at roughly day 3500, well after Fates is first reached.
+
+[[File:Image0-2.png|thumb|Fates Merchant NPC]]
+
+* The '''Cloaked NPC''' becomes available after 3 Offerings have been spent at the Eye of Sauron, and unlocks [[#Keystones|Keystones]], which grant a percentage boost to the first 1–5 rewinds of each day based on total Offerings collected.
+
+[[File:Screenshot 20260310 102858 Days Bygone2.jpg|thumb|Cloaked NPC]]
+
+* The '''Artifact NPC''' becomes available after reaching day 2500 and ascending every Legendary Hero to at least 1{{Icon|StarGold Resource.png}}. This unlocks [[#Artifacts|Artifacts]].
+
+[[File:Screenshot 20260310 103748 Days Bygone2.jpg|thumb|Artifact NPC]]
+
+=== Offering bonuses ===
+{| class="wikitable"
+! Bonus !! Effect
+|-
+| Reduced Expedition Darkness || Reduces the visual darkness effect in Expedition. Darkness has no mechanical effect on heroes or the defender's attack.
+|-
+| Beacon of Haste || Grants Expedition Speed starting from 00:00 that gradually decays toward the player's highest time, similar to the ''Speed on Rewind'' perk.
+|-
+| Realized / Disastrous Strength || Grants a 1.4x global damage multiplier (roughly equivalent to 5 days of damage), provided Hidden Strength {{Icon|HiddenStrength Skill.png}} or Explosive Strength {{Icon|ExplosiveStrength Skill.png}} is at the required level shown in the bonus description. Both skills' thresholds start at level 10,000 and increase by 10x per bonus tier; leveling past the requirement grants no extra reward. The current multiplier can be checked from the skill tab.
+|-
+| Prize of War || Grants a Fossil gain multiplier for all Expedition difficulties except Nightmare, which does not benefit from this bonus.
+|}
+
+Additional Offering milestones unlock:
+* [[#Vermilion, the Unkillable Demon King|Vermilion]] {{Icon|Vermilion Icon.png}} — after 1 Offering
+* [[#Keystones|Keystones]] — after 3 Offerings
+* The Labyrinth — after 6 Offerings
+
+There is no specific recommended order for spending Offerings; they can be used as soon as they are obtained.
+
+== Totems ==
+Totems are purchasable quality-of-life upgrades. Each provides its own buff and/or time save.
+
+{| class="wikitable"
+! Totem !! Cost !! Effect
+|-
+| Totem of Undying || 1000 {{Icon|Ruby Resource.png}} per tier (max 2) || Each tier converts one Campaign revive into an automatic, instant revive on death. Does not grant extra revives or count as a heal. Requires the Premium Supporter pack.
+|-
+| Totem of Retention || 200 {{Icon|Ruby Resource.png}} per tier (max 5) || Each tier adds 5% stat retention after rewinding, stacking with Deja Vu {{Icon|DejaVu Skill.png}}. At tier 5 with an awakened Deja Vu, retention reaches 100%.
+|-
+| Totem of Clairvoyance || 2000 {{Icon|Ruby Resource.png}} || Unlocks a second ticket rate-up for both normal and Fate Ticket banners, allowing either banner's featured hero to be summoned from both ticket pools.
+|-
+| Totem of Apathy || 300 {{Icon|Ruby Resource.png}} per tier (max 4) || Each tier adds one hour of 100% idle efficiency, up to 12 hours total (from a base of 8).
+|-
+| Totem of Nightmares || 1000 {{Icon|Ruby Resource.png}} per tier (max 2) || Each tier allows one additional Nightmare fuel to be used per run (up to 3 at tier 2, for up to 3x rewards). Does not grant extra fuel. Unused extra fuel is not lost if the run ends without Fossils.
+|-
+| Totem of Equilibrium || 500 {{Icon|Ruby Resource.png}} per tier (max 3) || Each tier reduces the time needed for a milestone on an easier difficulty, down to 15 minutes at every difficulty (Hard: 2x speed, Normal: 4x, Easy: 8x). Has no effect on bone gain.
+|-
+| Totem of Harrowing || 200 {{Icon|Ruby Resource.png}} per tier (max 2) || Each tier allows one additional Vermilion {{Icon|Vermilion Icon.png}} run per entry (up to 3x rewards at tier 2). Does not grant an extra entry.
+|-
+| Totem of Teleportation || 200 {{Icon|Ruby Resource.png}} per tier (max 3) || Each tier allows skipping one additional already-cleared Labyrinth area past a checkpoint (1/2/3 areas at tiers 1/2/3), using the heroes that originally cleared it. Purely a time-saving feature.
+|}
+
+Only the Retention Totem is generally recommended for players who do not spend money on Rubies; the other Totems are typically deprioritized until mandatory Ruby purchases are covered.
+
+[[File:Dbbg totems.png|thumb|Totem menu]]
+
+== Vermilion, the Unkillable Demon King ==
+Vermilion is a weekly boss fight unlocked after spending 1 Offering, rewarding Elixir and Tickets based on the amount of damage dealt. It can be accessed through the Frog NPC.
+
+Vermilion {{Icon|Vermilion Icon.png}} deals 10% of the wall's current HP per hit, alongside Ghouls he summons; the goal is to survive 90 seconds while dealing as much damage as possible. Three attempts are available per week; after these are used, the fight can still be entered for practice, without rewards. Leaving the fight or dying does not consume an attempt.
+
+=== Surviving the Vermilion fight ===
+The [[World Boss]] page lists spell recommendations for the fight's two main mechanics. Completing the fight once also unlocks journal entries for Vermilion and the Ghouls with general guidance.
+
+* Vermilion and his Ghouls are the only threats in the fight, and each has a different counter.
+* Vermilion's own attacks are based on current HP% and cannot reduce the wall to 0; only the Ghouls can cause a loss.
+* Ghouls are invincible while Vermilion is channeling; this can be interrupted with Lightning from heroes or spells.
+* Ghouls can only be killed with Fire or Darkness %MAX HP damage, whether through recommended spells or a hero such as Merlin {{Icon|Merlin Icon.png}}.
+
+A %CURRENT HP hero, such as Elden {{Icon|Elden Icon.png}} or (ideally) 10{{Icon|StarRed Resource.png}} Dash {{Icon|Dash Icon.png}}, can neutralize both mechanics on their own, freeing the remaining 4 hero slots to focus purely on damage. Casting spells is still recommended for maximizing damage output.
+
+If Siegfried {{Icon|Siegfried Icon.png}} (Fred's evolution) is available, including him in the Vermilion team is beneficial: his permanent stack increases damage to marked enemies based on the number of Ghouls killed while he was in the party.
+
+== Keystones ==
+Keystones boost Elixir gain. They unlock after giving 3 Offerings to [[Eternity]] and level up every 3 additional Offerings given:
+
+* Level 1 — 3 Offerings
+* Level 2 — 6 Offerings
+* Level 3 — 9 Offerings
+
+Only one Keystone can be active at a time, and it can be switched once per day.
+
+=== Choosing a Keystone ===
+{| class="wikitable"
+! Keystone !! Best suited for !! Starting Elixir (Lv. 1) !! Growth per level
+|-
+| Stone of Charity || 1 rewind per day || 100% || +5%
+|-
+| Stone of Faith || 2–4 rewinds per day || 60% || +3%
+|-
+| Stone of Hope || 5+ rewinds per day || 400% || +20%
+|}
+
+== Artifacts ==
+Artifacts unlock at day 2500, once every Legendary Hero has been ascended to at least 1{{Icon|StarGold Resource.png}}. There are 14 Artifacts, each granting a unique, permanent effect to its corresponding Legendary Hero.
+
+Artifacts cost 44 of a random Catalyst initially, doubling after each purchase up to a maximum of 704. Both the Catalyst type and the Artifact obtained are randomized per purchase.
+
+[[File:ArtifactList.png|thumb|List of Artifacts]]
+
+=== Artifact priority ===
+Artifacts unlock in a random order, and some provide a much larger benefit than others, especially early on, so there is no fixed progression path.
+
+Clarissa's {{Icon|Clarissa Icon.png}} '''Eleventh Bell''' Artifact, along with the Artifact belonging to the player's main DPS hero, are generally the highest priority. Players using [[King Arthur]] {{Icon|King Arthur Icon.png}} as their main DPS can skip Clarissa's Artifact, since King Arthur does not rely on her as a healer.
+
+{| class="wikitable"
+! Priority !! Hero !! Notes
+|-
+| High (reliant on Artifact) || Dewitt {{Icon|Dewitt Icon.png}}, Luna {{Icon|Luna Icon.png}} || Both gain +900% critical damage from their Artifact; Luna additionally gains the ability to critically strike slowed enemies. Both heroes depend heavily on this Artifact to be strong early-game DPS options.
+|-
+| Moderate (useful, not essential) || Dash {{Icon|Dash Icon.png}}, Elden {{Icon|Elden Icon.png}}, Nero {{Icon|Nero Icon.png}} || Still a strong boost, but these heroes remain effective without their Artifact.
+|-
+| Low priority early || Lilibeth {{Icon|Lilibeth Icon.png}}, Lilith {{Icon|Lilith Icon.png}}, Dark Merlin {{Icon|Dark Merlin Icon.png}}, Mikhail {{Icon|Mikhail Icon.png}} || Lilibeth's Artifact needs her at 15{{Icon|StarRed Resource.png}} or Siegfried in the party with his top node to matter; Lilith's exposes add little before 15{{Icon|StarRed Resource.png}}; Dark Merlin's +5 Mana is only moderately useful in Nightmare; Mikhail's Artifact contributes little to his kit despite early burst damage.
+|-
+| Situational || Cain {{Icon|Cain Icon.png}}, Merlin {{Icon|Merlin Icon.png}} || Cain's Artifact is useful for [[Cyber]] and some later Hunt tiers. Merlin's Artifact gives useful quality-of-life effects, notably critical strikes against Siege mobs, but is less useful against bosses.
+|}
+
+== Changelog ==
+{| class="wikitable"
+! Game Version !! Content
+|-
+| 1.30.0 || Introduced The Fates, unlocked at day 2000.<br>Added the Fates map and NPCs.<br>Added the four Horsemen; completing their quests grants a new resource, Offerings.<br>Added Eternity: spend Offerings there to unlock Blessings.
+|-
+| 1.33.0 || Added the Unkillable Demon King, Vermilion.
+|-
+| 1.34.1 || Updated map.<br>Added Teleporters leading to a new area, reachable after obtaining 7 Blessings from Eternity, with a cinematic cutscene.
+|-
+| 1.35.0 || Added a Fates Hero Merchant showing the full Hero Rate-Up rotation.<br>Reduced the new-area Blessing requirement to 6.<br>Added the Labyrinth, a new hero-only boss gauntlet game mode, yielding Fate Tickets usable at the Hero Merchant.<br>Added a new Labyrinth boss.
+|-
+| 1.36.0 || Added Joan of Arc, a new Fates hero.<br>Reduced Vermilion's damage dealt.
+|-
+| 1.36.1 || Replaced "Beacon of Light" with "Prize of War" (x1.06 Fossil multiplier per level on Hell-difficulty mobs).<br>All Blessings now contribute to reducing Expedition Darkness.
+|-
+| 1.39.0 || Added a new Legendary Hero, Iseria, summonable with Fate Tickets.<br>Boss death animations are now skipped when replaying cleared Labyrinth rooms.<br>World Tree effects and stacks are now maxed when replaying cleared Labyrinth rooms.<br>Fixed Voidmaw not gaining CC immunity in the Labyrinth.<br>Added 14 unique Hero Artifacts, discoverable at The Fates from day 2500 using Catalysts (Merlin, Lilith, Dewitt, Dash, Dark Merlin, Lilibeth, Elden, Clarissa, King Arthur, Luna, Mikhail, Cain, Roland, Nero).
+|-
+| 2.0.0 || Added a new Legendary Hero, Zeus.<br>Awakening Hidden Strength now doubles Realized Strength's damage; awakening Explosive Strength now doubles Disastrous Strength's damage.<br>Added a new NPC with a quest available at Year 100.<br>Added a new loading screen.
+|-
+| 2.1.0 || Realized/Disastrous Strength changed from x1.2 to x1.4 damage per level.<br>Prize of War now affects all non-Nightmare Expeditions (including Idle Fossils) instead of only Hell.<br>Added ruby-purchasable Totems: Undying, Clairvoyance, and Apathy.
+|-
+| 2.2.0 || Totem of Undying: fixed health-based effects not registering correctly on a one-shot absorbed by the Totem.<br>Totem of Nightmares: fixed extra Nightmare fuel being consumed on a 0-Fossil run.<br>Added the Totem of Teleportation.
+|-
+| 2.3.0 || Totem of Clairvoyance now adds a second regular Hero Rate-Up in Fates.<br>Added sliders in the Totem menu to control Totem of Undying and Totem of Equilibrium levels.
+|-
+| 2.5.0 || Added the Totem of Retention: +5% stat retention per level, up to +25%; 100% total retention attainable with Deja Vu.
+|-
+| 2.7.0 || Added a new Legendary Hero, Boreas.
+|-
+| 2.9.2 || Eternity: added a new Blessing branch, Labyrinthum, increasing Fate Tickets dropped at Checkpoints 11, 15, etc.<br>The Labyrinth now shows current weekly Fate Ticket rate.<br>Heroes now have an elemental classification in the Labyrinth (Light, Ice, Lightning, Fire, Wind).
+|}
+
+[[Category:World Map]]

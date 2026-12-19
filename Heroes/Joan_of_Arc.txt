@@ -1,0 +1,113 @@
+{{Hero infobox
+|title=Joan of Arc
+|image=Joan of Arc_Icon.png
+
+|Rarity=World
+|Archetype=Support
+|Labyrinth Element=<span style="color: #FFFF00;">'''Light'''</span>
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
+
+|Damage=x10.0 / x19.1T / x16.6ab
+|Attack Speed=10.5s / 7.0s / 7.0s
+}}
+'''Joan of Arc''' is a World-rarity support hero unlocked through [[The Labyrinth]], summonable with Fate Tickets {{Icon|TicketFates Resource.png}} while she is featured in [[The Fate]] banner rate-up.
+
+=== Lore ===
+The First Light, Joan of Arc, was one of the original Seven aduenturers to defeat Dreadmaw by sealing him in the Void. For the first time, all races were united against a common enemy, Human, Demon, Elf, Dwarf, Orc, it did not matter if the world Eater destroyed the world.
+
+After seeing the atrocities committed around the lands, Joan formed the Dawn Order in order to spread the light, and ensure that further down the road, there will always be light in a world of darkness,
+
+However, nine generations later, the events that followed the Great War would ultimately lead to the downfall of the Dawn Order
+However, nine generations later, the events of the Great War ultimately led to the Dawn Order's downfall.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+Joan has three abilities: '''Heavenly Illumination Attack''', '''Light of the Seven''', and '''The First Light'''.
+
+'''Heavenly Illumination Attack''' — Joan emits a beam of light in a straight line, critically striking enemies hit for 100% of her critical damage and slowing them by 75% for 5.0s. If the target is not already slowed, this instead critically strikes for 1000% of her critical damage.
+
+'''Light of the Seven''' — Increases the damage of all heroes in the party by 1% for every 10 slows applied by any hero in the party.
+
+'''The First Light''' — Increases all slow effects by +5%.
+
+=== Skills ===
+[[File:Joan SkillsImage.png|thumb|Joan's skill tree]]
+
+== Strategies ==
+
+=== Pros ===
+* Strong stacking potential, especially in stages with a high mob count.
+* Provides strong crowd control by slowing enemies, particularly useful against large groups.
+* Works well with other stacking heroes, letting multiple heroes gain stacks at the same time.
+
+=== Cons ===
+* Performs poorly against bosses with low mob counts, since fewer enemies are available to stack from.
+* Has poor synergy with heroes like Abel, due to conflicting stacking mechanics.
+* Her crowd control is less effective against enemies that gradually gain CC immunity, such as Voidmaw.
+
+=== Viability ===
+Joan is used throughout the entire game alongside other stacking heroes, since stacks multiply with each other. She remains viable even at 0{{Icon|StarGold Resource.png}}, given the limited support options available early on, and provides extra crowd control through her slow boost while her stacks increase overall damage.
+
+Joan is generally paired with [[Clarissa]] {{Icon|Clarissa Icon.png}}, unless the main DPS is [[King Arthur]] {{Icon|King Arthur Icon.png}} or [[Roland]] {{Icon|Roland Icon.png}}. Clarissa provides healing for survivability and, more importantly, lets [[Ophelia]] {{Icon|Ophelia Icon.png}} gain stacks based on HP healed — allowing Clarissa to stack for both Joan and Ophelia while occupying only one party slot, leaving more room for other support heroes.
+
+=== Recommended Path ===
+The recommended skill path is '''Bottom and Middle first, then Top'''.
+
+== Hero Teams ==
+
+=== Before Day 5475 ===
+
+==== Campaign ====
+Joan {{Icon|Joan of Arc Icon.png}}, Clarissa {{Icon|Clarissa Icon.png}} / [[Mikhail]] {{Icon|Mikhail Icon.png}} / [[Tristan]] {{Icon|Tristan Icon.png}} 🟢🟢🟢
+
+Tristan {{Icon|Tristan Icon.png}} gains more stacks than both Mikhail {{Icon|Mikhail Icon.png}} and Clarissa {{Icon|Clarissa Icon.png}}, but has lower survivability due to lacking healing, revive, and invincibility. He also requires at least 7{{Icon|StarGold Resource.png}} to function effectively as a stacker.
+
+[[Boreas]] {{Icon|Boreas Icon.png}} and [[Maximus]] {{Icon|Maximus Icon.png}} can also be used with Joan, since Maximus is Boreas' best stacker while simultaneously stacking for both Joan and Boreas.
+
+==== Vermilion ====
+'''Not recommended.''' Tristan's {{Icon|Tristan Icon.png}} projectiles get absorbed by Vermilion, resulting in very little stack gain, and the limited, low mob count also makes other stackers like Clarissa {{Icon|Clarissa Icon.png}} perform poorly.
+
+==== Cyber ====
+Saul {{Icon|Saul Icon.png}}, Joan {{Icon|Joan of Arc Icon.png}}, Clarissa {{Icon|Clarissa Icon.png}} 🟢🟢🟢
+
+The high mob count allows for plenty of stacking.
+
+=== After Day 5475 ===
+Joan {{Icon|Joan of Arc Icon.png}}, Clarissa {{Icon|Clarissa Icon.png}}, Ophelia {{Icon|Ophelia Icon.png}} 🟢🟢🟢
+
+==== Cyber ====
+Saul {{Icon|Saul Icon.png}}, Joan {{Icon|Joan of Arc Icon.png}}, Clarissa {{Icon|Clarissa Icon.png}}, Ophelia {{Icon|Ophelia Icon.png}} 🟢🟢
+
+Clarissa {{Icon|Clarissa Icon.png}} stacks for both Ophelia {{Icon|Ophelia Icon.png}} and Joan while also providing healing and survivability during the drone waves.
+
+Despite having anti-synergy with Joan, [[Abel]] {{Icon|Abel Icon.png}} is the best-in-slot stacker for [[Cyber]].
+
+Tristan {{Icon|Tristan Icon.png}} can be used as an alternative stacker, but Clarissa {{Icon|Clarissa Icon.png}} is generally better.
+
+Tornado {{Icon|Tornado Icon.png}} can be used on the drones to let Joan slow all of them.
+
+==== Voidmaw ====
+'''Not recommended.''' Voidmaw's low mob count and gradually increasing CC immunity make it a poor fit for Joan.
+
+== Skins ==
+[[File:Joan SkinsImage.png|thumb|Joan of Arc skins]]
+
+{| class="wikitable"
+! Skin Name !! Ruby Cost
+|-
+| Conqueror || 1000 {{Icon|Ruby Resource.png}}
+|}
+
+== Changelog ==
+{| class="wikitable"
+! Game Version !! Content
+|-
+| 1.36.0 || Introduced Joan of Arc.
+|-
+| 1.38.1 || Added the Conqueror Joan skin.
+|-
+| 2.9.1 || Light of the Seven now buffs all damage dealt, instead of only Heroes.
+|}
+
+[[Category:Heroes]]

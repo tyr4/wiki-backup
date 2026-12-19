@@ -1,0 +1,81 @@
+{{General infobox
+|title=Rune Forger
+|image=RuneForgerFacility.png
+
+|Type=Resource Facility
+|Day Requirement=5500 (Cyber 5)
+|Resource=Runes {{Icon|Blank rune.png}}
+}}
+The Rune Forger is a resource facility located in the [[Wasteland]], and is unlocked after completing [[Cyber]] 5.
+
+The Rune forger lets you passively create [[Runes]] of your choice with no cost but will take a certain duration to create.
+
+Creation of a Rune requires you to hand over a Cyber Core {{Icon|CyberCore Resource.png}} to the Rune Forger, and it will be returned to you once the creation is over.
+
+The duration of generating a Rune is between 6 hours for the lowest tier to 4 days for the highest tier, depending on the tier generated.
+It's also affected by your current Cyber level, [[Clone Cost]] and the highest tier of that Rune that you've discovered.
+
+When the duration of the highest tier Rune goes down to 2 days, a higher tier unlocks for generation in 4 days duration if you already have that tier unlocked in that specific Rune.
+
+The best Rune possible in the forger will be -1 tier of your best Rune for a category (up to Dark 1 Rune currently).
+
+The reduction of the Cyber level is linear, reducing a consistent time upon the completion of each cyber, and is reduced after finishing certain Cyber levels.
+
+As for the Clone Cost, it's linearly linked to the forging time.
+For example, if forging the Rune with 100% Clone Cost would've taken 4 days, then with 75% Clone Cost it'd take 3 days.
+
+Same logic applies for unlocking new tiers: if your highest forgeable Rune at the moment will take 3 days to forge with 100% Clone Cost, then with 50% Clone Cost it'd take 1 day and 12 hours, making you able to forge the next tier (if you have the Rune unlocked) in 3 days.
+
+Essentially, this means that if you have the current minimum Clone Cost (25%), you could forge 2 Rune tiers ahead of your Cyber level.
+==Usage==
+[[File:RuneForgerInterface.png|thumb|right|Interface of the Rune Forger]]
+''For maximum efficiency its recommended to always have the Rune Forger running.''
+
+To use the Rune Forger, simply walk to the NPC and the interface will open.
+
+Once the interface is open, you'll see a menu where you can choose which Rune you want to forge.
+
+Once you choose a Rune to forge, you'll need to have a Cyber Core {{Icon|CyberCore Resource.png}} to start the forging, and then the forging will start.
+
+When your forge has reached 75% completion, you'll get a world map notification and a question mark will appear above the Rune Forger NPC, allowing you to spend Rubies {{Icon|Ruby Resource.png}} to finish the rest of the Rune forging. The cost is 1 Ruby {{Icon|Ruby Resource.png}} per 10 minutes skipped.
+
+To quick forge once possible, simply go to the menu and an option to quick forge for Rubies {{Icon|Ruby Resource.png}} will appear.
+
+Claiming the finished Rune gives you the Rune itself and the Cyber Core {{Icon|CyberCore Resource.png}}, allowing you to forge a Rune again immediately.
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.27.0
+| Introduced the Rune Forger as a new Wasteland facility.
+|-
+| 1.29.0
+|
+*Rune Forger tiers are now based on Cyber instead of Campaign max day. (Max: 21)
+*Forging time now improves per Cyber clear.
+*Clear Cybers to improve forging time and unlock new tiers.
+|-
+| 1.34.0
+| Max Rune tier forgeable changed to tier 22 (Void Rune II)
+|-
+| 1.36.1
+| Max Rune tier forgeable changed to tier 23 (Void Rune III)
+|-
+| 2.0.0
+| Max Rune tier forgeable changed to tier 24 (Void Rune IV)
+|-
+| 2.1.0
+| 
+*Max rRune tier forgeable changed to tier 25 (Void Rune V)
+*Rune Forger alert now shows up in the World Map when you can Quick Forge.
+|-
+| 2.9.0
+| Raised Rune Forger cap.
+|-
+| 2.9.2
+| Clone Cost Reduction is now inversely proportional to Runge Forge Speed.
+(50% Clone Cost -> x2 Forge Speed, 25% Clone Cost -> x4 Forge Speed, etc.)
+|-
+|}
+[[category:Wasteland]]

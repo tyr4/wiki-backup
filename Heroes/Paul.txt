@@ -1,0 +1,191 @@
+{{Hero infobox
+|title=Paul / Saul
+|image=PaulEvo_Icon.gif
+
+|Rarity=Common
+|Archetype=DPS
+|Labyrinth Element=<span style="color: #FF0000;">'''Fire'''</span>
+|Catalysts={{Icon|MysteriousCandy Catalyst.png}} {{Icon|AncientRoot Catalyst.png}}
+
+|Damage=x1.1 / x510B / x444aa
+|Attack Speed=4.0s / 1.0s / 1.0s
+}}
+Paul is a common hero that can be summoned in the New Age and Classic banners, as well as any of the rate up banners.
+
+Paul is a damage hero, dealing 100% of your critical damage every 4 attacks, as you get more copies of Paul, this increases to 100% of your critical damage every attack. This, alongside his relatively quick attack speed, ranging from 4 seconds to 1 second depending on his ascension level, makes him a dps hero that specializes in taking down single targets such as bosses.
+
+After evolving Paul, He becomes Saul, getting an 8x increase to his damage multiplier as well as a new skill tree and a new ability, giving him a new role as a support hero.
+
+<details> 
+<summary> Lore </summary>
+'''Paul''':
+
+Paul Monroe is a trained martial arts and
+skilled hand-to-hand combatant. Also a master
+of the art of pick-pocketing and escapology,
+he thought that it may be of use to him
+someday.
+Paul roams the lands to locate potential groups
+in order to establish the greatest network the
+world has ever seen.
+----
+'''Saul''':
+
+Slayer is a legendary title only given to a select
+few who are adept in the art of killing. The
+title alone strikes waves of fear across the
+lands.
+
+It is said that if Saul the Slayer decides to
+come for you, then you are already dead.
+Fortunately for the world, no one has heard
+of him in a long time.
+Saul never thought he would have to take on
+the mantle again. He left his past behind in
+order to build a better world with the love of
+his life, and to right the wrong he did as Saul
+the Slayer.
+Saul wanted no part in all the recent talk of
+monsters, devils and Kings, even as the
+communities he built continued to crumble. But
+when the love of his life died in his arms, the
+samaritan had to become the Slayer once
+again.
+
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Paul {{Icon|Paul_Icon.png}} / Saul {{Icon|Saul_Icon.png}} have three abilities, the third being unique to Saul. The abilities being '''Unwavering Strike''', '''Berserker's Instincts''' and '''Saul the Slayer'''.
+
+'''Unwavering Strike''' - Paul's {{Icon|Paul_Icon.png}} / Saul's {{Icon|Saul_Icon.png}} projectiles can pierce through orbitals. 
+
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EfbU8jdhsc|||||start=18&end=28}}
+</details>
+
+'''Berserker's Instincts''' - Paul {{Icon|Paul_Icon.png}} critically strikes for 100% of your critical damage every 4 attacks. The count goes down with more copies, increasing to 100% of your critical damage every attack. Saul {{Icon|Saul_Icon.png}} does so for every attack by default.
+
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EfbU8jdhsc|||||start=46&end=56}}
+</details>
+
+'''Saul the Slayer''' - Saul {{Icon|Saul_Icon.png}} deals an additional 1% <span style="color:#FF0000;">of enemy maximum health</span>  as damage.
+
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EbDU8jdhsc|||||start=88&end=98}}
+</details>
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Saul SkillsImage.png]]_SkillsImage.png|1000px]]
+</details>
+
+Paul's/Saul's top middle node adds one more projectile to his attack.
+
+Paul's/Saul's middle node allows his projectiles to now pierce non-siege mobs as well, adding on to his existing pierce ability.
+
+Paul's/Saul's bottom middle node adds one more projectile to his attack.
+
+Saul's top end node adds on to his third ability of applying max% damage by increasing it by +1%, totalling to 2% max hp
+
+Saul's bottom end node makes him do +1000% damage to seiges and bosses specifically.
+
+==Evolution Guide==
+
+'''Requirements: 300 {{Icon|Amity Resource.png}} and Paul must be ascended to atleast 5*.'''
+
+[[File:PaulEvoQuest Image.jpg|thumb|480x270px|right|]]
+
+Step 1: Get Paul's {{Icon|Paul_Icon.png}} +projectile nodes. This helps quite a bit in cutting down the time required to complete his quest.
+
+Step 2: Put him in your rewind or push team. This way you can passively progress his quest without going out of your way and sacraficing precious rewind time.
+
+Step 3: Play the game normally. No need to go out of your way, as mentioned before. Just play and you'll have his quest done in no time.
+
+Step 4: Enjoy your newly evolved Saul {{Icon|Saul_Icon.png}} !
+
+Note: After evolving, you will get a free skill tree respec, allowing you to go for his end nodes. For more info check his recommended path section.
+
+Saul {{Icon|Saul_Icon.png}} is required to unlock [[Ophelia]]{{Icon|Ophelia_Icon.png}} at Day 5475
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+*Common hero so you will gain copies naturally when summoning anyone else.
+*Strong single target damage.
+*Evolved: Best max hp% in the game.
+*Evolved: Can act as sub-dps for Roland {{Icon|Roland_Icon.png}} and Dash {{Icon|Dash_Icon.png}} in the early game.
+*Can be an early game dps with or without Eleanor {{Icon|Eleanor_Icon.png}} before a 10* legendary dps.
+
+=== <span style="color:#ff4444;">Cons</span> === 
+*Has no piercing till evolved since you want the +projetile nodes for the quest.
+*Somewhat sluggish atack rate at lower stars.
+*Cannot pierce Sieges or Bosses.
+*Is useless outside of [[Cyber]] and some niches after a 10* legendary dps.
+
+=== Is Paul good? ===
+Yes. He has high crit damage% which is a huge plus since its a rarity early game and as such serves as a damage dealer, albeit a single target one, great for boss killing but otherwise lacking in the pierce department, needing a fast attacker like Eleanor to clear out small mobs and the leftovers.
+
+=== Is Saul good? ===
+
+Yes. Saul is the best evo and is useful throughout the game. Prior to a 10* legendary dps, Saul {{Icon|Saul_Icon.png}} can be your dps due to his extremely high damage, piercing (only normal mobs), and fast attacks. Saul is an amazing boss kiler with max hp% (per projectile) and can pierce orbitals. After your 10* legendary dps, Saul is the best in slot for his max hp% against Trojan {{Icon|Trojan_Icon.png}}
+
+=== Skill Tree Nodes ===
+
+For Paul, it is recommended to go for both +projectile nodes first as they help a lot when doing his evolution quest. 
+
+As for Saul, his top end node should be your goal, as the max% is a superb node and is quite useful later on for the [[Cyber]] gamemode. Getting the end node requires getting the top and middle trees in their entirety.
+
+=== Hero teams ===
+{{Icon|Paul_Icon.png}}/{{Icon|Saul_Icon.png}}, [[Eleanor]] {{Icon|Eleanor_Icon.png}}, 🔴 🟢 🟢 🟢
+
+The combo of Eleanor {{Icon|Eleanor_Icon.png}} and Paul {{Icon|Paul_Icon.png}} / Saul {{Icon|Saul_Icon.png}} works extremely well. Eleanor cleans up small mobs while Paul acts as a boss killer. When evolved into Saul, he can also deal with the small mobs just ine due to hhis piercing node and can even work as a solo dps until you can get your first 10* legendary dps. The rest of the slots are reserved for crowd control heroes like Mikhail {{Icon|Mikhail_Icon.png}}, Luna {{Icon|Luna_Icon.png}} etc. with curr hp% also being used, mainly through heroes like Elden {{Icon|Elden_Icon.png}} and Esther {{Icon|Esther_Icon.png}}
+
+===Cyber===
+{{Icon|Saul_Icon.png}} 🟢 🟢 🟢 🟢 🟢
+
+He is best in slot for cyber due to his constant attack rate and max hp% to chip down Trojan {{Icon|Trojan_Icon.png}}. Saul does better in Cyber with his top node for more max hp%, but is still best in slot even if the bottom node was taken instead. One slot will be reserved for your dps hero while the other slots can be used for heroes such as Ophelia {{Icon|Ophelia_Icon.png}}, Joan {{Icon|Joan of Arc_Icon.png}}, Mikhail {{Icon|Mikhail_Icon.png}}, Abel {{Icon|Abel_Icon.png}}, Boreas {{Icon|Boreas_Icon.png}}, Max {{Icon|Maximus_Icon.png}} etc.These hereos help with either stacks or stall, letting you deal dmg and kill Trojan {{Icon|Trojan_Icon.png}}.
+
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Saul_SkinsImage.png|class=responsive-image]]
+
+</details>
+
+{| class="wikitable"
+|+ Saul Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Soulfire || 600 {{Icon|Ruby_Resource.png}} || -
+|-
+| Super Galaxy || 600 {{Icon|Ruby_Resource.png}} || -
+|-
+| Unbound || 600 {{Icon|Ruby_Resource.png}} || -
+|}
+
+==Lore==
+TBC
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 
+| 
+|-
+| 
+|
+
+|}
+[[category:Heroes]]

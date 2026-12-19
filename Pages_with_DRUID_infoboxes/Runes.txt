@@ -1,0 +1,243 @@
+Runes can be bought in the Fossils Shop with Fossils (also referred to as Bones) {{Icon|Fossil Resource.png|link=Expedition & Fossils}}, which you can get through [[Expedition|expedition]].
+
+You can pick from three different kinds of runes to purchase: '''Lesser rune, Rune, and Greater rune'''.
+Greater Runes are the best out of the 3 runes to purchase, because while [[#Rune Fusion|fusing]] lesser runes up to greater runes will cost you less fossils, you will waste a lot of time doing so which can be better spent on other things. You can buy Lesser runes and Runes and later fuse them into Greater Runes, but doing so will cost you more fossils and dust than just buying Greater Runes, therefore it is not really recommended.
+
+[[File:fossilShop Image.png|thumb|right|600px|The fossil shop.]]
+
+== Types of Runes ==
+
+When you buy any kind of Rune, you will be given a random type. There are currently 9 different types of Runes.
+
+{{Icon|criticalDamage Rune.png}} Disaster (Crit damage) - Multiplies critical damage.
+
+{{Icon|Damage Rune.png}} Power (Damage) - Multiplies damage.
+
+{{Icon|heroDamage Rune.png}} Inspiration (Hero damage) - Multiplies hero damage.
+
+{{Icon|Arcana Rune.png}} Arcana (Spell damage) - Multiplies spell damage.
+
+{{Icon|CriticalChance Rune.png}} Perception (Critical chance) - Adds critical chance.
+
+{{Icon|Health Rune.png}} Health - Adds hit points (HP).
+
+{{Icon|Mana Rune.png}}  Mana - Adds mana.
+
+{{Icon|blank rune.png}} Blank - Has no effect and can be sold for 3x more {{Icon|Dust Resource.png}} than the other runes, or fused with other runes.
+
+{{Icon|Nirvana Rune.png}} Nirvana - This rune is a little different from the others and can be crafted in ⁠[[Dark|dark]] for 5000 Spiritual Herbs {{Icon|SpiritualHerb Catalyst.png}} and 5000 Azure Beads {{Icon|AzureBeads catalyst.png}}. Once crafted, it replaces both Inspiration {{Icon|heroDamage Rune.png}} and Arcana {{Icon|Arcana Rune.png}} runes with Nirvana {{Icon|Nirvana Rune.png}} runes. Nirvana runes multiply both spell and hero damage, and have two uses:
+
+- Make it easier to swap to/from the [[Mage|mage]] playstyle, since the nirvana rune will save time spent fusing and unleashing a new spell damage rune, and vice versa.
+
+- Make it easier to fuse all runes besides blank to their maximum tier in order to unlock dark runes in the end game.
+
+
+
+==Rune Fusion==
+
+{{MultiInfobox
+|title=Rune Fusion and Selling
+
+|image1=RuneFusionGreater Image.png
+|image1_size=400px
+|tab1=Greater Fusion
+|caption1=Fusing two Tier I damage runes for a tier II damage rune.
+
+|image2=RuneFusionLesser Image.png
+|image2_size=400px
+|tab2=Lesser Fusion
+|caption2=Fusing two Lesser runes into a normal rune. Note that a Blank rune is used here. Blank runes can be fused with other runes.
+
+|image3=RuneSell image.png
+|image3_size=400px
+|tab3=Selling
+|caption3=Selling a tier I damage rune for 7 Dust.
+}}
+
+You can upgrade the '''tier''' of your Greater Runes by fusing two runes of the same '''tier''' and type together in the '''Fusion''' tab. Note that you cannot fuse two runes of different types, even if they share the same tier, unless one of the runes is a Blank rune {{Icon|blank rune.png}}.
+
+This mechanic is crucial for progression. Runes get more powerful as you tier them up, and doing so unlocks very powerful damage boosts for runes which will be explained later in this article. 
+
+Fusing runes also costs [[Dust]] {{Icon|Dust Resource.png}}, a resource you can get by selling Runes, [[Hunt]] equipment (which is not effective due to every equipment piece selling for 1-11 dust depending on it's tier, assuming there are no upgrades on it), as a random drop in [[Hunt]] and through the [[Void|Void Brazier]] in void.
+
+
+Once you get any rune to tier 9/10/11 (IX/X/XI), you unlock the ability to buy tier 2/3/4 (II/III/IV) greater runes from the shop for 200/600/1350 fossils {{Icon|Fossil Resource.png}} each. 
+
+==Cloning==
+[[File:RuneClone Image.png|thumb|right|400px|Cloning a T13 rune.]]
+
+The Cloning tab is unlocked when you fuse a rune to T10. It allows you to pay an upfront fee of Fossils {{Icon|Fossil Resource.png}}, around 5% more than what you would have normally spent manually fusing, to clone the rune and create a copy of it. Note you have to unlock it for each rune separately, so getting the disaster rune {{Icon|criticalDamage Rune.png}} to T10 means you unlock cloning for it specifically. 
+
+Even though it costs slightly more bones, the sheer amount of time you save by cloning is more than enough to make up for it. If for some reason you would rather to keep fusing runes manually, the tome in ⁠dark and a certain augment in ⁠void actually make cloning cheaper than manually fusing. Clone cost can drop down to a minimum of 20% of the original price.
+
+The formula for clone cost is:
+<math> \frac{1-(0.005*\text{Void Augment Level})} {1+(0.01*\text{Dark Book Level})} 
+</math>
+
+Below is a chart of Clone Costs per Tier, from T10 (The first rune you can clone) to D6 (T33) (The current highest rune tier in the game), with '''no clone cost reduction''':
+
+<details>
+<summary> Clone Costs </summary>
+{|class="wikitable"
+! Rune tier
+! Clone cost ({{Icon|Fossil Resource.png}})
+|-
+|<span style="color:#F8A61A;">X (T10)</span>
+|113.09k
+|-
+|<span style="color:#F8A61A;">XI (T11)</span>
+|226.18k
+|-
+|<span style="color:#F8A61A;">XII (T12)</span>
+|452.37k
+|-
+|<span style="color:#F8A61A;">XIII (T13)</span>
+|905.77k
+|-
+|<span style="color:#F8A61A;">XIV (T14)</span>
+|1.81m
+|-
+|<span style="color:#F8A61A;">XV (T15)</span>
+|3.63m
+|-
+|<span style="color:#F8A61A;">XVI (T16)</span>
+|7.25m
+|-
+|<span style="color:#F8A61A;">XVII (T17)</span>
+|14.51m
+|-
+|<span style="color:#F8A61A;">XVIII (T18)</span>
+|29.02m
+|-
+|<span style="color:#F8A61A;">XIX (T19)</span>
+|58.04m
+|-
+|<span style="color:#F8A61A;">XX (T20)</span>
+|116.09m
+|-
+|<span style="color:#A64FDD;">V1 (T21)</span>
+|232.18m
+|-
+|<span style="color:#A64FDD;">V2 (T22)</span>
+|464.37m
+|-
+|<span style="color:#A64FDD;">V3 (T23)</span>
+|928.74m
+|-
+|<span style="color:#A64FDD;">V4 (T24)</span>
+|1.86b
+|-
+|<span style="color:#A64FDD;">V5 (T25)</span>
+|3.71b
+|-
+|<span style="color:#A64FDD;">V6 (T26)</span>
+|7.43b
+|-
+|<span style="color:#A64FDD;">V7 (T27)</span>
+|14.85b
+|-
+|<span style="color:#C71016;">D1 (T28)</span>
+|29.70b
+|-
+|<span style="color:#C71016;">D2 (T29)</span>
+|59.40b
+|-
+|<span style="color:#C71016;">D3 (T30)</span>
+|118.80b
+|-
+|<span style="color:#C71016;">D4 (T31)</span>
+|237.60b
+|-
+|<span style="color:#C71016;">D5 (T32)</span>
+|475.2b
+|-
+|<span style="color:#C71016;">D6 (T33)</span>
+|950.4b
+|}
+</details>
+
+==Unleashes==
+{{MultiInfobox
+|title=Runes
+
+|image1=RuneUnleash Image.png
+|image1_size=400px
+|tab1=Unleash
+|caption1=Unleashing a T17 rune.
+
+|image2=DarkUnleash Image.png
+|image2_size=400px
+
+|image2b=DarkUnleash Confirm.png
+|image2b_size=400px
+
+|tab2=Dark unleash
+|caption2=Dark Unleashing a D1 rune, and getting Dark Crystals {{Icon|DarkCrystal_Resource.png}}.
+}}
+
+Once you get {{Icon|criticalDamage Rune.png}}, {{Icon|HeroDamage Rune.png}}, {{Icon|Damage Rune.png}}, {{Icon|Arcana Rune.png}}, or {{Icon|Nirvana Rune.png}} to tier 11 (XI) or higher, You will be able to Unleash your Runes for the first time when you achieve a max day of approximately 3500 and have a Tier XI Rune. The other runes cannot be unleashed. Nowadays, it is normal to get the t11 runes required for the unleash later than day 3500, at around day 4000 or so.
+
+The first Unleash on a rune costs 1.00aa [[Elixir|elixir]] {{Icon|Elixir Resource.png}}. The next unleash will cost 1ab, 1ac, 1ad and so on.
+
+By unleashing a rune, it gets 10000x more damage, or about 144.106 days of damage. For {{Icon|criticalDamage Rune.png}} the boost will be 100x critical damage, which is the same as 10000x damage since critical damage is squared in the damage formula, due to [[Devastation]].
+
+There are 18 unleash tiers total, with the last rune tier with unleashes being D1 (Dark 1, T28, XXVIII).
+
+
+===Dark Unleashes===
+
+Dark Unleashes behave quite differently to different unleashes, even though they give you the same 10000x damage boost. In order to unleash a dark rune, you need 400 [[Dark Elixir]] {{Icon|DarkElixir Resource.png}}, 1aw [[Elixir|elixir]] (attainable around day 44500), and a tier D1 blank rune.
+
+Dark Unleashes consume all of your [[Dark Elixir|dark elixir]], even if you have more than 400, and turn the rest into Dark Crystals {{Icon|DarkCrystal_Resource.png}}. As of version v2.9.2, this resource does not have a use.
+
+==Strategy Guides==
+
+===Rune Layout===
+
+The recommended rune layout is {{Icon|criticalDamage Rune.png}} {{Icon|Damage Rune.png}} {{Icon|heroDamage Rune.png}} {{Icon|CriticalChance Rune.png}} {{Icon|Health Rune.png}} (Crit damage, Damage, Hero damage, Health and Critical chance) for the majority of the game. In the early game, you should equip the perception rune {{Icon|CriticalChance Rune.png}} until you get at least 200% critical chance to help you and your heroes (such as [[Eleanor]]) {{Icon|Eleanor Icon.png}} devastate more frequently, though it's preferred to have more than 200%.
+
+Once you have a 100% chance to devastate, you can optionally replace your Perception rune with a Mana rune {{Icon|Mana Rune.png}} mainly in order to cast more spells and get more [[Orsted]] {{Icon|Orsted Icon.png}} stacks. However, note that once you max out your devastation, excess critical chance gets converted to damage, so most players will benefit from staying with the perception rune.
+
+For strategies such as [[Expedition#Galatine Stall|Gala stall]] in Nightmare, you can replace the Inspiration {{Icon|heroDamage Rune.png}} rune with a mana rune, since Galatine {{Icon|Galatine Icon.png}} is unaffected by hero damage.
+
+===Rune fusion===
+
+When fusing runes, if you can only buy T1 (tier 1) greater runes from the shop, focus on getting 2 types of runes up to the next tier at the same time and sell the rest, so that you won't run out of dust.
+
+You may notice that buying these is more expensive then simply buying a tier I greater rune and fusing it up to tiers 2, 3 and 4. However, tier 2 runes specifically are worth buying.
+
+The reason T2 runes are worth buying, even though they cost twice the amount of fossils {{Icon|Fossil Resource.png}} compared to just buying two T1 runes and fusing them, is the amount of time saved. Not only will you only have to fuse half the amount of bones to get to T10 for [[#Cloning|'''Cloning''']], but you will also be able to tier up more types of runes at once, up to four compared to two with T1 runes, because of all the extra dust you have. If you're swimming in dust {{Icon|Dust Resource.png}}, have the time and you really want to get your runes to T10, you can also keep on buying T1 runes, or buy both T1 and T2 runes.
+
+T3 and T4 runes give you way more dust than necessary which will result in you wasting a lot of fossils {{Icon|Fossil Resource.png}}, but you can buy them if you're running low on dust {{Icon|Dust Resource.png}}.
+
+===Rune Shortages===
+
+There are two main points in the game where you may experience a rune shortage and not have enough fossils {{Icon|Fossil Resource.png}} to get the desired rune tier for an unleash. Both of these shortages are experienced primarily by active players who rewind a lot and get to the day ranges faster than usual, meaning they had less time to acquire fossils and other useful resources.
+
+* Days 3000 to ~4500: This day range is where you need to work on multiple things at the same time. You need to get your damage runes to t11 by their first unleash at around day 3500, while also ascending heroes to 10* which requires catalysts, and you simply won't have the time to idle for both fossils and keys.
+* Day 3000 is also when you start getting the full effect out of gold related damage sources such as the [[retention totem]], [[Hard Labor]] {{Icon|HardLabor Skill.png}} and [[Deja Vu]] {{Icon|DejaVu Skill.png}}, allowing you to zoom by day 3000 and even getting to day 4000 without a single t11 rune isn't uncommon.
+
+* In order to deal with this rune shortage, prioritize buying [[Quickstart]] as soon as you can since it boosts your fossil {{Icon|Fossil Resource.png}} gain by a lot, both when idling and when afking, and focus on idling [[expedition]] instead of [[dungeon]], as unleashing your runes will give you more damage than ascending your heroes at this stage.
+
+* Day ~27000 onwards: Due to void runes getting exponentially more and more expensive the higher up you are, and there barely being any boosts to fossils {{Icon|Fossil Resource.png}} gain past the initial all fossil and nightmare fossil augments, you will eventually find it incredibly hard to get runes in time for their unleashes. 
+
+* There are some choices you can make to ease this rune shortage: you can dump early constellations into fossils {{Icon|Fossil Resource.png}} gain for another boost in resources, and max the all fossil and nightmare fossil augments first, so you can get started on the later runes as soon as possible. Idling expedition will also help your progress a lot.
+
+==Changelog==
+* NOTE: this changelog is still a work in progress. Due to it having a large amount of entries, it will likely be split into multiple tables.
+{| class="wikitable"
+! Game Version
+! Content
+|-
+|2.10.0
+|Changed clone cost reduction cap from 25% to 20% of original cost.
+|-
+|1.5.0
+|Added runes.
+|-
+|1.6.0
+|Added new Health Regen(replaces Knockback) & Mana Regen Runes! (later to be removed)
+|-
+|1.7.0
+|Added rune fusion. Use Rune Dust to combine 2 Runes to obtain a higher level Rune!
+|}

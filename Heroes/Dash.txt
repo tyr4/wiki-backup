@@ -1,0 +1,160 @@
+{{Hero infobox
+|title=Dash
+|image=Dash_Icon.png
+
+|Rarity=Legendary
+|Archetype=DPS
+|Labyrinth Element=<span style="color: #FF00FF;">'''Lightning'''</span>
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=x20 / x748T / x416ab
+|Attack Speed=1.75s / 0.25s / 0.25s
+}}
+'''Dash''' is a Legendary DPS hero who specializes in current health damage through his end node. He can shred bosses extremely quickly and is also a strong pick for [[Void]].
+
+=== Lore ===
+Growing up, Dash always wanted to become a superhero.
+
+When Lilith Devilkin massacred his village and murdered his parents in front of him, Dash vowed to one day take revenge, and to never let what happened to him happen to anyone else.
+
+After decades of training, Dash now roams the lands in search of the one who took everything away from him.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+'''Heavenly Beam''' — Dash fires a beam that rapidly attacks enemies, dealing damage and, from 10{{Icon|StarRed Resource.png}} onward, current health damage.
+
+'''On-Hit Effects''' — At 15{{Icon|StarRainbow Resource.png}}, every instance of Dash's beam that critically strikes an enemy can proc on-hit effects.
+
+=== Skills ===
+[[File:Dash SkillsImage.png|thumb|Dash's skill tree]]
+
+=== Artifact: Perfect Mirror ===
+[[File:Dash Artifact.png|thumb|Dash's Artifact]]
+
+An on-hit effect is an effect that triggers when a hit procs on an enemy. For example, Smite from [[World Tree]], which has a chance to proc based on critical chance.
+
+With the Perfect Mirror artifact at 15{{Icon|StarRainbow Resource.png}}, Dash can trigger these effects with every instance of his beam, which hits every 0.1 seconds, as long as he lands a critical strike.
+
+== Strategies ==
+
+=== Pros ===
+* Stacks extremely fast for [[Zeus]] {{Icon|Zeus Icon.png}}.
+* Shreds bosses with current health damage.
+* Can be used as a DPS below 10{{Icon|StarRed Resource.png}} very early on.
+* Extremely strong in [[Void]].
+* Usable in [[Abel Nightmares]] at 15{{Icon|StarRainbow Resource.png}}.
+* Can proc [[Smite and Mana Siphon]] at 15{{Icon|StarRainbow Resource.png}} with his artifact.
+
+=== Cons ===
+* Without [[Abel]] {{Icon|Abel Icon.png}} or Polymorph {{Icon|Polymorph Icon.png}}, he requires a sub-DPS to deal with small mobs.
+* Does not work properly in [[Cyber]], since current health damage has no effect there.
+* Has low AoE, which can cause poor targeting and interfere with stacking, current health damage, and overall damage.
+
+=== Summoning priority ===
+
+==== At 2000+ tickets per week ====
+Summoning Dash to 10{{Icon|StarRed Resource.png}} (41 copies total) is recommended.
+
+==== Below 2000 tickets per week ====
+Even before 10{{Icon|StarRed Resource.png}}, Dash {{Icon|Dash Icon.png}} is a fine DPS option once Devastation can be procced. He reliably critically strikes bosses and siege mobs, letting him melt them quickly with current health damage, and his fast attack speed lets him shred high-HP targets.
+
+He is also required for Hank's {{Icon|Hank Icon.png}} quest, so obtaining at least 1 copy is recommended even without reaching 2000+ tickets per week.
+
+==== At 15-star ====
+Dash gains a sizable upgrade at 15{{Icon|StarRainbow Resource.png}}, with a significant boost to current health damage through his second end node. This makes him an even stronger DPS option, especially in [[Void]], and makes Abel Nightmares considerably easier.
+
+At 15{{Icon|StarRainbow Resource.png}}, Dash can also proc on-hit effects and Smite, letting him stack Bloodthirster from [[Voidmaw]] {{Icon|Voidmaw Icon.png}} and its Void Dragon summons — faster than [[King Arthur]] {{Icon|King Arthur Icon.png}} can in Abel Nightmares, making those runs considerably more effortless.
+
+Dash is one of the first support heroes generally worth taking to 15{{Icon|StarRainbow Resource.png}}, given the value he provides across multiple game modes.
+
+== Hero Teams ==
+
+=== Campaign ===
+
+==== 1000–2000 ====
+Dash {{Icon|Dash Icon.png}}, Paul {{Icon|Paul Icon.png}} / Saul {{Icon|Saul Icon.png}} 🟢🟢🟢🟢
+
+Dash can act as the DPS alongside Paul once Devastation can be procced. He is guaranteed to critically strike siege and boss mobs, but cannot hit small mobs; Paul or Saul can handle small mobs using their pierce node.
+
+==== 3500+ ====
+Dash {{Icon|Dash Icon.png}}, Zeus {{Icon|Zeus Icon.png}} 🟢🟢🟢🟢
+
+After unlocking Zeus, he can be paired with Dash so the DPS hero also stacks Zeus. Zeus can act as sub-DPS for smaller mobs once Dash has given him enough stacks.
+
+'''Note:''' Dash cannot deal current health damage until 10{{Icon|StarRed Resource.png}} with either end node.
+
+At day 5475, after unlocking [[Ophelia]] {{Icon|Ophelia Icon.png}}, she can be added alongside a healer to generate her stacks, which multiply with Zeus' stacks for additional damage.
+
+At day 8000, after unlocking [[Abel]] {{Icon|Abel Icon.png}}, Abel can turn small mobs into siege mobs, letting Dash critically strike everything while also providing additional Zeus stacks.
+
+=== Vermilion ===
+Dash {{Icon|Dash Icon.png}} 🟢🟢🟢🟢🟢
+
+Dash works well in [[Vermilion]] as a DPS and can easily stagger him. However, he cannot generate stacks for Zeus {{Icon|Zeus Icon.png}}, since Vermilion and the Ghouls are immune to current health damage.
+
+=== Cyber ===
+Dash {{Icon|Dash Icon.png}} 🟢🟢🟢🟢🟢
+
+Dash cannot kill the drones in [[Cyber]], but can critically strike Trojan {{Icon|Trojan Icon.png}} without issue. He remains somewhat behind other DPS heroes in Cyber.
+
+Zeus {{Icon|Zeus Icon.png}} also cannot be used effectively with Dash here, since Trojan and the drones do not take current health damage.
+
+=== Void ===
+Dash {{Icon|Dash Icon.png}}, Zeus {{Icon|Zeus Icon.png}} 🟢🟢🟢🟢
+
+Dash is extremely strong in [[Void]] as both a DPS and support hero. His fast attacks let him deal large amounts of current health damage to Voidmaw, rapidly chipping it down.
+
+At 15{{Icon|StarRainbow Resource.png}}, Dash can also apply Smite, helping with BT stacking.
+
+Boars and Shades still need to be killed with maximum health damage after Zeus chips them down with current health damage.
+
+A 15{{Icon|StarRainbow Resource.png}} Dash can technically be used with [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, since he can stack Smite from the Void Dragons and [[Voidmaw]] {{Icon|Voidmaw Icon.png}}, letting Dark Merlin freely clear regular mobs without worrying about BT stacking. This is generally worse than simply using a 15{{Icon|StarRainbow Resource.png}} [[Lilibeth]] {{Icon|Lilibeth Icon.png}}, however.
+
+== Skins ==
+[[File:Dash SkinsImage.png|thumb|Dash skins]]
+
+{| class="wikitable"
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Bloodreaper || 800 {{Icon|Ruby Resource.png}} || 80 {{Icon|CandyCorn Resource.png}} ([[Halloween Event]])
+|-
+| Maelstrom || 800 {{Icon|Ruby Resource.png}} || —
+|-
+| Unbound || 800 {{Icon|Ruby Resource.png}} || —
+|}
+
+== Changelog ==
+{| class="wikitable"
+! Game Version !! Content
+|-
+| 1.13.7 || New passive, The Goliath Effect: 6–10% critical damage against siege mobs.
+|-
+| 1.18.0 || (Skill Tree) 2x 35% critical damage nodes changed to 2x 45% critical damage.
+|-
+| 1.21.x || 15-star nodes buffed slightly.
+|-
+| 1.22.10 || (Skill Tree) 1x 2.0 damage node changed to 2x 2.5 damage.
+|-
+| 1.30.0 || Dash now critically strikes bosses by default.<br>New top node: beam damage increases by x1.05 every 0.1s.<br>One optional free skill tree reset.
+|-
+| 1.31.0 || Added Bloodreaper Dash.
+|-
+| 1.34.0 || Middle node: +45% critical damage changed to +90% critical damage.<br>Bottom node: +45% critical damage changed to x300 last tick of damage.<br>One optional free skill tree reset.
+|-
+| 1.38.0 || Base cooldown reduced from 2.0s to 1.75s.<br>0.25s cooldown node changed to x2.5 damage node.
+|-
+| 1.38.1 || Fixed an issue that sometimes caused Dash's beam not to fire.
+|-
+| 1.39.0 || Added Dash's artifact: Perfect Mirror.
+|-
+| 2.0.0 || Fixed Dash's beam lasting 6.66s instead of 5.0s with his artifact.<br>Ophelia now uses the same targeting AI as Dash when on the same team.<br>Fixed Dash's beam sometimes not registering hits at high game speeds.
+|-
+| 2.1.4 || Dash's rate of stacking Zeus's buff no longer increases with ascensions.
+|-
+| 2.2.0 || Fixed Dash's Days Score not including damage from Astral Travel.
+|-
+| 2.6.4 || Added Maelstrom Dash.
+|}
+
+[[Category:Heroes]]

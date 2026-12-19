@@ -1,0 +1,401 @@
+== In-App Purchases ==
+
+There are various kinds of items and perks you can purchase in-game as in-app purchases for real life money. They range from game resources to packs with gameplay enhancing perks & effects. 
+
+==== Essential ====
+
+These are in-app purchases that will have the most impact on your gameplay, and are basically essential to playing the game at a comfortable pace with a great deal of QoL.
+
+* <big>Premium Supporter:</big>  ''<span style="color:#fff000;">Skip</span> <span style="color:#bfbfbf;">All Ads</span>''
+** Instantly skip Ad watching on all in-game prompts and receive bonuses/awards immediately.
+** Receive 1 Revive in Expedition mode
+
+
+* <big>AFK Assist:</big>  ''<span style="color:#bfbfbf;">Enable</span> <span style="color:#fff000;">Autoplay</span>''
+** Unlock the ability to automatically shoot your Defender's weapon with 3 targeting modes at enemies & portals during rewinds.
+*** 🟢 Autoplay Default: Automatically targets the enemy closest to the Defender and constantly shoots at them.
+*** 🔴 Autoplay Random: Automatically targets random enemies & also constantly change targets on the battlefield and constantly shoots at them.
+*** 🔵 Autoplay Pivot: Automatically constantly shoots at a specified spot on the screen that can be moved by the player.
+** <span style="color:#fff000;">X2</span> Key {{Icon|Key_Resource.png}} & Fossil {{Icon|Fossil_Resource.png}} income when Idle.
+** Unlock the ability to Auto-Discard Common/Rare/Epic equipment in Hunts.
+
+
+* <big>Express Edition:</big>  ''<span style="color:#bfbfbf;">Enable</span> <span style="color:#fff000;">X2 Speed</span>''
+** Permanently increase the game's speed in various areas of the game
+*** <span style="color:#fff000;">X2</span> Speed when pushing Campaign at your max day.
+*** Additional <span style="color:#fff000;">X2</span> Speed when rewinding, which slowly decays back to 1X like normal. 
+*** <span style="color:#fff000;">X2</span> Days skipped upon hitting a Portal during rewinds.
+** Permanently increase resource rates in specific aspects of the game
+*** Receive Time Stones {{Icon|TimeStone Resource.png}} at an increased rate when Idle via the Settings.
+*** Receive <span style="color:#fff000;">X2</span> the days progressed when below max day when Idle via the Settings.
+*** <span style="color:#fff000;">X2</span> Elixir {{Icon|Elixir_Resource.png}} production rate from [[Elixir Generator]] in [[Wasteland]]
+*** <span style="color:#fff000;">X2</span> Ticket {{Icon|Ticket_Resource.png}} production rate from [[Ticket Usher]] in [[Wasteland]]
+
+==== Useful ====
+
+These are in-app purchases that are not essential to have, but are very nice to have & very useful to have if you can afford it.
+
+* Keep in mind that you get much less value if you do not purchase both, as their main selling point the 1 to 1 transmute cost you can get by possesing both chests.
+
+* <big>Hero Chest:</big>  ''<span style="color:#bfbfbf;">Reduces Transmute Cost By</span> 1''
+*** Instantly receive 100 Tickets {{Icon|Ticket_Resource.png}}
+*** Instantly receive 1000 Rubies {{Icon|Ruby_Resource.png}}
+*** Instantly receive 100 of each type of Catalyst {{Icon|Catalysts.png}}
+*** Reduce the cost of Transmuting Catalysts {{Icon|Catalysts.png}} by 1.
+
+
+* <big>Titan Chest:</big>  ''<span style="color:#bfbfbf;">Reduces Transmute Cost By</span> 2''
+*** Instantly receive 300 Tickets {{Icon|Ticket_Resource.png}}
+*** Instantly receive 3000 Rubies {{Icon|Ruby_Resource.png}}
+*** Instantly receive 300 of each type of Catalyst {{Icon|Catalysts.png}}
+*** Reduce the cost of Transmuting Catalysts {{Icon|Catalysts.png}} by 2.
+
+
+==== Situational ====
+
+These are in-app purchases that are not essential to have, but can be bought situationally if you are low and can afford purchasing them.
+
+* <big>Pack of Scrolls:</big>  ''x15 <span style="color:#bfbfbf;">Gear Substat Rerolls!</span>''
+** Instantly receive 15 Scrolls {{Icon|Scroll_Resource.png}}
+** '''Notes:''' -The ability to purchase this pack is unlocked on Day 6000. -You can also consider buying multiple of these if you are whaling and have unlocked dark but do not have enough darkforce. 
+
+
+* <big>Rubies</big>  
+**Tier 1 Pack - 120 Rubies {{Icon|Ruby_Resource.png}}
+**Tier 2 Pack (125% Value) - 600 Rubies {{Icon|Ruby_Resource.png}}
+**Tier 3 Pack (150% Value) - 1200 Rubies {{Icon|Ruby_Resource.png}}
+**Tier 4 Pack (225% Value) - 3600 Rubies {{Icon|Ruby_Resource.png}}
+**Tier 5 Pack (250% Value) - 10000 Rubies {{Icon|Ruby_Resource.png}}
+
+
+==== Worthless ====
+
+These are in-app purchases that are not a very good value at all and should generally be avoided.
+
+* <big>Legendary Pack:</big>  ''x <span style="color:#fff000;">Hero</span> + 1 <span style="color:#bfbfbf;">Undiscovered</span> <span style="color:#fff000;">Weapon</span>''
+** Instantly receive some amount of Legendary hero levels & 1 Legendary Weapon. (number of hero levels received scales with your max day)
+
+== In-App Purchase Prices ==
+
+{| class="wikitable"
+|+ North & South America
+|-
+! <small>Shop Purchase</small>!! <small>🔴CANADA</small>!! <small>USA</small>!! <small>🔴BRAZIL</small>
+|-
+| '''Premium Supporter'''|| CAD $5.99*|| USD $4.49* || BRL $''25,99'' 
+|-
+| '''AFK Assist'''|| CAD $9.99*|| USD $7.49* || BRL $''43,99'' 
+|-
+| '''Express Edition'''|| CAD $5.99*|| USD $4.49* || BRL $''25,99'' 
+|-
+| '''Hero Chest'''|| CAD $16.99* || USD $11.99* || 
+|-
+| '''Titan Chest'''|| CAD $42.99* || USD $30.99* ||
+|-
+| '''Pack of Scrolls (15)'''|| CAD $13.99* || USD $9.49* || BRL $56,99 
+|-
+| '''T1 / 120 Rubies'''|| CAD $1.59* || USD $0.99* || BRL $6,49 
+|-
+| '''T2 / 600 Rubies'''|| CAD $6.49* || USD $4.49* || BRL $25,99 
+|-
+| '''T3 / 1200 Rubies'''|| CAD $10.99* || USD $7.49* || BRL $43,99 
+|-
+| '''T4 / 3600 Rubies'''|| CAD $20.99* || USD $14.99* || BRL $87,99 
+|-
+| '''T5 / 10000 Rubies'''|| CAD $52.99* || USD $37.99* || BRL $219,99 
+|-
+| '''Legendary Pack'''|| CAD $4.69* || USD $3.49* || BRL $19,99 
+|}
+{| class="wikitable"
+|+ Europe & Africa
+|-
+! <small>Shop Purchase</small>!! <small>🔴SOMETHING EU</small>!! <small>FRANCE</small>
+!🔴 ROMANIA
+!<small>🔴SWEDEN</small>!! <small>🔴UNITED KINGDOM</small>!! <small>🔴RUSSIA</small>
+!Poland
+|-
+| '''Premium Supporter'''|| EUR 4,99€ || EUR 4,89€ 
+|RON 24.99
+| || £3.99 || RUB ₽449,00 
+|PLN 21.99
+|-
+| '''AFK Assist'''|| EUR 8,49€ || EUR 8,49€ 
+|RON 40.99
+| || || RUB ₽790,00 
+|PLN 36.99
+|-
+| '''Express Edition'''|| EUR 4,99€ || EUR 4,89€ 
+|RON 24.99
+| || || 
+|PLN 21.99
+|-
+| '''Hero Chest'''|| || EUR 12,99€ 
+|RON 64.99
+| || || RUB ₽1199,00 
+|PLN 59.99
+|-
+| '''Titan Chest'''|| || EUR 33,99€ 
+|RON 169.99
+| || || RUB ₽3090,00 
+|PLN 154.99 
+|-
+| '''Pack of Scrolls (15)'''|| || EUR 10,99€ 
+|RON 54.99
+|SEK Kr 129,00|| || RUB ₽990,00 
+|PLN 47.99
+|-
+| '''T1 / 120 Rubies'''|| || EUR 1,19€ 
+|RON 5.99
+|SEK Kr 15,00|| || RUB ₽109,00 
+|PLN 5.49
+|-
+| '''T2 / 600 Rubies'''|| || EUR 4,99€ 
+|RON 24.99
+|SEK Kr 59,00|| || RUB ₽449,00 
+|PLN 21.99
+|-
+| '''T3 / 1200 Rubies'''|| || EUR 8,49€ 
+|RON 40.99
+|SEK Kr 99,00|| || RUB ₽790,00 
+|PLN 36.99
+|-
+| '''T4 / 3600 Rubies'''|| || EUR 16,99€ 
+|RON 79.99
+|SEK Kr 205,00|| || RUB ₽1499,00 
+|PLN 74.99
+|-
+| '''T5 / 10000 Rubies'''|| EUR €38,99 || EUR 41,99€ 
+|RON 204.99
+|SEK Kr 509,00|| || RUB ₽3790,00 
+|PLN 184.99
+|-
+| '''Legendary Pack'''|| EUR 3,69€ || EUR 3,69€ 
+|RON Lei 17,99
+|SEK Kr 46,00|| £2.99 || RUB ₽339,00 
+|PLN 16.99
+|}
+{| class="wikitable"
+|+ Asia & Oceania
+|-
+! <small>Shop Purchase</small>
+!<small>🔴BANGLADESH</small>!! <small>INDONESIA</small>!! <small>ISRAEL</small>!! <small>PHILIPPINES</small>!! <small>SINGAPORE</small>!! <small>TURKEY</small>
+!<small>UNITED ARAB EMIRATES</small>!! <small>VIETNAM</small>
+!<small>🔴AUSTRALIA</small>!! <small>🔴NEW ZEALAND</small>
+|-
+| '''Premium Supporter'''
+|BDT ৳600.00|| IDR Rp 72.000*|| ILS ₪17.00 || PHP ₱299.00 || SGD $5.98||  TRY ₺184.99 
+| AED Dh 17.99|| VND ₫119.000 
+|AUS $4.99|| 
+|-
+| '''AFK Assist'''
+|BDT ৳1,000.00|| IDR Rp 119.000*|| ILS ₪28.00 || PHP ₱499.00 || SGD $9.98||  TRY ₺₺309,99 
+| AED Dh 29.99|| VND ₫199.000 
+|AUS $9.99|| 
+|-
+| '''Express Edition'''
+|BDT ৳600.00|| IDR Rp 72.000*|| ILS ₪17.00 || PHP ₱299.00 || SGD $5.98||TRY ₺184.99
+| AED Dh 17.99|| VND ₫119.000 
+|AUS $5.99|| 
+|-
+| '''Hero Chest'''
+|BDT ৳1,700.00|| IDR Rp 189.000*|| ILS ₪36.90 || PHP ₱709.00|| SGD $15.98 ||TRY ₺499.99
+|AED Dh 39.99|| VND ₫299.000 
+|AUS $14.99|| NZD $22.99 
+|-
+| '''Titan Chest'''
+|BDT ৳4,300.00|| IDR Rp 489.000*|| ILS ₪125.00 || PHP ₱1800.00|| SGD $40.98||TRY ₺1,279.99
+|AED Dh 119.99|| VND ₫999.000 
+| || NZD $59.99 
+|-
+| '''Pack of Scrolls (15)'''
+| || IDR Rp 159.000* || ILS ₪36.90 || PHP ₱575.00|| SGD $12.98||  TRY ₺404.99 
+|AED Dh 39.99|| VND ₫299.000 
+| || NZD $18.99 
+|-
+| '''T1 / 120 Rubies'''
+|BDT ৳150.00|| IDR Rp 18.000*|| ILS ₪4.20 || PHP ₱49.00|| SGD $1.48||TRY ₺45.99
+|AED Dh 2.99||VND ₫29.000
+|AUS $1.99|| NZD $2.19  
+|-
+| '''T2 / 600 Rubies'''
+|BDT ৳600.00|| IDR Rp 72.000*|| ILS ₪17.00 || PHP ₱299.00|| SGD $5.98||TRY ₺184.99
+|AED Dh 17.99||VND ₫129.000
+|AUS $6.99|| NZD $8.49  
+|-
+| '''T3 / 1200 Rubies'''
+|BDT ৳1,000.00|| IDR Rp 119.000*|| ILS ₪28.00 || PHP ₱499.00|| SGD $9.98||TRY ₺309.99
+|AED Dh 29.99||VND ₫229.000
+|AUS $11.99|| NZD $14.49  
+|-
+| '''T4 / 3600 Rubies'''
+|BDT ৳2,100.00|| IDR Rp 239.000*|| ILS ₪56.90 || PHP ₱999.00|| SGD $19.98||TRY ₺619.99
+|AED Dh 59.99||VND ₫499.000
+|AUS 22.99|| NZD $28.99  
+|-
+| '''T5 / 10000 Rubies'''
+|BDT ৳5,200.00|| IDR Rp 590.000*|| ILS ₪149.90 || PHP ₱2490.00|| SGD $49.98||TRY ₺1,559.99
+|AED Dh 149.99||VND ₫1.299.000
+|AUS $59.99|| NZD $74.99  
+|-
+| '''Legendary Pack'''
+|BDT ৳450.00|| IDR Rp 54.000* || ILS ₪12.90 || PHP ₱199.00 || SGD $4.48 ||  ₺139,99 
+|AED Dh 12.99|| VND ₫99.000 
+|AUS $4.99|| NZD $6.49  
+|}
+
+== In-App Purchase Prices (Converted to USD) ==
+
+Thers eare all t
+
+{| class="wikitable"
+|+ North & South America
+|-
+! <small>Shop Purchase</small>!! <small>🔴CANADA</small>!! <small>USA</small>!! <small>🔴BRAZIL</small>
+|-
+| '''Premium Supporter'''|| || USD $4.49* || USD $''4.96'' 
+|-
+| '''AFK Assist'''|| || USD $7.49* || USD $''8.39'' 
+|-
+| '''Express Edition'''|| || USD $4.49* || USD $''4.96'' 
+|-
+| '''Hero Chest'''|| USD $12.22* || USD $11.99* || 
+|-
+| '''Titan Chest'''|| USD $30.93* || USD $30.99* ||
+|-
+| '''Pack of Scrolls (15)'''|| USD $10.07* || USD $9.49* || USD $10.87 
+|-
+| '''T1 / 120 Rubies'''|| USD $1.14* || USD $0.99* || USD $1.24 
+|-
+| '''T2 / 600 Rubies'''|| USD $4.67* || USD $4.49* || USD $4.96 
+|-
+| '''T3 / 1200 Rubies'''|| USD $7.91* || USD $7.49* || USD $8.39 
+|-
+| '''T4 / 3600 Rubies'''|| USD $15.10* || USD $14.99* || USD $16.79 
+|-
+| '''T5 / 10000 Rubies'''|| USD $38.13* || USD $37.99* || USD $41.97 
+|-
+| '''Legendary Pack'''|| USD $3.37* || USD $3.49* || USD $3.81 
+|}
+{| class="wikitable"
+|+ Europe & Africa
+|-
+! <small>Shop Purchase</small>!! <small>🔴SOMETHING EU</small>!! <small>FRANCE</small>
+!🔴 ROMANIA
+!<small>🔴SWEDEN</small>!! <small>🔴UNITED KINGDOM</small>!! <small>🔴RUSSIA</small>
+|-
+| '''Premium Supporter'''|| USD $5.74 || USD $5.63 
+|USD $5.09
+| || USD $5.29 || USD $5.51 
+|-
+| '''AFK Assist'''|| USD $9.77 || USD $9.77 
+|USD $8.35
+| || || USD $9.69 
+|-
+| '''Express Edition'''|| USD $5.74 || USD $5.63 
+|USD $5.09
+| || || 
+|-
+| '''Hero Chest'''|| || USD $14.95 
+|USD $13.24
+| || || USD $14.71 
+|-
+| '''Titan Chest'''|| || USD $39.12 
+|USD $34.63
+| || || USD $37.91 
+|-
+| '''Pack of Scrolls (15)'''|| || USD $12.65 
+|USD $12.36
+|USD $13.60|| || USD $12.15 
+|-
+| '''T1 / 120 Rubies'''|| || USD $1.37 
+|USD $1.22
+|USD $1.58|| || USD $1.34 
+|-
+| '''T2 / 600 Rubies'''|| || USD $5.74 
+|USD $5.09
+|USD $6.22|| || USD $5.51 
+|-
+| '''T3 / 1200 Rubies'''|| || USD $9.77 
+|USD $8.35
+|USD $10.43|| || USD $9.69 
+|-
+| '''T4 / 3600 Rubies'''|| || USD $19.55 
+|USD $16.29
+|USD $21.61|| || USD $18.39 
+|-
+| '''T5 / 10000 Rubies'''|| USD $44.87 || USD $48.32 
+|USD $41.76
+|USD $53.65|| || USD $46.50 
+|-
+| '''Legendary Pack'''|| USD $4.25 || USD $4.25 
+|USD $4.05
+|USD $4.85|| USD $3.96 || USD $4.16 
+|}
+{| class="wikitable"
+|+ Asia & Oceania
+|-
+! <small>Shop Purchase</small>
+!<small>🔴BANGLADESH</small>!! <small>INDONESIA</small>!! <small>ISRAEL</small>!! <small>PHILIPPINES</small>!! <small>SINGAPORE</small>!! <small>TURKEY</small>
+!<small>UNITED ARAB EMIRATES</small>!! <small>🔴VIETNAM</small>
+!<small>🔴AUSTRALIA</small>!! <small>🔴NEW ZEALAND</small>
+|-
+| '''Premium Supporter'''
+|USD $4.87|| USD $4.24|| USD $5.40 || USD $4.93 || USD $4.64||  USD $4.16 
+| USD $4.90|| USD $4.36 
+|USD $3.43||
+|-
+| '''AFK Assist'''
+|USD $8.12|| USD $7.01|| USD $8.89 || USD $8.23 || USD $7.74||  USD $6.97 
+| USD $8.16|| USD $7.28 
+|USD $6.86||
+|-
+| '''Express Edition'''
+|USD $4.87|| USD $4.24|| USD $5.40 || USD $4.93 || USD $4.64||USD $4.16
+| USD $4.90|| USD $4.36 
+|USD $4.12||
+|-
+| '''Hero Chest'''
+|USD $13.80|| USD $11.14|| USD $11.72 || USD $11.70|| USD $12.39 ||USD $11.25
+|USD $10.89|| USD $11.65 
+|USD $10.30|| USD $13.21 
+|-
+| '''Titan Chest'''
+|USD $34.90|| USD $28.81|| USD $39.69 || USD $29.70|| USD $31.78||USD $28.80
+|USD $32.66|| USD $29.86 
+| || USD $34.46 
+|-
+| '''Pack of Scrolls (15)'''
+| || USD $9.37 || USD $11.72 || USD $9.49|| USD $10.07||  USD $9.11 
+|USD $10.89|| USD $9.45 
+| || USD $10.91 
+|-
+| '''T1 / 120 Rubies'''
+|USD $1.22|| USD $1.06|| USD $1.33 || USD $0.81|| USD $1.15||USD $1.03
+|USD $0.81||
+|USD $1.37|| USD $1.26  
+|-
+| '''T2 / 600 Rubies'''
+|USD $4.87|| USD $4.24|| USD $5.40 || USD $4.93|| USD $4.64||USD $4.16
+|USD $4.90||
+|USD $4.80|| USD $4.88  
+|-
+| '''T3 / 1200 Rubies'''
+|USD $8.12|| USD $7.01|| USD $8.89 || USD $8.23|| USD $7.74||USD $6.97
+|USD $8.16||
+|USD $8.24|| USD $8.32  
+|-
+| '''T4 / 3600 Rubies'''
+|USD $17.05|| USD $14.08|| USD $18.07 || USD $16.48|| USD $15.49||USD $13.95
+|USD $16.33||
+|USD $15.79|| USD $16.65  
+|-
+| '''T5 / 10000 Rubies'''
+|USD $42.21|| USD $34.76|| USD $47.59 || USD $41.09|| USD $38.76||USD $35.10
+|USD $40.83||
+|USD $41.21|| USD $43.08  
+|-
+| '''Legendary Pack'''
+|USD $3.65|| USD $3.18 || USD $4.10 || USD $3.28 || USD $3.47 ||  USD $3.15 
+|USD $3.54|| USD $3.26 
+|USD $3.43|| USD $3.73  
+|}

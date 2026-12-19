@@ -1,0 +1,75 @@
+{{Hero infobox
+|title=Nero
+|image=Nero_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS
+|Labyrinth Element=<span style="color: #FF0000;">'''Fire'''</span>
+|Catalysts={{Icon|MysteriousCandy Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=x10 / x1.91aa /
+|Attack Speed=10.5s / 9.0s /
+}}
+<!-- TODO: maxed+ Damage and Attack Speed. -->
+Nero is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Nero summons a slow, bouncing <span style="color: #555555;">'''Black Hole'''</span> that crits every enemy it touches, deals <span style="color: #FF0000;">'''maximum health'''</span> damage and executes low-health enemies. Every execute makes the Black Hole last longer.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Nero has three abilities, being '''Black Vestige''', '''Black Decay''' and '''Executioner's Calling'''.
+
+'''Black Vestige''' - Nero evokes a slow-moving, bouncy <span style="color: #555555;">'''Black Hole'''</span> at a target location, lasting for <span style="color: #FFEE00;">'''10.0s'''</span> and critically striking enemies hit for <span style="color: #FFEE00;">'''20%(up to 100%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+'''Black Decay''' - <span style="color: #555555;">'''Black Holes'''</span> deal an additional <span style="color: #FFEE00;">'''1%(up to 5%)'''</span> <span style="color: #FF0000;">'''of enemy maximum health'''</span> as damage.
+
+'''Executioner's Calling''' - <span style="color: #555555;">'''Black Holes'''</span> execute enemies, critically striking for <span style="color: #FFEE00;">'''100%(up to 1000%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> on enemies with <span style="color: #FFEE00;">'''10%(up to 15%)'''</span> or less health.
+:''Whenever a <span style="color: #555555;">'''Black Hole'''</span> executes an enemy, its duration is increased by <span style="color: #FFEE00;">'''0.5s'''</span>, up to a maximum of <span style="color: #FFEE00;">'''30.0s'''</span>.''
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Nero SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First top node''' - <span style="color: #FFEE00;">'''+40%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+* '''First middle node''' - <span style="color: #FFEE00;">'''+40%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+* '''First bottom node''' - <span style="color: #FFEE00;">'''+4%'''</span> <span style="color: #FF0000;">'''maximum health'''</span> damage.
+* '''Top path end''' - <span style="color: #FFEE00;">'''+900%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> on enemies with <span style="color: #FFEE00;">'''10%'''</span> or less health.
+* '''Bottom path end''' - <span style="color: #555555;">'''Black Hole'''</span> projectile speed is increased by <span style="color: #FFEE00;">'''50%'''</span>.
+
+===[[Fates#Artifacts|Artifact]]===
+
+'''Elder Wand''' {{icon|Nero Artifact.png}} - <span style="color: #FFEE00;">'''+5%'''</span> health required to execute. <span style="color: #555555;">'''Black Holes'''</span> start with <span style="color: #FFEE00;">'''+2.0s'''</span> duration per ascension after 10{{Icon|StarRainbow Resource.png}}.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* The <span style="color: #555555;">'''Black Hole'''</span> crits every enemy it passes through, so it is good against groups.
+* Executes enemies at <span style="color: #FFEE00;">'''10%'''</span> health (<span style="color: #FFEE00;">'''15%'''</span> with his artifact), and every execute extends the <span style="color: #555555;">'''Black Hole'''</span>'s duration up to <span style="color: #FFEE00;">'''30.0s'''</span>.
+* Deals <span style="color: #FF0000;">'''maximum health'''</span> damage, so he is one of the few heroes that deal damage in the [[Halloween Event]] (take the bottom path there).
+* <span style="color: #FF0000;">'''Fire'''</span> element in the [[Labyrinth]].
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* The <span style="color: #555555;">'''Black Hole'''</span> is very slow without the bottom path.
+* The <span style="color: #FF0000;">'''maximum health'''</span> damage does nothing against enemies immune to it.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Nero SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Nero Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Celestial || 1000 {{Icon|Ruby_Resource.png}} || -
+|-
+| Fright Night || 800 {{Icon|Ruby_Resource.png}} || 80 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|}
+
+[[category:Heroes]]

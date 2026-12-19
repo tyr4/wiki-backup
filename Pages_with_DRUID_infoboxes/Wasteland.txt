@@ -1,0 +1,37 @@
+{{General infobox
+|title=Wasteland
+|image=Wasteland_Icon.png
+
+|Type=Location
+|Day Requirement=5000
+}}
+The Wasteland is unlocked at day 5000 and is accessible through the [[World Map]].
+
+Here you can walk around, see other players, fight Trojan in introduced the [[Cyber]] mode which can be found in the middle of the map, Use different utilities, purchase weapons and heroes.
+
+Unlocking the Wastelands does not equal progression within Cyber, since every Cyber is equal to around 100 days of progression in the Campaign, so don't disappoint yourself by setting your expectations too high when you arrive.
+
+After completing Cyber 0, you unlock the [[Elixir Generator]], the ability to purchase [[Griflet]] {{Icon|Griflet_Icon.png}} as a Hero from the Griflet NPC for 10 tickets {{Icon|Ticket Resource.png}} a copy, and the purchase of a [[Ruined Excalibur]] {{Icon|RuinedExcalibur_Icon.png}} from the burning area near [[King Arthur]] {{Icon|King Arthur_Icon.png}} and Griflet.
+
+After completing Cyber 5, you unlock the [[Rune Forger]], as well as 2 of the teleporters that are linked to each other, one of which is located under the location your character spawn when entering and the second one is at the top right of cyber.
+
+Around that time, you finish day 5475, that’s when you’ll be able to purchase [[Ophelia]] {{Icon|Ophelia_Icon.png}} copies from the campfire near Saul in the bottom middle of the map, for 50 tickets {{Icon|Ticket Resource.png}} per copy.
+
+After completing Cyber 10, You unlock the [[Ticket Usher]], as well as the purchase of the [[Nullsaber]] {{Icon|Nullsaber_Icon.png}} in the top right corner of the map.
+
+Purchasing the Nullsaber lets you use the third teleporter which is located in the top left of the Wasteland, which leads to another section of the wastelands, where Roland and [[Orsted]] {{Icon|Orsted_Icon.png}}  are present.
+
+In that location Orsted can be purchased as a Hero for 50 tickets {{Icon|Ticket Resource.png}} per copy.
+
+After completing Cyber 20, You unlock the [[Cyberhex]], which is in the middle top of the map.
+
+==Lore==
+From what's currently known, the Wasteland began as a village until it has gone through a mana incursion caused by [[Orsted]], which caused a lot of people to go either homeless or missing.
+
+The Dawn Order then came to offer its aid in the matter, and that's where [[King Arthur]] met [[Griflet]] and took him as his squire.
+
+Talking with the NPC stationed near the entrance to the [[Cyber]] gamemode, he asks for help from the defender.
+Also, all the surroundings seem to be either contaminated or destroyed.
+
+It's not yet verified, but it's also assumed that Orsted also killed [[Ophelia]] during the mana incursion, leading to [[Saul]] being in the Wasteland after her death.
+[[category:Wasteland]]

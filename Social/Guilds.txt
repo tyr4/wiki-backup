@@ -1,0 +1,58 @@
+[[File:Guild_JoinCreateMenu.png|thumb|right|Menu that appears when you are not in a guild]]
+Guilds are unlocked at Day 80. Guilds can be found under the Social tab in the main menu.
+You can either join someone else's guild for free, or create your own for 500 Rubies {{Icon|Ruby_Resource.png}}
+== Creating Your Own Guild ==
+[[File:Guild_CreateMenu.png|thumb|right|Guild creation menu]]
+If you decide to create your own guild instead of joining one there are few steps to it.
+* Guild icon - You can choose between 41 different designs.
+* Color - You can choose between 6 different colors and 4 different accent colors, or you can tap on the random button and let the game select randomly.
+* Guild name - It can be at most 15 characters.
+* Up to 20 people can join.
+* If you leave a guild, you will get a 24-hour cooldown! 
+** If you are kicked from a guild, there is no cooldown.
+[[File:Guild CustomizeMenu.png|thumb|right|Guild settings menu]]
+* After creating a guild, the Leader and Co-Leader can still change many things except for the name of the guild.
+** Description - Where you can add any useful information about your guild (ex. Day requirement to join)
+** Type - Indicates whether people need to apply to join (Closed), or can join freely (Open).
+** Design - Cycles through a list of different symbols that can be displayed on the guild banner.
+** Color - Changes the color of the guild banner.
+** Accent Color - Changes the color of the symbol.
+
+== Guild Roles ==
+[[File:Guild_Promotion.png|thumb|right|Guild member being promoted]]
+There are currently 4 roles:
+* Member - A role which everyone gets when they join a guild for the first time.
+* Elder - Can kick Members out. 
+** Promoted by either Leader, Co-Leader, or Elder.
+* Co-Leader - Can kick both Members and Elder, accepts requests to join the guild, and change change the settings of the guild (i.e. Banner, Description, Type).
+** Promoted by Leader.
+* Leader - Owner of the guild. Can kick anyone, promote anyone, and change the settings of the guild.
+** Can pass leadership to Co-Leader
+
+== Purpose of Guilds ==
+[[File:Guild CheckIn.png|thumb|right]]
+Guild Sapphires {{Icon|GuildSapphire_Resource.png}} can be obtained once per day by pressing the Check-in button when opening the Guild menu after having joined a Guild. Checking in will grant the Guild experience towards the next guild level. Currently guild levels serve no purpose.
+[[File:Guild Shop.png|thumb|right|Guild shop within the main store]]
+Guild Sapphires can be used to buy different resources, such as [[Elixir]] {{Icon|Elixir_Resource.png}}, [[Weapon Crates]] {{Icon|Crate_Resource.png}}, [[Hero Tickets]] {{Icon|Ticket_Resource.png}}, [[Time Stones]]{{Icon|TimeStone_Resource.png}}, [[Scrolls]] {{Icon|Scroll_Resource.png}}, and [[Hero Catalysts]] {{Icon|Catalysts.png}}.
+The first five can be bought in the Guild tab within the [[Store]].
+[[File:GuildHideoutShop.png|thumb|right|]]
+Hero Catalysts {{Icon|Catalysts.png}} can only be bought from the merchant NPC present in the Guild Hideout. The merchant will sell three types of catalysts as part of his weekly deals. The catalysts chosen are random and the amount of each sold is based on your current [[Campaign|Day]]. Each deal can only be bought once, but the deals will reset at the beginning of the next week.
+[[File:Guild Bulletin.png|thumb|right|Guild members talking with one another. An example of a promotion text is shown.]]
+The Bulletin is a private chat within the Guild where other members can communicate with each other. It also serves to announce when players join, leave, get promoted, or get demoted; changes to the Guild settings are also announced in the Bulletin.
+== Guild Hideout ==
+[[File:Guild_Hideout.png|thumb|right|Guild hideout map. Left - Shopkeeper. Right - Raids NPC]]
+The Guild Hideout is a hub where your Defender is able to walk around. Here you can see in real-time other Guild members walk around unlike in the Wastelands.
+
+The hooded NPC on the left side, between the two tents, who provides weekly deals for three random catalysts {{Icon|Catalysts.png}}. They can be bought for one Sapphire {{Icon|GuildSapphire_Resource.png}} each.
+
+The Egyptian-themed NPC on the right side is presumed to be how players will access Raids in the future. At the moment, this feature has yet to be implemented and currently the NPC serves as a teaser.
+== Guild Leaderboard ==
+[[File:Guild_Leaderboard.png|thumb|right|Guild leaderboard]]
+The Leaderboard for Guilds can be found under the Social tab. It ranks guilds using the combined total days of all members and displays that score.
+== Guild Skills ==
+This feature has not been implemented yet and only a lock icon is visible in the Guild menu. The word "Skills" was present next to the lock icon in earlier versions, but has been left in its blank state since.
+[[File:Guild_Skills.png|thumb|right|Locked icon visible in guild menu]]
+== Guild Raids ==
+[[File:Guild_Raids.png|thumb|right|Raid NPC informing that the mode has not been implemented]]
+This feature has not yet been implemented. The Raid NPC in the Hideout serves as a teaser for this future content.
+[[category:Social]]

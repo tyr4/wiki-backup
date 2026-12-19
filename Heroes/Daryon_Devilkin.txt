@@ -1,0 +1,141 @@
+{{Hero infobox
+|title=Daryon Devilkin
+|image=Daryon Devilkin_Icon.png
+
+|Rarity=World
+|Archetype=DPS and Support
+|Labyrinth Element=<span style="color: #FF0000;">'''Fire'''</span>
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|CursedShackles Catalyst.png}}
+
+|Damage=x20 / x3.82aa / x3.33ac
+|Attack Speed=10.0s / 2.5s / 2.5s
+}}
+Daryon is unlocked in the Dark continent and can be summoned using dark tickets {{Icon|TicketDark Resource.png}} when he is in the dark banner rate-up.
+
+Daryon is a stacking hero, increasing all damage dealt for every 10 <span style="color: #FF0000;">maximum health</span> effects applied by heroes, though this can later be increased with his skill tree. While Daryon can get stacks for himself using his '''Black Mass''' ability, he requires another stacking hero in order to get enough stacks to activate his ability.
+
+Daryon is also one of the strongest DPS heroes in the game, due to having the highest damage multiplier out of any hero in the game, and having a quick attack cooldown while dealing 1000% of your critical damage.
+
+<details> 
+<summary> Lore </summary>
+Roughly nine thousand years ago, the world was in disarray, consumed by chaos. Large beasts roamed the lands, and every race stood at the brink of war with one another.
+
+The Demons, knowing that open conflict would only turn the world against them, did what they could to coexist. Daryon, still a boy, was already bound by a deep sense of duty - to his family, to honor, and to justice.
+
+One day, Daryon found a group of human boys tormenting his sister, Lilith, mocking her for her appearance. Daryon stepped in without a moment's hesitation. What began as a scuffle quickly escalated, and in the chaos, he struck one of them down.
+
+<span style="color:red;">'''Red.'''</span>
+
+Daryon stared at his blood-stained hands and understood, in that instant, that something irreversible had been done. That was his original sin. A demon killing an unarmed and defenseless human boy? Word spread, and the world drew its conclusions about Daryon and the Demon race.
+
+Burdened by guilt, Daryon spent the years that followed trying to atone. He protected the weak and fought to bring order to a fractured world. To him, it was his penance. Yet no matter how much good he did, the reputation of being the Dishonored One just could not be erased.
+
+In time, Daryon realized that no ordinary deeds would ever be enough. Only a feat so impossible, so unthinkable, would free him from his past. He would have to bring down the beast that haunts Terra, the World Eater, for good. And so, Daryon began his plan to gather those who would stand with him, to fall the giant ...
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Daryon has three abilities, being '''World Splitter''', '''Hellfire''' and '''Black Mass'''.
+
+'''Note: the following ability descriptions describe Daryon at 0{{Icon|StarGold Resource.png}}, unless stated otherwise. The example videos include a fully upgraded, 15+ star Daryon.'''
+
+
+'''World Splitter''' - Daryon slashes the battlefield in a straight line, damaging all the mobs in the way. After the first 120 enemies in the battlefield have been fallen, Daryon starts critically attacking for 40% of your critical damage per attack, up to 1000%.
+
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EfbDU8jdhsc|||||start=18&end=28}}
+</details>
+
+'''Hellfire''' - Daryon increases ALL damage dealt by 1% for every 10 <span style="color:#FF0000;">maximum health</span> effects applied by a hero in the party.
+'''If daryon does NOT have his middle node, then enemies are required to take maximum health damage to count towards a stack.'''
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EfbDU8jdhsc|||||start=46&end=56}}
+</details>
+
+'''Black Mass''' - Daryon launches a Black Mass forward every 100 stacks of Hellfire, dealing 1% of enemy <span style="color:#FF0000;">maximum health</span> as damage.
+<details> 
+<summary> Example video </summary>
+{{#ev:youtube|EfbDU8jdhsc|||||start=88&end=98}}
+</details>
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Daryon_SkillsImage.png|1000px]]
+</details>
+
+Daryon's top middle node makes Black Mass requires 50 less Hellfire stacks to active, from 100 to 50. This node helps him deal more <span style="color:#FF0000;">maximum health</span> damage and get more stacks.
+
+Daryon's middle node allows Hellfire to stack against enemies that are immune to <span style="color:#FF0000;">maximum health</span>, which comes particularly in handy against enemies like Sentinels, Manaeaters and Banshees.
+
+Daryon's bottom middle node boosts Hellfire stacks and makes them increase all damage dealt by 5%, instead of 1%.
+
+Daryon's top end node boosts Hellfire by an additional 100x when you get to 1000 daryon stacks, a boost of 72 days of damage.
+
+Daryon's bottom end node further boosts Hellfire stacks to a 25% damage boost per stack.
+
+It is recommended to go for the middle, bottom middle, and bottom end nodes first, when you get him to 10 stars, then go for the top middle and top end nodes. This is because 1000 Hellfire stacks will not be obtainable for the majority of the game, thereby rendering the top end node useless when you unlock Daryon initially at day 8000. The top node should only be considered if you are a returning player who can achieve 1000 Daryon stacks in campaign.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* MaxHP% Stacker, good synergy with Nero and Merlin since they can get him lots of stacks.
+* Very strong damage buff, Black Mass helps stack for himself (this doesn't mean he can go solo though).
+* Has a very high damage multiplier, 1000% crit damage, and a short attack cooldown making him a very strong dps option in the mid-late game.
+
+=== <span style="color:#ff4444;">Cons</span> === 
+* Requires another hero to get stacks. No stacking with spells, and Black Mass casts don't reach the threshold needed for another cast. 
+* Stacks don't work in Cyber, and neither does his Black Mass passive. This is due to MaxHP% being taken by the drones/Trojan as CurrHP%, therefore not counting for his conditionals.
+* By nature of being a hero that works with MaxHP%, killing enemies early could ruin stacking for certain heroes. However, this issue is mitigated with Harrow's "Souls of the Damned" passive.
+
+=== Is Daryon good as a support? ===
+
+Yes. His stacks are extremely strong, and if paired with Harrow, your stacking capabilities will not be reduced by accidentally killing stuff. However, before this, it is not recommended to be using him, as he will simply be weaker than the other two dark heroes, Abel and Bellona.
+
+=== Should I summon Daryon? + Recommended Path ===
+
+Yes. Get him to 10 stars (41 copies) for free Starforce and a solid support hero (albeit with a few drawbacks if you just unlocked him at day 8000). As for his recommended path, Middle + Bottom nodes to get the Bottom end node is recommended over the Top end node path. 
+
+Note: Daryon cannot be used well as a DPS hero on his own as his stacking ability relies on another hero to get stacks for him as his Black Mass ability isnt self sustainable. The two heroes most commonly paired with him are Nero as a secondary DPS for manaeaters (and in general if you don't have 15{{Icon|StarGold Resource.png}} merlin) and 15 star merlin as a bleed option for sentinels, so if you want to use him properly you'd want to invest in these two. As a support hero, if your main dps hero is already Nero or Merlin, then he's a very powerful support option to invest in.
+
+=== Hero teams as a support/DPS ===
+Daryon {{Icon|Daryon Devilkin_Icon.png}} , [[Harrow]] {{Icon|Harrow_Icon.png}}, 🔴 🟢 🟢 🟢
+
+Harrow is REQUIRED for this team, as without him, you'll most likely peak at 150-200 stacks at the end of the day, while also hurting the stack rate for other heroes by killing mobs accidentally. Before this, again, I'd recommend not using him. If you do have Harrow {{Icon|Harrow_Icon.png}}, Daryon can work as both a Support and DPS hero, although for the DPS section, he can NOT deal critical damage before 120 mobs have died. After this, every enemy dead increases his critical damage by 40%, up to 1000% critical damage. For supports, in the 🔴, you will want a MaxHP stacking hero, like [[Merlin]] {{Icon|Merlin_Icon.png}} or [[Nero]] {{Icon|Nero_Icon.png}}, that can also double down as DPS heroes to help Daryon as said above. Harrow {{Icon|Harrow_Icon.png}} is there to mitigate the issue of killing mobs early with <span style="color:#FF0000;">maximum health</span> effects, as it could brick your stacking potential if you don't have him slotted in. Rest of the slots are for other support heroes, like [[Ophelia]] {{Icon|Ophelia_Icon.png}}, [[Joan of Arc]] {{Icon|Joan of Arc_Icon.png}}, [[Zeus]] {{Icon|Zeus_Icon.png}} and [[Boreas]] {{Icon|Boreas_Icon.png}}. Please take into account that you also have the 1 Dark Hero per party limitation, so you will have to choose between him, [[Abel]] {{Icon|Abel_Icon.png}}, and [[Bellona]] {{Icon|Bellona_Icon.png}}.
+
+For DPS usage, he might struggle against Banshees, in which case a SubDPS Hero/Dual DPS team could help him too, like Nero {{Icon|Nero_Icon.png}}, Merlin {{Icon|Merlin_Icon.png}}, Zeus {{Icon|Zeus_Icon.png}}, [[Elden]] {{Icon|Elden_Icon.png}}, or even [[King Arthur]] {{Icon|King Arthur_Icon.png}}. These are not all, but some of the options that work well alongside him.
+
+As a note, Daryon is disabled in [[Cyber]], meaning you will not be able to gain stacks, nor use his Black Mass ability there.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Daryon SkinsImage.png]]
+
+</details>
+
+* Daryon Devilkin does not currently have any skins.
+
+==Lore==
+TBC
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 2.9.0
+| Introduced Daryon Devilkin as the third dark hero in the game.
+|-
+| 2.9.1
+|
+*World Splitter mob threshold from 150 to 120.
+*Fixed timeline in Lore.
+*[Bugfix] Fixed Hellfire damage only applying to Heroes.
+|}
+
+[[category:Heroes]]

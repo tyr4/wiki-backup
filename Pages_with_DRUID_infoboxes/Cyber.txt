@@ -1,0 +1,198 @@
+{{General infobox
+|title=Cyber
+|image=Cyber_Icon.png
+
+|Type=Boss Fight
+|Day Requirement=5000
+|Bosses=Trojan {{Icon|Trojan_Icon.png}}
+}}
+Cyber is a gamemode which unlocks at day 5000 together with the [[Wasteland]], and is similar to [[Hunt]] bosses, where you must survive a few waves of mobs before the boss spawns.
+In this case, the mobs are Drones and the boss is Trojan {{Icon|Trojan_Icon.png}}.
+
+The Cyber is accessible either from the Wasteland or from the Battle menu, in the misc section.
+
+Each Cyber level you clear will drop a Cyber Core {{Icon|CyberCore_Resource.png}} that you can spend on the [[Elixir Generator]] to increase its rate or to activate the [[Rune Forger]] or the [[Ticket Usher]].
+
+You need around 100 days of campaign progression to progress 1 Cyber, which means day 5000 = Cyber 0, day 5100 = Cyber 1, day 5500 = Cyber 5 and so on.
+It’s possible to progress in Cyber more than your current campaign day, up to a certain limit while using different strategies.
+
+The limit is 6 Cybers above your current campaign day (for example, at day 10000 you can complete up to Cyber 55), and this limit can be increased by 1 using the Admin Access node in the [[Cyberhex]].
+
+Currently, the maximum playable Cyber level is 466, assuming Day 51000 in campaign and the Admin Access node in the Cyberhex.
+
+==Trojan==
+Trojan {{Icon|Trojan_Icon.png}} Spawns after 2 minutes if there still are drones remaining, or immediately when all the mobs are dead.
+
+[[File:Cyber_Screenshot1.png|thumb|480x270px|right|A cyber level where Trojan has yet to spawn]]
+
+Trojan will slowly approach your wall while doing his cycle through some abilities, when he taps your wall, he will move all the way back of the map and shoot while doing so.
+
+Until you reach the mob cap (which is 400), Trojan will keep spawning drones, and if you don’t reach it Trojan will continue spawning them for the whole fight.
+[[File:Cyber_Screenshot2.png|thumb|480x270px|right|A cyber level where Trojan has spawned]]
+
+His properties are increased damage over time, immunity to all <span style="color: #FF00FF;">'''lightning'''</span>(no curr hp% or zeus stacking) and resistance to <span style="color: #FF0000;">'''fire'''</span> (all max hp% acts as curr hp% without the soft cap, daryon however is unable to stack).
+
+You can <span style="color: #00FFFF;">'''freeze'''</span> him, but he cleanses out of the <span style="color: #00FFFF;">'''freeze'''</span>. It’s worth noting that when Trojan cleanses himself out of a <span style="color: #00FFFF;">'''freeze'''</span>, all the <span style="color: #FF8000;">'''slowness'''</span> effects he had are removed.
+However, if you use [[Dewitt]]’s {{Icon|Dewitt_Icon.png}} Uncleansable Freeze node, or [[Maximus]]’ {{Icon|Maximus_Icon.png}} Dark Freeze node, he will stay frozen for the whole duration.
+
+Pushback does not work on him, however with using [[Garp]] {{Icon|Garp_Icon.png}} or Updraft {{Icon|Updraft_Icon.png}} you can Knock up Trojan {{Icon|Boss_Trojan.png}}, delaying his advance and stopping his minigun attack.
+
+==Strategies==
+===Spells===
+All '''Wind''' spells are quite useful. Gust {{Icon|Gust_Icon.png}} and Gale {{Icon|Gale_Icon.png}} to push the drones back if you need to, Tornado {{Icon|Tornado_Icon.png}} or Vortex {{Icon|Vortex_Icon.png}} to gather up the drones.
+
+Updraft {{Icon|Updraft_Icon.png}} is quite vital as it's the only spell that can interrupt the boss's minigun ability.
+
+<span style="color: #00FFFF;">'''Ice'''</span> spells (Ice Shard {{Icon|iceShard_Icon.png}} is recommended here, so is Seal {{Icon|Seal_Icon.png}} once unlocked) freeze Trojan for a bit, making him do his animation where he gets cleansed out of the freezing, giving you few seconds of survivability. Worth doing after he does his minigun ability, preventing him from doing another minigun attack in a row and giving you few seconds to get on cooldown. Can also be used on the drones to survive their hits enough time to kill them / permanently freeze them until Trojan spawns. Usefull if he is missaligned and makes one of gwen's projectiles miss after bouncing on the wall, Ice Shard {{Icon|iceShard_Icon.png}} being usable to stagger him until gwen can get her next attack off.
+
+As for <span style="color: #FF8000;">'''Light'''</span> spells, Revelation {{Icon|Revelation_Icon.png}} helps with slowing everything down, Trojan included, which helps with survivability and makes Trojan do his Cycle of Abilities a little bit slower. Of course, Chronicles {{Icon|Chronicles_Icon.png}} could be used aswell if your mana is sufficient
+
+Ending it with <span style="color: #FF0000;">'''Fire'''</span> spells, equip Incinerate {{Icon|Incinerate_Icon.png}} If you have unlocked it as it's quite useful vs the bossm especially if you have unlocked voithex since you can take the firewall node, casting it for free automatically every 10 seconds at trojan. The Flamelance {{Icon|Flamelance_Icon.png}} spell should be used to deplete excess mana, once you see it go above 400 you can cast a flamelance towards trojan in a straight line so all 3 hits make contact with the boss. Unlike incinerate due to it's lower cost it allows you to hoard enough mana to comfortably get out of a sticky situation if you mess up as well as having just about enough to updraft every time in between Boreas' Ice Ages during the end of the fight where mana is to be saved for updrafts as to stall trojan after it gains enough dmg to oneshot the wall. As mentioned, in Cyber fire spells act as current HP% spells, so if you plan to use fire spells, then you should start doing so right as soon as the boss spawns to deal the max amount of damage to Trojan.
+
+===Heroes===
+====Essential====
+
+'''[[Saul]]''' {{Icon|Saul_Icon.png}} - Essential in Cyber, the best single target <span style="color: #FF0000;">'''% of max HP'''</span> DPS in the game.
+
+'''[[Nero]]''' {{Icon|Nero_Icon.png}} - When at 15{{Icon|StarGold Resource.png}} or above, he is considered to be the best DPS for Cyber, mainly due to his <span style="color: #FF0000;">'''% of max HP'''</span> dmg, as long as he is not more than 2 or 3 ascensions bellow your main DPS.
+
+'''[[Boreas]]''' {{Icon|Boreas_Icon.png}} – His 10s Ice Age ability grants a great deal of stalling capability during the fight, aswell as being a Stacker when paired with another freezing hero, or when using ice spells during his channeling phase.
+
+'''[[Clarissa]]''' {{Icon|Clarissa_Icon.png}} – The best healer against trojan, provides <span style="color: #FF8000;">'''slowness'''</span> against him and the drones aswell.
+
+'''[[Abel]]''' {{Icon|Abel_Icon.png}} - Stacks from getting hit.
+
+'''[[Gwen]]''' {{Icon|Gwen_Icon.png}} - She can prevent Trojan from doing minigun more often, staggering him with her <span style="color: #00FFFF;">'''freezing'''</span> projectiles, making him do his animation which also stalls the fight, making you deal more damage and survive longer if played right.
+More on her is elaborated further down the article.
+
+'''[[Ophelia]]''' {{Icon|Ophelia_Icon.png}} - Stacker as well as and a marker, also allowing you to get your AC stacks before getting hit.
+
+'''[[Mikhail]]''' {{Icon|Mikhail_Icon.png}} –Permanent <span style="color: #FF8000;">'''slow'''</span> to Trojan and all the drones at 15*, negating some damage aswell as giving a free revive. The key to afk cyber. More on him further down the article.
+
+
+====Good====
+
+'''[[Joan of Arc]]''' {{Icon|Joan of Arc_Icon.png}} - Additional <span style="color: #FF8000;">'''slow'''</span> against Trojan and the drones, aswell as a stacker and increases slow effectiveness.
+
+'''[[Maximus]]''' {{Icon|Maximus_Icon.png}} - Uncleansable dark <span style="color: #00FFFF;">'''freeze'''</span> and <span style="color: #FF8000;">'''slowness'''</span>, to be used before 13-14* gwen.
+
+====Honorable Mentions====
+'''[[Garp]]''' {{Icon|Garp_Icon.png}} - Can knock up Trojan, interrupting his minigun attack.
+
+'''[[Griflet]]''' {{Icon|Griflet_Icon.png}} – A good healer when used at 10{{Icon|StarGold Resource.png}}+ with King Arthur and a decent weapon.
+
+'''[[Cain]]''' {{Icon|Cain_Icon.png}} - Stacking hero damage when attached to Drones / Trojan, Can only be used if he has his artifact and 10{{Icon|StarGold Resource.png}} ascension, but he is outclassed by pretty much every other option as well as being highly inconvenient to run.
+
+'''[[Dewitt]]''' {{Icon|Dewitt_Icon.png}} - With his <span style="color: #00FFFF;">'''uncleansable freeze'''</span> node he can freeze Trojan, giving you more survivability.
+
+'''[[Orsted]]''' {{Icon|Orsted_Icon.png}} - Marking Trojan and stacking damage when you use mana and supplying you with mana when its depleted, giving you the ability to cast more.
+
+'''[[Siegfried]]''' {{Icon|Siegfried_Icon.png}} – Marking Trojan and healing when not using Clarissa or Griflet + King Arthur.
+
+
+====Recommended to Avoid Using====
+
+'''[[Zeus]]''' {{Icon|Zeus_Icon.png}} – Cannot stack or deal% of current HP damage at all. Useless unless he is your dps, in which case examine if you have no better cyber dps options avaiable, even Saul can work better depending on the * level difference.
+
+'''[[Dasj|Dash]]''' {{Icon|Dash_Icon.png}} – Cannot deal % of current HP damage at all. Useless unless he is your dps, in which case examine if you have no better cyber dps options avaiable, even Saul can work better depending on the * level difference.
+
+'''[[Elden]]''' {{Icon|Elden_Icon.png}} – Cannot deal % of current HP damage at all. Useless unless he is your dps, in which case examine if you have no better cyber dps options avaiable, even Saul can work better depending on the * level difference.
+
+'''[[Esther]]''' {{Icon|Esther_Icon.png}} – Cannot deal % of current HP damage at all, being completely useless.
+
+'''[[Daryon Devilkin]]''' {{Icon|Daryon Devilkin_Icon.png}} – As cyber mobs are resistant to <span style="color: #FF0000;">'''fire'''</span>, Daryon cannot get any stacks, being completely useless.
+
+
+
+===Gwen {{Icon|Gwen_Icon.png}} (aka Gwen Strat)===
+Expanding on what’s been said about Gwen in the recommended heroes section.
+
+The recommended base team to use for this strat is Saul {{Icon|Saul_Icon.png}}, Abel {{Icon|Abel_Icon.png}}, Gwen {{Icon|Gwen_Icon.png}}, Boreas {{Icon|Boreas_Icon.png}}, Ophelia {{Icon|Ophelia_Icon.png}} and Clarissa {{Icon|Clarissa_Icon.png}}.
+
+-	Gwen {{Icon|Gwen_Icon.png}} Has to be atleast 13{{Icon|StarGold Resource.png}} for it to work well, recommended ascension is 14{{Icon|StarGold Resource.png}} and above.
+
+-	If [[Nero]] {{Icon|Nero_Icon.png}} is your DPS, then use him instead of Ophelia.
+
+-	If [[Roland]] {{Icon|Roland_Icon.png}} is your DPS, then use him instead of Clarissa, just make sure to be careful not to die during the beginning as you don’t have Clarissa’s slowness.
+
+Recommended weapons to use are Vollstandig {{Icon|Vollstandig_Icon.png}} (for the highest HP possible), Stormbreaker {{Icon|Stormbreaker_Icon.png}} (Easiest) and Excalibur {{Icon|Excalibur_Icon.png}} variants (Almost as easy).
+Gauntlet {{Icon|EternalGauntlet_Icon.png}}, Gae Bolg {{Icon|GaeBolg_Icon.png}} and Voidsaber {{Icon|VoidSaber_Icon.png}} can work as well but needs a bit of management.
+
+Do not even try with Minigun {{Icon|Minigun_Icon.png}}, As it cannot knock back multiple enemies.
+
+The rest of the weapons would require constantly freezing drones during the whole fight against Trojan {{Icon|Trojan_Icon.png}}.
+
+{{#ev:youtube|eYgj-_vll7g|480|right|A video guide for both strategies can be found here|frame}}
+
+During the drone waves, stack on as many Abel stacks as possible, getting Boreas stacks is a good option as well.
+
+Right before Trojan spawns, use Tornado or Vortex on the drones (2-3 times is enough, 3 is recommended for pinpoint accuracy) and get them to the middle right spot on the map, use your weapon’s knockback and freeze to get them there from the middle.
+
+When Trojan spawns Saul will already be firing his projectiles towards him, allowing you to hit Trojan without killing the drones.
+He will keep spawning drones until you hit the mobcap of 400, during that time you’ll want to further increase your Abel stacks (freeze Trojan during Boreas’ channeling using Ice Shard or Seal if necessary for survivability, freezing the drones when Boreas doesn’t channel is an option as well).
+When you hit the mobcap, do the same process of getting the mobs to the middle right part of the map by using Tornado / Vortex and then utilizing your weapon’s knockback and freezing to get them to the right.
+
+From there, all of Saul’s and Gwen’s projectiles will hit Trojan, allowing you to damage him with Saul’s projectiles, and stall him with Gwen’s projectiles.
+
+If your weapon doesn’t have good knockback, you have 2 options to keep the drones in the back:
+
+-	Use Seal {{Icon|Seal_Icon.png}} or Ice Shard {{Icon|IceShard_Icon.png}} to keep the drones frozen all the time
+
+-	If the knockback is there but depends on the drones’ distance from the defender (for example, Voidsaber and in some cases Excalibur) you can freeze them when Trojan is about to collide with the wall, so when he comes back to the right of the map he will be in front of the drones and will get hit by Gwen’s projectiles
+
+During that time, its recommended to be ready with Ice Shard in case Gwen’s timing gets messed up once for no reason.
+Using Incinerate {{Icon|Incinerate_Icon.png}} of Flamelance {{Icon|Flamelance_Icon.png}} when you get the mana for them is a good option as well to damage Trojan, as he can’t minigun when alternating between being frozen and cleansing.
+When Trojan constantly gets hit by Gwen’s projectiles, you will be able to permanently freeze him during Boreas’ channeling, giving you more time between his collisions with your wall.
+
+From here on it’s just Trojan getting hit by Saul’s and Gwen’s projectiles until he kills you in a single collision.
+When Trojan kills you in a single collision and you’ve used a revive, you can use Updrafts {{Icon|Updraft_Icon.png}} instead of the fire spell you’ve been using to stall Trojan a bit more, can help sometimes. You have enough time to Updraft him 2 times between Boreas’ channels.
+Just note that he sometimes shoots when he gets knocked up so it can mess up your run.
+For the best Updraft timing, make sure the spell hits him the moment he starts moving after cleansing from a freeze.
+
+For further survivability you could use the Mik Strat.
+
+===Mikhail {{Icon|Mikhail_Icon.png}} (aka Mik Strat)===
+The Mik Strat is a variant of the Gwen Strat, where you switch out Abel {{Icon|Abel_Icon.png}} for Mikhail {{Icon|Mikhail_Icon.png}}, and use his Might of the Fallen ability to negate all the damage Trojan deals to your wall.
+
+After you’ve reached the stage where Trojan’s collision with your wall kills you in a single hit, What you will need to do is time the collision of Trojan with your wall using Updraft to delay him accordingly, so he will only collide with the wall once Mikhail’s shields are up.
+
+This strategy isn’t widely used as it requires accurate timing and isn’t necessary to max out Cyber most of the time.
+Also, there is a significant difference between 10{{Icon|StarGold Resource.png}} and 15{{Icon|StarGold Resource.png}} on Mikhail when using the strat, as the downtime of the shields goes up from ~68% (3.75s out of 5.5s) to 50% (2.5s out of 5s), and considering the fact that Updraft knocks Trojan up for 2s, timing his collision with 15{{Icon|StarGold Resource.png}} Mikhail is easier by far.
+
+====AFK Mikhail Strat====
+The player EvenLonger shared this strategy in the Days Bygone discord, thus the credit goes to him.
+
+The strategy involves using the Mik Strat together with the Vortex {{Icon|Vortex_Icon.png}} and the Chronicles {{Icon|Chronicles_Icon.png}} spells and the <span style="color:#00FFFF;">Cold Smite</span> from the Enhancer World Tree.
+
+The Strategy is simple:
+* Activate Vortex {{Icon|Vortex_Icon.png}} and leave it up.
+* when Trojan {{Icon|Trojan_Icon.png}} stop spawning the drones, Deactivate Vortex {{Icon|Vortex_Icon.png}} and activate Chronicles {{Icon|Chronicles_Icon.png}} until the end of the match.
+* If you died, simply restart - no need to touch anything.
+
+Further experimentation is needed to see if it works with Roland {{Icon|Roland_Icon.png}} as a DPS instead of Nero {{Icon|Nero_Icon.png}}.
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.26.0
+|
+*Added The Cyber, with new mobs and bosses
+*Drops a new Wasteland resource, Cyber Core
+|-
+| 1.28.0
+|
+*Improved Cyber game performance and stability
+*Trojan now spawns if the final wave is still alive after 1 minute.
+|-
+| 1.31.1
+| Added direct access for the Cyber gamemode from the shop.
+|-
+| 1.34.1
+| Added damage ramp to Trojan's gatling attack. (Deals more damage the longer it remains uninterrupted.)
+|-
+| 1.35.0
+| Separated the auto continue toggle for the Cyber gamemode from other gamemodes. (Campaign / Void)
+|}
+[[category:Wasteland]]

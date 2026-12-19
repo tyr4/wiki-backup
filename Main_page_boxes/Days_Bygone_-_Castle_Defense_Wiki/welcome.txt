@@ -1,0 +1,6 @@
+{{Main page box/start
+| title = Welcome to the {{SITENAME}}!
+| style = text-align: center;
+}}
+We are currently maintaining [[Special:AllPages|{{NUMBEROFARTICLES}} articles]]. Please feel free to contribute by creating new articles or expanding existing ones.
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]]</noinclude><!-- don't edit this line -->

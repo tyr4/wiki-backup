@@ -1,0 +1,284 @@
+The '''Halloween Event''' is a two week event that takes place every year from late October to early November. It is played in the '''Event Hub''' on the [[World Map]], which is only active during the Halloween Event and the [[Christmas Event]].
+
+[[File:Halloween map.png||thumb|right|400px|The Halloween event map.]]
+
+== Overview ==
+
+Candy Corn {{Icon|CandyCorn Resource.png}} serves as the event currency. It can be obtained from clearing the event gamemode (once per day), as well as from completing Daily and weekly event quests.
+
+Assuming you complete all event quests and beat the gamemode's <span style="color: #FF0000;">'''Insane'''</span> difficulty, up to 184 {{Icon|CandyCorn Resource.png}} can be obtained during the event's duration. Note that excess {{Icon|CandyCorn Resource.png}} won't carry over to the next Halloween Event, so spend it all by the end of the event.
+
+The halloween event area has three interactable npcs.
+
+Interacting with the Halloween Skeleton {{Icon|Halloween Skeleton.png}} will open the event [[Quests]] menu. These quests reward you with Candy Corns {{Icon|CandyCorn Resource.png}}.
+
+<details>
+<summary> List of Halloween Event Quests </summary>
+{|class="wikitable"
+
+! Type
+! Quest Name
+! Description
+! Notes
+! Reward
+|-
+| Daily
+| One Step Closer
+| Rewind 3 times.
+|  
+| 1 {{Icon|CandyCorn Resource.png}}
+|-
+| Daily
+| Heavy Is The Crown
+| Defeat the Event boss.
+| Any of the 5 difficulties work for this quest.
+| 1 {{Icon|CandyCorn Resource.png}}
+|-
+| Daily
+| The Emptiness Machine
+| Watch 3 Ads for Rubies.
+|  
+| 1 {{Icon|CandyCorn Resource.png}}
+|-
+| Daily
+| Minutes to Midnight
+| Consume 3 Nightmare Fuel {{Icon|NightmareFuel Resource.png}}.
+| If you do not have the [[Expedition#Nightmare|Nightmare]] difficulty unlocked, this quest will not be available for completion.
+| 1 {{Icon|CandyCorn Resource.png}}
+|-
+| Daily
+| Points of Authority
+| Complete 1 [[Hunt]].
+| If you do not have [[Hunt]] unlocked, this quest will not be available for completion.
+| 1 {{Icon|CandyCorn Resource.png}}
+|- 
+| Weekly
+| Two steps ahead
+| Rewind 20 times.
+|  
+| 3 {{Icon|CandyCorn Resource.png}}
+|-
+| Weekly
+| Event Horizon
+| Complete 20 Daily Quests.
+|  
+| 3 {{Icon|CandyCorn Resource.png}}
+|-
+| Weekly
+| Keys to The Kingdom
+| Gather Keys.
+| The amount of keys you need to gather depends on your max day. The formula for it is currently unknown.
+| 3 {{Icon|CandyCorn Resource.png}}
+|-
+| Weekly
+| From The Inside
+| Cast 100 spells.
+|  
+| 3 {{Icon|CandyCorn Resource.png}}
+|-
+| Weekly
+| Hands Held High
+| Summon Heroes.
+| The amount of heroes you need to summon is your max day divided by 6.66, rounded down.
+| 3 {{Icon|CandyCorn Resource.png}}
+|-
+|}
+</details>
+
+Interacting with the Halloween Witch {{Icon|Halloween Witch.png}} will open the Halloween Shop, where you'd be able to purchase the Exclusive Halloween walls, as well as skins and other resources.
+
+<details>
+<summary> List of Halloween Event Shop Items </summary>
+{|class="wikitable"
+! Item
+! Cost
+! Notes
+
+|-
+| Twilight Pumpkin {{Icon|TwilightPumpkin Wall.png}}
+| 30 {{Icon|CandyCorn Resource.png}}
+| This wall costs 15 less Candy Corn {{Icon|CandyCorn Resource.png}} because it is the 2026 wall introduced this year. Next year, it would cost 45 {{Icon|CandyCorn Resource.png}}.
+|-
+| Ghost Pumpkin {{Icon|GhostPumpkin Wall.png}}
+| 45 {{Icon|CandyCorn Resource.png}}
+|  
+|-
+| Pumpkin {{Icon|Pumpkin Wall.png}}
+| 45 {{Icon|CandyCorn Resource.png}}
+|  
+|-
+| Elixir {{Icon|Elixir Resource.png}}
+| 20 {{Icon|CandyCorn Resource.png}}
+| You get 5 Rewinds worth of Elixir {{Icon|Elixir Resource.png}} from purchasing this item.
+|-
+| 10 Crates {{Icon|Crate Resource.png}}
+| 15 {{Icon|CandyCorn Resource.png}}
+|  
+|-
+| Tickets {{Icon|Ticket Resource.png}}
+| 1 {{Icon|CandyCorn Resource.png}}
+| The amount of hero tickets you get depends on your Max Day, with it incrementing by 1 every 100 days pushed up to a maximum of 100 Tickets {{Icon|Ticket Resource.png}} at day 10000.
+|-
+| 1 Scroll {{Icon|Scroll Resource.png}}
+| 45 {{Icon|CandyCorn Resource.png}}
+|  
+|-
+| Time Stones {{Icon|TimeStone Resource.png}}
+| 5 {{Icon|CandyCorn Resource.png}}
+| The amount of time stones you get depends on your Max Day, with it incrementing by 10 every 100 days pushed up to a maximum of 320 Time Stones {{Icon|TimeStone Resource.png}} at day 3200.
+|-
+| Fright Night Nero {{Icon|FrightNightNero.png}}
+| 80 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Nero]] {{Icon|Nero Icon.png}}.
+|-
+| Bloodreaper Dash {{Icon|BloodReaperDash.png}}
+| 80 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Dash]] {{Icon|Dash Icon.png}}.
+|-
+| CyberFiend Lilith {{Icon|CyberFiendLilith.png}}
+| 80 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Lilith]] {{Icon|Lilith Icon.png}}.
+|-
+| CyberFiend Lilibeth {{Icon|CyberFiendLilibeth.png}}
+| 80 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Lilibeth]] {{Icon|Lilibeth Icon.png}}.
+|-
+| Dark Emperor Merlin {{Icon|DarkEmperorMerlin.png}}
+| 80 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}.
+|-
+| Dark Elaine {{Icon|DarkElaine.png}}
+| 60 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Elaine]] {{Icon|Elaine Icon.png}}.
+|-
+| Gunmetal Siegfried {{Icon|GunmetalSiegfried.png}}
+| 60 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Siegfried]] {{Icon|Siegfried Icon.png}}.
+|-
+| Darthur Pendragon {{Icon|DarthurPendragon.png}}
+| 60 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Arthur Pendragon]] {{Icon|Arthur Pendragon Icon.png}}.
+|-
+| Cyborg Hank {{Icon|CyborgHank.png}}
+| 60 {{Icon|CandyCorn Resource.png}}
+| A skin for [[Soulbringer Hank]] {{Icon|Soulbringer Hank Icon.png}}.
+|}
+</details>
+
+Interacting with the Halloween Ghost {{Icon|Halloween Ghost.png}} will open the '''Event Boss''' Menu.
+
+==Gamemode==
+
+Every difficulty has '''6 waves''' followed by a '''boss'''. The enemies only takes <span style="color: #FF0000;">'''Maximum Health'''</span> damage, with each percent of <span style="color: #FF0000;">'''Maximum Health'''</span>  damage counting as 1 damage, and their HP grows with the difficulty level. There are 5 difficulties, being <span style="color: #FFEB00;">'''Easy'''</span>, <span style="color: #FDBA00;">'''Normal'''</span>, <span style="color: #EE7F00;">'''Hard'''</span>, <span style="color: #FB6400;">'''Harder'''</span>, and <span style="color: #FF0000;">'''Insane'''</span>. While you can enter the gamemode as many times as you want, only the first clear will give you Candy Corn {{Icon|CandyCorn Resource.png}}.
+
+{|class="wikitable"
+! Difficulty
+! Enemy HP (approximately)
+! Damage per enemy hit
+! Reward
+
+|-
+| <span style="color: #FFEB00;">'''Easy'''</span>  
+| ~3
+| 1
+| 1 {{Icon|CandyCorn Resource.png}}
+
+|-
+| <span style="color: #FDBA00;">'''Normal'''</span>   
+| ~9
+| 2
+| 2 {{Icon|CandyCorn Resource.png}}
+
+|-
+| <span style="color: #EE7F00;">'''Hard'''</span>   
+| ~115
+| 3
+| 3 {{Icon|CandyCorn Resource.png}}
+
+|-
+| <span style="color: #FB6400;">'''Harder'''</span>    
+| ~190
+| 4
+| 4 {{Icon|CandyCorn Resource.png}}
+
+|-
+| <span style="color: #FF0000;">'''Insane'''</span> 
+| ~300
+| 4
+| 6 {{Icon|CandyCorn Resource.png}}
+|}
+
+When you enter the gamemode, your <span style="color: #00EC00;">'''Health'''</span> will be set to 100, and you cannot be healed in the gamemode. Your <span style="color: #0066FF;">'''Mana'''</span> will be the same as it is outside the gamemode. The pumpkin enemies are also resistant to non-cleansable <span style="color: #00e6e6;">'''Freeze'''</span> effects. They are also completely immune to <span style="color: #ff8000;">'''Slow'''</span>, their attacks cannot be dodged, and they can't be knocked back or knocked up by heroes like [[Elaine]] {{Icon|Elaine Icon.png}} or [[Soulbringer Hank]] {{Icon|Soulbringer Hank Icon.png}}, though they can be knocked up by [[Garp]] {{Icon|Garp Icon.png}}.
+
+==Strategy Guides==
+
+===Spending Candy Corn {{Icon|CandyCorn Resource.png}}===
+
+If you've decided to not spend your Candy Corn {{Icon|CandyCorn Resource.png}} on skins or decorative walls, the best things to spend them on are Scrolls {{Icon|Scroll Resource.png}}, Crates {{Icon|Crate Resource.png}} and then either Time Stones {{Icon|TimeStone Resource.png}} or Tickets {{Icon|Ticket Resource.png}}. 
+
+- Scrolls {{Icon|Scroll Resource.png}} are very time gated, making them the #1 thing to do with the majority of your Candy Corn {{Icon|CandyCorn Resource.png}}. You will be able to get 2, 3 or 4 scrolls depending on the gamemode difficulty level you can clear.
+
+- Your excess Candy Corn {{Icon|CandyCorn Resource.png}} should go towards Crates {{Icon|Crate Resource.png}} and then Tickets {{Icon|Ticket Resource.png}}; extra Crates {{Icon|Crate Resource.png}} will give you some more Rubies {{Icon|Ruby Resource.png}}, and Tickets {{Icon|Ticket Resource.png}} cost only 1 Candy Corn {{Icon|CandyCorn Resource.png}} so they're the easiest way to get down to 0 {{Icon|CandyCorn Resource.png}}. If you're below day 10000, wait until the very last day of the event before purchasing Tickets {{Icon|Ticket Resource.png}} as the amount of tickets you get per Candy Corn {{Icon|CandyCorn Resource.png}} scales with your max day.
+
+- Regarding Time Stones {{Icon|TimeStone Resource.png}}, if you don't have enough for minimum waves, get as many as you need to not have any extra waves/mob strength, while trying to make sure you can still get the same amount of scrolls {{Icon|Scroll Resource.png}}.
+
+===Event Boss===
+
+====Useful Heroes====
+
+- [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}} is the strongest hero in this gamemode, due to being able to deal an absurd amount of damage to the pumpkins {{Icon|Pumpkin Enemy.png}}. His end nodes allow him to deal 100 damage to the enemies, with it being a 50% chance with one of the end nodes and a 100% chance with the other.
+
+- [[Saul]] {{Icon|Saul Icon.png}} is another excellent choice, dealing great chip damage to the pumpkins {{Icon|Pumpkin Enemy.png}} and decimating the boss {{Icon|Halloween_Boss.png}}. If you have his bottom end node, Saul will deal 20 damage to the boss {{Icon|Halloween_Boss.png}} instead of 2.
+
+- [[Dewitt]] {{Icon|Dewitt Icon.png}} is a great option for <span style="color: #00e6e6;">'''Freezing'''</span> the pumpkins {{Icon|Pumpkin Enemy.png}}, especially with his Uncleansable <span style="color: #00e6e6;">'''Freeze'''</span> node, and will help a lot with stalling them.
+
+- [[Maximus]] {{Icon|Maximus Icon.png}} and [[Luna]] {{Icon|Luna Icon.png}} also help a lot with <span style="color: #00e6e6;">'''Freezing'''</span> the pumpkins {{Icon|Pumpkin Enemy.png}}, though her <span style="color: #00e6e6;">'''Freeze'''</span> is weaker as it is cleansable. In order to use [[Luna]] {{Icon|Luna Icon.png}} Alongside [[Dewitt]] {{Icon|Dewitt Icon.png}}, You will need her bottom node, and even with it Maximus {{Icon|Maximus Icon.png}} tends to be a better secondary freezer.
+
+- [[Garp]] {{Icon|Garp Icon.png}} is another very powerful crowd control option due to his ability to '''Knock Up''' the pumpkins {{Icon|Pumpkin Enemy.png}}.
+
+- Using [[Mikhail]] {{Icon|Mikhail Icon.png}} is the only way to negate damage in this gamemode. Even though his <span style="color: #ff8000;">'''Slow'''</span> doesn't work, he should definitely be used in your team.
+
+- [[Nero]] {{Icon|Nero Icon.png}} and [[Merlin]] {{Icon|Merlin Icon.png}} can be situationally helpful, mostly in the <span style="color: #FDBA00;">'''Normal'''</span> difficulty as a replacement for [[Saul]] {{Icon|Saul Icon.png}}.
+
+- [[Daryon Devilkin]] {{Icon|Daryon Devilkin Icon.png}} takes too much effort to get running and is not worth running in this gamemode, as his stacks do not increase damage dealt.
+
+- [[Job]] {{Icon|Job Icon.png}} / [[Job Stormborn]] {{Icon|Job Stormborn Icon.png}} cannot deal damage in this gamemode, despite them being capable of dealing <span style="color: #FF0000;">'''Maximum Health'''</span> damage. Do not use them.
+
+[[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, [[Dewitt]] {{Icon|Dewitt Icon.png}}, [[Garp]] {{Icon|Garp Icon.png}}, [[Saul]] {{Icon|Saul Icon.png}}, [[Maximus]] {{Icon|Maximus Icon.png}} and [[Mikhail]] {{Icon|Mikhail Icon.png}} is generally the best team to use in the gamemode.
+
+==== <span style="color: #FFEB00;">'''Easy'''</span> ====
+
+<span style="color: #FFEB00;">'''Easy'''</span> can be beaten by any player who has Neuroregeneration {{Icon|Neuroregeneration_Skill.png}}, intelligence {{Icon|Intelligence_Skill.png}} and Inner Demons {{Icon|InnerDemons_Skill.png}} discovered, with no need for any heroes capable of stalling the pumpkins {{Icon|Pumpkin Enemy.png}} or dealing damage to them. 
+
+Fireball {{Icon|Fireball_Icon.png}} is the best spell to use against the starting waves, As it can kill the pumpkins {{Icon|Pumpkin Enemy.png}} in one shot while costing the least amount of mana. 
+
+When the boss spawns {{Icon|Halloween_Boss.png}}, start using Flamelance {{Icon|Flamelance_Icon.png}} instead as it is the most efficient spell against him. You will need a total of 5 Flamelance {{Icon|Flamelance_Icon.png}} casts to defeat the boss, assuming you don't miss.
+
+====<span style="color: #FDBA00;">'''Normal'''</span>====
+
+<span style="color: #FDBA00;">'''Normal'''</span> is rather tricky and will require active play to beat, unless you have [[Saul]] {{Icon|Saul Icon.png}} who can solo this difficulty. Your team should be [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, [[Dewitt]] {{Icon|Dewitt Icon.png}}, [[Garp]] {{Icon|Garp Icon.png}}, [[Merlin]] {{Icon|Merlin Icon.png}}, [[Nero]] {{Icon|Nero Icon.png}} and [[Mikhail]] {{Icon|Mikhail Icon.png}}, though it should work with some of the alternative heroes listed above. None of the heroes need any ascensions on them and a <span style="color: #0066FF;">'''Mana'''</span> Rune {{Icon|Mana Rune.png}} isn't necessary.
+
+You want to be using Flamelance {{Icon|Flamelance_Icon.png}} and waiting as long as possible between casts so you can hit 2 waves of pumpkins {{Icon|Pumpkin Enemy.png}} at the same time. You may need to restart the fight to have the pumpkin waves {{Icon|Pumpkin Enemy.png}} all spawn in roughly the same place for your Flamelance {{Icon|Flamelance_Icon.png}} casts to hit most of them.
+
+You wanna be anywhere between 92-100 <span style="color: #00EC00;">'''Health'''</span> When the boss spawns {{Icon|Halloween_Boss.png}} to have the best chances against it, as he deals 10 damage per hit. Keep casting Flamelance {{Icon|Flamelance_Icon.png}} and hope [[Mikhail|Mikhail's]] shield {{Icon|Mikhail Icon.png}} lines up with him.
+
+====<span style="color: #EE7F00;">'''Hard'''</span>====
+<span style="color: #EE7F00;">'''Hard'''</span> is a huge step up in difficulty from <span style="color: #FDBA00;">'''Normal'''</span> and requires [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}} at 10 stars {{Icon|StarRed Resource.png}} with one of his end nodes. From now on, you want to be using [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, [[Dewitt]] {{Icon|Dewitt Icon.png}}, [[Garp]] {{Icon|Garp Icon.png}}, [[Saul]] {{Icon|Saul Icon.png}}, [[Maximus]] {{Icon|Maximus Icon.png}} and [[Mikhail]] {{Icon|Mikhail Icon.png}} as your primary team, both for this difficulty and the difficulties after it.
+
+Assuming you do have 10 Star [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, this difficulty shouldn't be hard at all. If you do struggle, make sure to cast Flamelance against the pumpkins {{Icon|Pumpkin Enemy.png}} and the boss {{Icon|Halloween_Boss.png}}.
+
+====<span style="color: #FB6400;">'''Harder'''</span>====
+<span style="color: #FB6400;">'''Harder'''</span> requires some extra setup compared to <span style="color: #EE7F00;">'''Hard'''</span>, mainly requiring more <span style="color: #0066FF;">'''Mana'''</span>, which will come from a <span style="color: #0066FF;">'''Mana'''</span> Rune {{Icon|Mana Rune.png}}. The exact amount you need depends on the stars of your other support heroes, particularly [[Garp]] {{Icon|Garp Icon.png}}, [[Saul]] {{Icon|Saul Icon.png}} and [[Maximus]] {{Icon|Maximus Icon.png}}. 
+
+[[Saul]] {{Icon|Saul Icon.png}} at 13 stars {{Icon|StarRainbow Resource.png}} gets an extra projectile and all of the three heroes get a slight cooldown reduction from their additional ascensions, up to 15 stars {{Icon|StarRainbow Resource.png}}. The amount of <span style="color: #0066FF;">'''Mana'''</span> you should aim for depends a lot of those, but a good amount to aim for would be ~6000, which equates to a tier 20 <span style="color: #0066FF;">'''Mana'''</span> Rune {{Icon|Mana Rune.png}} assuming you have no [[Tome]] Investments. 
+
+With all three of those heroes at 15 stars, it should be possible with as little as 3300 mana (tier 17 <span style="color: #0066FF;">'''Mana'''</span> Rune {{Icon|Mana Rune.png}}), though note <span style="color: #FB6400;">'''Harder'''</span> is a difficulty level that depends a lot on RNG as well due to [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}} being rather inconsistent at 10 stars, and it can be completed with even less mana provided you retry enough times. If your [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}} is 15 star, you should instead jump ahead to <span style="color: #FF0000;">'''Insane'''</span>.
+
+The spell strategy stays almost the same as before, with Flamelance {{Icon|Flamelance_Icon.png}} being the main spell you want to cast and hit as many pumpkins {{Icon|Pumpkin Enemy.png}} as possible with, and Incinerate {{Icon|Incinerate_Icon.png}} being nice for when you drop low on mana.
+
+Lastly, note [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}'s artifact helps a tiny bit with regenerating mana, considering obtaining it if you haven't already and if doing so is cheap for you.
+
+====<span style="color: #FF0000;">'''Insane'''</span>====
+<span style="color: #FF0000;">'''Insane'''</span> is the hardest difficulty and requires a fully noded, 15 star {{Icon|StarRainbow Resource.png}} [[Dark Merlin]] {{Icon|Dark Merlin Icon.png}}, though if you have one it shouldnt be hard at all to actually beat the difficulty, with the team mentioned above being capable of beating the difficulty without casting any spells. If you do struggle, make sure to equip a <span style="color: #0066FF;">'''Mana'''</span> Rune {{Icon|Mana Rune.png}} and use {{Icon|Flamelance_Icon.png}} on the pumpkins {{Icon|Pumpkin Enemy.png}}.
+
+[[Category:Events]]

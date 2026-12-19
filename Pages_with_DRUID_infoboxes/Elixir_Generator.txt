@@ -1,0 +1,61 @@
+{{Gamemode infobox
+|title=Elixir Generator
+|image=ElixirGenerator.png
+
+|Type=Resource Facility
+|Day Requirement=5000 (Cyber 0)
+|Bosses=
+|Resource=Elixir {{icon|Elixir Resource.png}}
+}}
+After completing [[Cyber]] 0, The Elixir Generator will be unlocked, and would require you to use the Cyber Core {{Icon|CyberCore Resource.png}} you’ve earned in order to activate it and start generating elixir.
+
+The rate is directly tied to your elixir {{Icon|Elixir Resource.png}} bonuses, and is upgradeable using Cyber Cores {{Icon|CyberCore Resource.png}}, increasing it by approximately 20% each upgrade.
+After upgrading the rate, the elixir {{Icon|Elixir Resource.png}} already present in the generator will increase accordingly.
+'''The rate is doubled if the user has the Express pack.'''
+In that case, the EXPRESS word will show near the Elixir Generator title in the Interface.
+
+The Elixir Generator will generate elixir passively as long as there’s space in it, only requiring you to collect it when its full or before.
+The elixir can be collected again 1 hour after the previous collection or the start of the generation, otherwise the button would be red and show the time left until collection is avaliable. 
+
+The Elixir Generator comes with a basic capacity of 1 hour, which can be upgraded by 1 hour for 400 rubies {{Icon|Ruby Resource.png}}, up to a maximum capacity of 24 hours(costing a total of 9,200 rubies {{Icon|Ruby Resource.png}}). When the capacity is upgraded, the additional time gets added as generated elixir, able to be collected. When upgrading the capacity, elixir vials will be added above the generator up to the 12 hours mark. If you keep upgrading the capacity to 13 hours and above, each of the vials would turn from metal-colored to gold.
+
+==Usage==
+[[File:ElixirGeneratorInterface.png|thumb|right|Interface of the Elixir Generator]]
+As you can see in the image in the right, the interface shows:
+* How much elixir {{Icon|Elixir Resource.png}} has been generated since last collection.
+* The capacity of the elixir generator, and how much time is left until its reached.
+* Hourly generation rate of elixir {{Icon|Elixir Resource.png}}
+
+When the Elixir Generator isn't collectable, the button near the elixir {{Icon|Elixir Resource.png}} generated bar will be red and show how much time is left until collection is available.
+
+Once collection is available, it will switch to a green button with a 'CLAIM' text, which would let you collect the elixir {{Icon|Elixir Resource.png}} that's currently in the Elixir Generator.
+
+In the right of the Rate row, there's a Cyber Core {{Icon|CyberCore Resource.png}} which lets you upgrade the hourly rate using Cyber Cores {{Icon|CyberCore Resource.png}}, and in case you're already past the limit then it will be locked and will show the day that you needs to reach in order to further upgrade the hourly rate.
+
+There's also the option to upgrade the capacity right under it, which costs 400 rubies {{Icon|Ruby Resource.png}} and has a max capacity of 24 hours.
+
+==Events==
+Once every 4 weeks, there's an event called '''Elixir Overdrive''', Which starts at the daily reset in Friday.
+
+During the event, the player is given a bonus of 2 times the elixir {{Icon|Elixir Resource.png}} when collecting the Elixir Generator, for an accumulated capacity of 24 Hours, meaning the player gets 2 days' worth of elixir {{Icon|Elixir Resource.png}} from the Elixir Generator in a single day.
+
+It's recommended to upgrade your Elixir Generator as much as possible before claiming the elixir {{Icon|Elixir Resource.png}} from the generator during the event for the maximum gains.
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.26.0
+| Introduced the Elixir Generator as a new Wasteland facility.
+|-
+| 1.27.0
+| Added new Elixir Generator Capacity Upgrades (12>24 hour max capacity)
+|-
+| 1.31.0
+| Removed Cyber requirements for Elixir Generator Capacity unlocks.
+|-
+| 2.2.0
+| Added the Elixir Overdrive event.
+|}
+[[category:Wasteland]]

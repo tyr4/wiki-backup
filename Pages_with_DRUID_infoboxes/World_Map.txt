@@ -1,0 +1,54 @@
+{{General infobox
+|title=World Map
+|image=WorldMap.png
+
+|Type=Location
+|Day Requirement=1750
+}}
+The World Map is the first location the player unlocks, and is used as a method of transportation between all the different locations in the game.
+
+Currently, there are 5 locations in the World Map, and they're unlocked at different days:
+* '''Event Hub''' - Unlocked at day 1, and currently is only active during the [[Halloween Event]] and the [[Christmas Event]].
+* '''[[The Fates]]''' - Unlocked at day 2000 and contains [[The Labyrinth]] aswell.
+** When you have weekly tickets waiting to be claimed from The Labyrinth, a Fate Ticket {{Icon|TicketFates Resource.png}} icon will appear above the location, and the world map would have a red dot notification.
+** When you have [[World Boss]] entries left, an <span style="color: #FF0000;">'''exclamation mark'''</span> will appear above the location, and the world map would have a red dot notification.
+* '''[[Wasteland]]''' - Unlocked at day 5000 and contains the [[Cyber]] gamemode, [[Elixir Generator]] and other useful facilities.
+** When you have Elixir waiting to be claimed from the [[Elixir Generator]], an elixir {{Icon|Elixir Resource.png}} icon will appear above the location and will fill according to the collector, and when the collector is full the world map would have a red dot notification aswell.
+** When you have tickets waiting to be claimed from the [[Ticket Usher]], a Ticket {{Icon|Ticket Resource.png}} icon will appear above the location and will fill according to the capacity, and when the usher is full the world map would have a red dot notification aswell.
+** When you have a rune which is able to be quickforged in the [[Rune Forger]], a half-finished rune {{Icon|Blank rune.png}} icon will appear above the location, and when the rune is collectable the rune in the icon will appear full the world map would have a red dot notification aswell.
+* [[Dark Continent]] - Unlocked at day 8000, contains the shrine, the [[Tome]] and other useful facilities.
+* [[Void Continent]] - Unlocked at day 18250 (year 50), and contains the [[Void]] gamemode and other useful facilities.
+** When there are new [[Daily Deals]], an <span style="color: #FF0000;">'''exclamation mark'''</span> will appear above the location, and the world map would have a red dot notification.
+** When there are Void Shards {{Icon|VoidShard Resource.png}} to claim from [[Voidsmith Zare]] {{Icon|Voidsmith Zare_Icon.png}}, an <span style="color: #FF0000;">'''exclamation mark'''</span> will appear above the location, and the world map would have a red dot notification.
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+|1.24.0
+|Added the World Map, unlocked at day 15000 and contains the Void Continent.
+|-
+| 1.26.0
+|
+*Changed the World Map to be unlocked at day 3000
+*Added the Wasteland to the World Map
+*Added an arrow under the 'Battle' menu to access the World Map.
+|-
+| 1.30.0
+|
+*Changed the World Map to be unlocked at day 1750
+*Added the Fates to the World Map.
+|-
+| 1.31.0
+|
+*Added audio controls to all visitable Continents.
+*Improved World Map button visibility.
+*[Bugfix] Fixed World Map having notifications when World Map is not yet unlocked.
+|-
+| 1.38.0
+|Added the Dark Continent to the World Map
+|-
+| 2.1.0
+| New Style for the World Map
+|}
+[[category:World Map]]

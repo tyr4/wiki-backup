@@ -1,0 +1,51 @@
+Rubies {{Icon|Ruby_Resource.png}} are Days Bygone's premium currency and are used for purchasing things such as [[Walls]], [[Book of Heroes|Hero]] and [[Spells|Spell slots]], [[Fates|Totems]], additional [[Runes|Rune]] tiers, Ascension levels in [[Void Continent|Void]] and [[Dark Continent|Dark]], and more.
+
+
+
+==Obtaining Rubies {{Icon|Ruby_Resource.png}}==
+
+This section will explain every method in the game that will allow you to obtain Rubies {{Icon|Ruby_Resource.png}}.
+
+===Buying Rubies {{Icon|Ruby_Resource.png}} with real life money===
+
+[[File:Ruby Shop.png|thumb|right|400px|The Rubies tab in the Store. Note the Tier 1 listing for 120 rubies costs 0.99$.]]
+
+Rubies {{Icon|Ruby_Resource.png}} can be bought with real life money through the "Rubies" tab in the in game "Store" menu. You can buy five tiers of rubies there, with the tiers being for 120, 600, 1200, 3600 and 10000 rubies which is the maximum amount you can purchase. 
+
+Note the prices are region dependent and may not be the same for everyone. Please go [https://daysbygone.wiki.gg/wiki/Shop#In-App_Purchase_Prices here] to see a table of the costs of different in app purchases in different countries.
+
+
+[[File:Checkin_Screen.png|thumb|right|400px|The Check-In calendar.]]
+
+===Daily Check-Ins===
+
+Every day at 12pm (12:00) UTC, you will get a reward from the Check-In calendar, which resets every month. On days 1, 8, 15, and 22 of the calendar you will receive 10 Rubies {{Icon|Ruby_Resource.png}} for logging in, and on days 4, 11, 18 and 25 you will receive 25 Rubies {{Icon|Ruby_Resource.png}} for logging in, totalling 140 rubies every month you can get by logging in every day.
+
+
+===Crates {{Icon|Crate_Resource.png}}===
+
+Crates are the primary way of obtaining Rubies {{Icon|Ruby_Resource.png}}. Every [[Weapons|Weapon]] you sell gives you between 1-8 Rubies {{Icon|Ruby_Resource.png}}, depending on it's rarity. In addition, Golden Spins {{Icon|CrateGolden_Resource.png}} give you 75 Rubies {{Icon|Ruby_Resource.png}} on average for 50 Crates {{Icon|Crate_Resource.png}}, plus 8 more Rubies if you sell the Legendary weapon you receive, for a total of 83 Rubies {{Icon|Ruby_Resource.png}} per Golden Spin {{Icon|CrateGolden_Resource.png}}.
+
+
+===Achievements {{Icon|Achievement_Icon.png}}===
+
+The [[Achievements]] tab is unlocked at day 10 and contains objectives you will complete as you play the game, that reward you with Rubies {{Icon|Ruby_Resource.png}}. For more information regarding the exact amount of Rubies {{Icon|Ruby_Resource.png}} you can expect from each achievement, check out the [[Achievements]] wiki page.
+
+
+===Quests and Ads {{Icon|Quest_Icon.png}}===
+
+Every day at 12pm (12:00) UTC, you will get 3 quests to complete in the [[Quests]] tab. Each quest rewards you with 5 Rubies {{Icon|Ruby_Resource.png}}, with a 15 Ruby {{Icon|Ruby_Resource.png}} bonus for completing all three, for a total of 30 Rubies per day {{Icon|Ruby_Resource.png}} from completing [[Quests]]. 
+
+You will also be able to watch 3 ads per day that reward you with 5 rubies each for a total of 15 rubies per day from watching ads.
+
+
+===Stores {{Icon|Shop_Icon.png}}===
+
+Every monday at at 12pm (12:00) UTC, the in game resource [[Stores]] get reset. The [[Expedition]] store {{Icon|Fossil_Resource.png}} and the Amity store {{Icon|Amity_Resource.png}} offer Rubies {{Icon|Ruby_Resource.png}}:
+
+- You can buy 10 Rubies {{Icon|Ruby_Resource.png}} for 10 Fossils {{Icon|Fossil_Resource.png}} 3 times per week, for a maximum of 30 weekly Rubies {{Icon|Ruby_Resource.png}} from the store.
+
+- You can buy 10 Rubies {{Icon|Ruby_Resource.png}} for 10 Amity {{Icon|Amity_Resource.png}} 3 times per week, for a maximum of 30 weekly Rubies {{Icon|Ruby_Resource.png}} from the store.
+
+
+==Strategy Guide: Spending Rubies {{Icon|Ruby_Resource.png}}==

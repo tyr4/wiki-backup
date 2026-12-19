@@ -1,0 +1,123 @@
+{{Hero infobox
+|title=Morgan le Fay
+|image=MorganLeFay_Icon.png
+
+|Rarity=World
+|Archetype=Support
+|Labyrinth Element=<span style="color: #808080;">'''Wind'''</span>
+|Catalysts={{Icon|AncientRoot Catalyst.png}} {{Icon|SpiritualHerb Catalyst.png}} 
+
+|Damage=x1.0 / x191T / x166ab
+|Attack Speed=12.5s / 5.0s / 5.0s
+}}
+Morgan le Fay is unlocked in the [[Void Continent]] and can be summoned using Void Tickets {{icon|TicketVoid Resource.png}} after beating [[Void]] 50.
+
+<details> 
+<summary> Lore </summary>
+Morgan le Fay, or more affectionately known as Morgana, was the Queen of Faeries and one of the original Seven, led by Daryon Devilkin. In preparation for their battle against the World Eater, the Seven divided themselves into three groups, each assigned a different role in the fight.
+
+Morgana's group, consisting of Zeus, Iseria, and herself, served as the team's main magical artillery. In the midst of battle, Joan of Arc unexpectedly came to them bearing word from Daryon: they were to enact Plan B, their alternative last resort to seal Dreadmaw.
+
+There was no time for questions. The Seven had each entered the battle knowing what it might demand of them, and with Daryon's order delivered, they were prepared to see it through.
+
+Zeus removed his blindfold and relinquished control of his powers, tearing open a rift through space and time. Iseria piloted Dreadmaw into the rift.
+
+Morgana's task was to seal it.
+
+To do so, Morgana and every faerie in existence expended their life force, pouring their energy into the seal that imprisoned the World Eater. Their sacrifice created a gateway to what is now known as the Void. Its influence corrupted the surrounding lands, transforming them into the Void Continent.
+
+In the years that followed, the void Continent became an easy dumping ground for rebels, criminals, and outcasts condemned to exile. Those who survived there would come to be known as Voidlings. The Void Survey Corps was eventually established to explore the Void and ensure that whatever unknown threats lurked within remained on the other side of the portal.
+
+Every faerie withered away in the aftermath of the sealing. Morgana alone survived, clinging to a tree and binding what remained of her life to it. The two now sustain one another, and should Morgana ever leave the tree, both she and the tree would perish.
+
+Now known as the Void Mother, Morgana experiences visions of the Void and, through intense concentration, can exert a limited influence over it from afar. This connection has earned her the deep respect of the Void Survey Corps, whose expeditions she aids however she can.
+
+Bound forever to the tree that keeps her alive, Morgana can never enter the Void herself. But, through those who venture beyond the portal, the last Faerie continues the duty that cost her people everything.
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Morgan le Fay has three abilities, being '''Flourish''', '''Fae''', and '''Faelight'''.
+
+'''Flourish''' - Morgana consumes <span style="color: #0066FF;">'''Mana'''</span> to cast '''Updraft''' {{icon|Updraft_Icon.png}}, dealing <span style="color: #FFEE00;">'''100%'''</span>  <span style="color: #e50505;">'''of your critical damage'''</span>. If '''Updraft''' is equipped, it becomes a toggleable spell that casts '''Flourish''' {{icon|Flourish_Icon.png}}, dealing '''Adaptive''' damage.
+
+'''Fae''' - Whenever an enemy is '''knocked back''' or '''up''' they gain stacks of '''Fae''' based on the strength of the effect. Each stack of '''Fae''' increases the damage of the next '''Flourish''' by <span style="color: #FFEE00;">'''+1%'''</span>, and an additional <span style="color: #FFEE00;">'''x2'''</span> every '''x10''' stacks.
+
+'''Faelight''' - Casting '''Flourish''' consumes Fae stacks before the attack, turning them into Faelights, increasing damage of all '''Heroes''' in the party by <span style="color: #FFEE00;">'''+25%'''</span> per stack.
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:MorganLeFay SkillsImage.png|class=responsive-image]]
+</details>
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Strong stacking potential, as even spells like '''Tornado''' {{icon|Tornado Icon.png}} are very good for gaining '''Fae''' stacks.
+* '''Faelight''' stacks are strong at a  <span style="color: #FFEE00;">'''+25%'''</span> per stack, meaning she is a very strong damage support as well.
+* '''Flourish''' acts as a toggleable spell, which helps for AFK Pushing for both Hero and Conjurer playstyle.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Mobs immune to any sort of '''knockback'''/'''knockup''' are unstackable on.
+* '''Flourish''' consumes <span style="color: #0066FF;">'''Mana'''</span> on cast, and is required for converting '''Fae''' stacks to '''Faelight'''. Without it, it's impossible to convert them.
+* '''Faelight''' stacks only increase damage dealt by '''Heroes'''. It does not affect anyone using the Conjurer playstyle.
+
+=== Is Morgan le Fay good as a support? ===
+Yes. She is a strong stacker, '''Faelight''' being of the same strength as [[Zeus]]' '''Storm Lineage''' Buff, while also being easy to obtain. As such, she can provide anyone using the Hero playstyle with quick, easy damage.
+
+For Conjurers, she enables an easier and more direct form of AFK pushing, although it is still inconsistent and needs manual input unless the user is very underpushed.
+
+For anyone, converting '''Updraft''' into '''Flourish''' means they have another toggleable Spell that helps with Crowd Control. '''Flourish''' still consumes 64/15% of the user's current <span style="color: #0066FF;">'''Mana'''</span>, depending on which is bigger, which can synergize with Orsted {{icon|Orsted_Icon.png}}, but could also drain it quicker than desired if needed for other Spells.
+
+=== Recommended Path ===
+
+Bottom + Middle > Top is recommended for anyone using the Hero playstyle.
+
+Top + Middle > Bottom is recommended for anyone using the Conjurer playstyle.
+
+=== Hero Teams ===
+==== After [[Void Continent|Void]] 50 (Day ~20750) ====
+===== Campaign =====
+Morgan le Fay {{icon|MorganLeFay_Icon.png}} 🟢🟢🟢🟢🟢
+Rest of the team depends on the user's DPS hero and choice of supports. Harrow  {{icon|Harrow_Icon.png}} is very useful for Morgan le Fay, as his '''Soul Manipulation''' ensures the even split of stacking rate doesn't affect the lower mob count that can be '''knocked back'''/'''knocked up'''.
+===== Vermilion =====
+Don't bother. None of the enemies here are affected by the <span style="color: #808080;">'''Wind'''</span> element, so stacking for her here is impossible.
+===== Cyber =====
+Morgan le Fay {{icon|MorganLeFay_Icon.png}}, Saul {{icon|Saul_Icon.png}}🟢🟢🟢🟢
+She could work in here, as '''Drones''' are easy to stack on, but she is outclassed by a lot of options, such as Boreas {{icon|Boreas_Icon.png}}, Gwen {{icon|Gwen_Icon.png}} for stall, Abel {{icon|Abel_Icon.png}} for his '''Stacks''', or Nero {{icon|Nero_Icon.png}} for extra  <span style="color: #FF0000;">'''Maximum Health'''</span> Damage.
+===== Void =====
+She can't go into [[Void]]. However, with the appropriate Voidhex node she can join the fight as a phantom member, meaning that equipping '''Updraft''' also transforms it into '''Flourish''', '''knocking back'''/'''knocking up''' enemies also grants '''Fae''' stacks, and using '''Flourish''' also converts '''Fae''' into '''Faelight''', further boosting damage.
+==== Special Interactions ====
+===== Voidhex =====
+She is the only Hero that can be slotted into the Voidhex. As such, the Void Hexforce used for Voidhex is directly tied to her Ascensions.
+===== Hero vs. Conjurer =====
+When casting '''Flourish''', depending on what playstyle the user has chosen, her damage will be registered differently:
+* With the Hero playstyle, '''ALL''' damage dealt by '''Flourish''' will be registered as Morgana's.
+* With the Conjurer playstyle, unless '''Updraft''' is out of the loadout, all '''Flourish''' damage will be registered for the spell, leaving Morgana as having dealt 0 damage. This can be especially inconvenient, as '''Flourish''' will not show the highest damage dealt per hit on her skill tab for Conjurers unless '''Updraft''' is not used, as mentioned at the start.
+===== Labyrinth =====
+Despite '''Updraft''' (and by proxy, '''Flourish''') not being available as an option here, Morgan le Fay will still cast it as her attack without restrictions as long as the user has <span style="color: #0066FF;">'''Mana'''</span> for it.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:MorganLeFay SkinsImage.png|class=responsive-image]]
+
+</details>
+
+* Morgan Le Fay does not currently have any skins.
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 2.10.0
+|
+*Added Morgan le Fay
+
+|}
+
+[[category:Heroes]]

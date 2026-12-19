@@ -1,0 +1,81 @@
+{{Hero infobox
+|title=Lilibeth
+|image=Lilibeth_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=Support, Marker
+|Labyrinth Element=None
+|Catalysts={{Icon|CursedShackle Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
+
+|Damage=x6 / x9.57T
+|Attack Speed=12.0s / 6.0s
+}}
+<!-- TODO: Attack on max+ -->
+Lilibeth is one of the <span class="legendary-gradient"> Legendary </span> Heroes. She can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Lilibeth is a marker and anti-heal support. Her own damage is low, but she marks every enemy on the battlefield and, with both end nodes, completely stops enemy healing, which makes her a key hero against [[Void]] Boars.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Lilibeth has two abilities, being '''Feral Swipes''' and '''Feral Instincts'''.
+
+'''Feral Swipes''' (Attack) - Lilibeth's swipes reach <span style="color: #FFEE00;">'''ALL'''</span> enemies on the battlefield.
+
+'''Feral Instincts''' (Passive) - Lilibeth's swipes critically strike for <span style="color: #FFEE00;">'''6%'''</span> (up to <span style="color: #FFEE00;">'''66%'''</span>) <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+
+=== Skills & Artifact ===
+
+<details>
+<summary> Skills & Artifact </summary>
+[[File:Lilibeth_SkillsImage.png|class=responsive-image]]
+[[File:Lilibeth_Artifact.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +30% critical damage each.
+* '''Middle node''' - Lilibeth's swipes <span style="color: #e50505;">'''mark'''</span> enemies, making them take +100% damage for 6s.
+* '''Top path''' - reduces enemy healing by 50% for 6s.
+* '''Bottom path''' - reduces enemy healing by 50% for 6s.
+
+With both end nodes, enemy healing is reduced by 100%.
+
+==== Artifact ====
+'''Royal Blood''' {{Icon|Lilibeth_Artifact.png}} - Lilibeth can chain her <span style="color: #e50505;">'''marks'''</span> together and accumulate mark damage if she lands consecutive marks.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Marks the whole battlefield, giving [[Lilith]] {{Icon|Lilith_Icon.png}} guaranteed critical strikes.
+* With both end nodes completely stops enemy healing - the go-to counter for Void Boars and Sentinels.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Very low damage of her own.
+* Needs both end nodes (15{{Icon|StarRainbow Resource.png}}) for full anti-heal.
+
+== Hero Teams ==
+=== Campaign ===
+Lilibeth {{Icon|Lilibeth_Icon.png}} [[Lilith]] {{Icon|Lilith_Icon.png}} [[Roland]] {{Icon|Roland_Icon.png}} [[Ophelia]] {{Icon|Ophelia_Icon.png}} 🟢 🟢
+
+=== Void ===
+Lilibeth {{Icon|Lilibeth_Icon.png}} 🟢 🟢 🟢 🟢 🟢
+
+At 15{{Icon|StarRainbow Resource.png}} she shuts down Void Boar healing completely.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Lilibeth_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Lilibeth Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Cyber Fiend || 800 {{Icon|Ruby_Resource.png}} || 80 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|-
+| Vampire || 800 {{Icon|Ruby_Resource.png}} || 
+|}
+
+[[category:Heroes]]

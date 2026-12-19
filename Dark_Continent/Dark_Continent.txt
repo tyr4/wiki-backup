@@ -1,0 +1,35 @@
+{{General infobox
+|title=Dark Continent
+|image=DarkContinent_Icon.png
+
+|Type=Location
+|Day Requirement=8000
+}}{{DEFAULTSORT:Dark Continent}}
+[[category:Dark Continent]]
+
+== Main Island ==
+The Dark is a continent unlocked at Day '''8000''', and is accessible through the '''[[World Map|World Map]]'''. This map is divided into four sections: The Main island and the Top Teleporter are unlocked at Day 8000 alongside the continent. The Bottom Teleporter is unlocked at day 9125, and the Middle Teleporter is unlocked after purchasing the "Phase 1" DLC from Uraume.
+
+{|
+|-
+| [[File:Dark MainIsland.jpg|thumb|center|300px|The Dark Island and the three portals that divide it.]] || [[File:DarkImpUraumeV2.png|thumb|center|300px|The imp "Uraume" greeting the Defender.]] || [[File:DarkDLCTooBroke.png|thumb|center|207px|The purchase required to unlock the Middle Portal, requiring reaching Day 36500, beating Void 365 and having purchased all Void Ascensions {{Icon|VoidStar_Resource.png}} from '''[[Void Continent|Void]]'''.]]
+|}
+
+== Top Portal ==
+This is the first unlockable portal, being able to pass through it as soon as you hit Day 8000 (this distinction is necessary, as entering the Dark Continent before Day 8000 would not let you pass through it). In this area, there are various interactables, such as: The Crafting Table, The Malevolent Shrine, Summoning Rock, and the Broken Pillar, alongside Dark Merlin appearing as a character with two voice lines only. (being "..." and "Begone.")
+=== Crafting Table ===
+Above the Top Portal, the Crafting Table is accessible, which unlocks the '''Crafting''' mechanic, allowing you to use various resources, like Catalysts {{Icon|Catalysts.png}}, Crates {{Icon|Crate_Resource.png}}, and in the case of the two Craftable Weapons, a Ruined Excalibur {{Icon|RuinedExcalibur_Icon.png}}. 
+==== ''Inverted Spear of Hell'' {{Icon|InvertedSpearOfHell_Icon.png}} ====
+First craftable weapon, shortened to ISoH {{Icon|InvertedSpearOfHell_Icon.png}} by the community, costs 150 Crates {{Icon|Crate_Resource.png}}, Cursed Shackles {{Icon|CursedShackle_Catalyst.png}} at a rate of <math>\frac{WeapDay}{50}</math>, "<math>WeapDay</math>" being the level of the weapon you'd craft, a Ruined Excalibur {{Icon|RuinedExcalibur_Icon.png}}, and an additional fee of 25% of your total Crates (This is applied after the 150 spent). The result is an ISoH 200 days stronger than your current day (an ISoH crafted at Day 10000 will be Lv. 10200), which also gives you x8 Agility. Its ability, Inversion, grants the user '''+100% Dodge''' for 30 seconds, which decays gradually for the next 30 seconds of the battle. This extra dodge does stack with any extra dodge chance the user already has. This weapon '''DOES''' count as an Excalibur variant. 
+==== ''Right Hand of God'' {{Icon|RightHandOfGod_Icon.png}} ==== 
+Second craftable weapon, shortened to RHoG {{Icon|RightHandOfGod_Icon.png}} by the community, costs 150 Crates {{Icon|Crate_Resource.png}}, Ancient Roots {{Icon|AncientRoot_Catalyst.png}} at a rate of <math>\frac{WeapDay}{50}</math>, "<math>WeapDay</math>" being the level of the weapon you'd craft, a Ruined Excalibur {{Icon|RuinedExcalibur_Icon.png}}, and an additional fee of 25% of your total Crates (This is applied after the 150 spent). The result is an RHoG 200 days stronger than your current day (an RHoG crafted at Day 10000 will be Lv. 10200), which also gives you x8 Agility and an additional x1.5 multiplier to your Mana capacity. Its ability, Providence, grants the user protection against mana threats. This means that Manaeaters {{Icon|Manaeater_Icon.png}} are unable to drain Mana while this weapon is equipped. This weapon '''DOES''' count as an Excalibur variant.
+==== ''Rune of Nirvana'' {{Icon|Nirvana Rune.png}} ====
+ONE TIME Quality of Life upgrade that merges both the Rune of Inspiration {{Icon|heroDamage Rune.png}} and the Rune of Arcana {{Icon|Arcana Rune.png}} into the Rune of Nirvana {{Icon|Nirvana Rune.png}}, boosting "Mixed Damage" (Hero and Spell). The cost is always fixed at 5000 Royal Harps {{Icon|RoyalHarp_Catalyst.png}} and 5000 Azure Beads {{Icon|AzureBead_Catalyst.png}}, and will convert any Inspiration and Arcana Rune in the user's inventory into the new acquired Nirvana Rune. This upgrade does not give any extra damage, but it serves two purposes. It helps Conjurers (Players whose main source of damage comes from Spells) catch up a bit easier in '''[[Labyrinth|Labyrinth]]''', as upgrading this rune also boosts the damage their heroes do in the Gamemode where only Heroes deal damage. It also serves the purpose of removing one type of rune that needs upgrading to allow access to Dark Runes, as the user needs to have all Runes except the Blank Rune {{Icon|blank rune.png}} maxed out to be able to unlock and fuse the next Rune Tier.
+==== ''Reverse Cursed Technique''  {{Icon|CursedShackle_Catalyst.png}} ====
+Quality of Life crafting recipe that can be used once every daily reset, resetting its cooldown at 12:00 PM GMT+0, converts 66% of '''EVERY''' Catalyst except for Cursed Shackles {{Icon|CursedShackle_Catalyst.png}} into Cursed Shackles at a 1:1 Ratio. This means that if the user does not have the Hero and/or Titan Chest(s), they can avoid the penalty of 4:1/3:1/2:1 Transmute Ratio if they possess No Chests, Hero Chest {{Icon|HeroChest_Icon.png}} only, or Titan Chest {{Icon|TitanChest_Icon.png}} only, respectively, once per day when converting. This is especially helpful, as the Chapter 1 of the '''[[Dark Tome|Dark Tome]]''' has an upgrade related to Key {{Icon|Key_Resource.png}} gain multiplier that costs Cursed Shackles {{Icon|CursedShackle_Catalyst.png}}, allowing Non-Premium Pack owners to not fall behind by a considerable amount.
+{|
+|-
+| [[File:Isohmoment.png|thumb|center|350px|The Crafting screen for ISoH, with its stats and ability photoshopped below for reference.]] || [[File:Rhogmoment.png|thumb|center|345px|The Crafting screen for RHoG, with its stats and ability photoshopped below for reference.]] || [[File:Nirvanamoment.png|thumb|center|350px|The Crafting screen for the Nirvana Rune, with its description.]] || [[File:Rctmoment.png|thumb|center|350px|The Crafting screen for Reverse Cursed Technique while on cooldown.]]
+|}
+== Bottom Portal ==
+This is the second unlockable portal, being able to pass through it as soon as you hit Day 9125.  🗣️

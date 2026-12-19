@@ -1,0 +1,92 @@
+{{Hero infobox
+|title=Tristan
+|image=Tristan_Icon.png
+
+|Rarity=Common
+|Archetype=Support
+|Labyrinth Element=<span style="color: #FFFF00;">'''Light'''</span>
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|CursedShackles Catalyst.png}}
+
+|Damage=x1.10 / x127B / x111aa
+|Attack Speed=3.0s / 1.0s / 1.0s
+}}
+'''Tristan''' is a Common support hero focused on slowing enemies and providing crowd control. He is also considered one of the best heroes to use for [[Cyberhex]], due to limited usefulness later in the game.
+
+=== Lore ===
+Tristan Bittersteel is a Knight of honor, always standing up for the innocent. He will no longer stand for living in this justice-deprived world. Uncorrupted by power and greed, Tristan sets out to put an end to the injustice and suffering in this world.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+Tristan has two abilities: '''Crippling Strike''' and '''Faith in the Light'''.
+
+'''Crippling Strike''' — Tristan's projectiles slow nearby enemies by 50% for 1.0s when they are hit.
+
+'''Faith in the Light''' — Every 1 attack, Tristan throws a piercing projectile, allowing his attacks to hit multiple enemies and apply his slow to groups of mobs more consistently.
+
+=== Skills ===
+[[File:Tristan SkillsImage.png|thumb|Tristan's skill tree]]
+
+The skill tree provides multiple x1.5 damage nodes alongside cooldown reduction nodes. The top end node grants '''+1 Projectile'''; the middle end node grants '''Bouncy'''; the bottom end node increases his slow by '''10%'''.
+
+Bouncy is particularly useful for spreading Tristan's projectiles across more enemies, letting him apply his slow more consistently. The additional projectile from the top node further increases his ability to control groups of mobs.
+
+== Strategies ==
+
+=== Pros ===
+* Synergizes with [[Joan of Arc]] {{Icon|Joan of Arc Icon.png}}.
+* Provides strong crowd control through his slow.
+* Piercing projectiles let him hit multiple enemies.
+* Bouncy and the additional-projectile upgrade improve his AoE slow coverage.
+
+=== Cons ===
+* Requires 4{{Icon|StarGold Resource.png}} to reach his full AoE slow potential.
+* Some mobs, such as Rex, are immune to slow.
+* His projectiles can be blocked by orbitals.
+* His projectiles cannot bounce off Vermilion, making him much less effective there.
+
+=== Viability ===
+Before unlocking [[Joan of Arc]] {{Icon|Joan of Arc Icon.png}}, Tristan is generally not recommended: his AoE is limited before 4{{Icon|StarGold Resource.png}}, his projectiles can be blocked by orbitals, and he cannot slow enemies that are immune to it.
+
+After unlocking Joan of Arc, Tristan becomes a much stronger support option, and should generally be at least 10{{Icon|StarRed Resource.png}} by that point. Paired with Joan, his crowd control helps manage mobs while giving her more opportunities to gain stacks.
+
+=== Recommended Path ===
+The recommended skill tree path is '''Middle > Top > Bottom'''. The middle path provides the initial cooldown reduction and x1.5 node; the top path then adds the extra projectile; the bottom path adds the extra slow.
+
+== Hero Teams ==
+
+=== All Modes ===
+[[Joan of Arc]] {{Icon|Joan of Arc Icon.png}}, Tristan {{Icon|Tristan Icon.png}} 🟢🟢🟢🟢
+
+* '''Campaign''' — Tristan's crowd control can extend an AFK push, potentially allowing a higher maximum push range.
+* '''Cyber''' — The large mob count gives Tristan plenty of targets to slow, letting Joan gain a good amount of stacks.
+* '''Voidmaw''' — Less useful here, since the low mob count gives him fewer opportunities to provide crowd control or generate Joan's stacks.
+* '''Vermilion''' — Not recommended. His projectiles cannot bounce off Vermilion and disappear on hit, leaving very limited opportunities to apply his slow or generate stacks.
+
+== Skins ==
+[[File:Tristan SkinsImage.png|thumb|Tristan skins]]
+
+{| class="wikitable"
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Dawnguard || 200 {{Icon|Ruby Resource.png}} || —
+|}
+
+== Changelog ==
+{| class="wikitable"
+! Game Version !! Content
+|-
+| Unknown || Introduced Tristan.
+|-
+| 1.14 || Hero Ascension changes (cooldown): Tristan 0.5s at 10{{Icon|StarRed Resource.png}} (−0.25s per {{Icon|StarGold Resource.png}}).
+|-
+| 1.17.8 || (Skill Tree) Total slow reduced from 65% to 50%.
+|-
+| 1.23 || Added the Dawnguard Tristan skin.
+|-
+| 1.39.0 || +2 Projectile changed to +1 Projectile.<br>Maxed cooldown changed from 0.5s to 1.0s.
+|-
+| 2.8.0 || Hero visual update.
+|}
+
+[[Category:Heroes]]

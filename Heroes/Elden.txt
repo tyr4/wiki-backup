@@ -1,0 +1,194 @@
+{{Hero infobox
+|title=Elden
+|image=Elden_Icon.png
+
+|Rarity= <span class="legendary-gradient"> Legendary </span>
+|Archetype=Support/DPS
+|Labyrinth Element=<span style="color: #FF00FF;">'''Lightning'''</span>
+|Catalysts={{Icon|MagicalYarn Catalyst.png}} {{Icon|TwistedFang Catalyst.png}} 
+
+|Damage=x8.0 / x55.3T / x47.9ab
+|Attack Speed=12.0s /7.5s / 7.5s
+}}
+Elden is one of the 14 <span class="legendary-gradient"> Legendary </span> Heroes available from the very start of the game. He is in the [[Banners#New Age|New Age]] banner and can be summoned with Tickets {{Icon|Ticket_Resource.png}}.
+
+<details> 
+<summary> Lore </summary>
+Elden Stormcrow is the best thunder caster the world has to offer, when it comes to
+thunder casting, his magic is unparalleled.
+
+After a close shave with the forces of
+Darkness, '''Elden''' became a loyal supporter of Prince Dewitt Verglas, having being saved by
+the latter's group. He will do whatever it takes to see him rule the lands as King.
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Elden has only one ability, being '''Lightning Blade.'''
+
+'''Lightning Blade''' - Elden casts <span style="color: #FFEE00;">'''12'''</span> <span style="color: #FF00FF;">'''Lightning Blades'''</span> that critically strike for <span style="color: #FFEE00;">'''1000%'''</span>  <span style="color: #e50505;">'''of your critical damage'''</span> and <span style="color: #FFEE00;">'''12%'''</span> <span style="color: #FF00FF;">'''of their current health'''</span> as damage to enemies hit. <span style="color: #FF00FF;">'''Lightning Blades'''</span> deal <span style="color: #FFEE00;">'''95%'''</span> per enemy pierced. 
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Elden SkillsImage.png|class=responsive-image]]
+</details>
+
+===[[Fates#Artifacts|Artifact]]===
+
+'''Eldinglaive''' {{icon|Elden Artifact.png}} - <span style="color: #FFEE00;">'''+5%'''</span> per enemy pierced. at {{icon|StarRainbow Resource.png}} 15, <span style="color: #FF00FF;">'''Lightning Blades'''</span> make '''Siege''' mobs <span style="color: #e50505;">'''bleed'''</span>, reducing their healing by <span style="color: #FFEE00;">'''100%'''</span> for <span style="color: #FFEE00;">'''7.5s'''</span>.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Viable DPS hero at all stages of the game.
+
+* Great stacker for [[Zeus]] {{icon|Zeus Icon.png}}, deals a lot of <span style="color: #FF00FF;">'''Current% health'''</span> damage.
+
+* Can <span style="color: #e50505;">'''bleed'''</span> against Siege mobs at 15 {{icon|StarRainbow Resource.png}}.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Requires his artifact {{icon|Elden Artifact.png}} and the top path to not lose damage when piercing enemies.
+
+* Struggles in gamemodes where <span style="color: #FF00FF;">'''Current% health'''</span> is disabled, such as {{icon|Trojan Icon.png}} [[Cyber]] and {{icon|Vermilion Icon.png}} [[The Fates#Vermillion|Vermillion]].
+
+=== Is Elden good as a support/DPS? ===
+Yes. Elden is a great support to have in your teams as he deals great <span style="color: #FF00FF;">'''Current% health'''</span> damage and is a very nice Zeus {{icon|Zeus Icon.png}} stacker. He deals a good amount of damage and can fit into any campaign team with ease, at least before you can go for [[Zeus#Solo Zeus|Solo Zeus]]. At 15 {{icon|StarRainbow Resource.png}} with his artifact, he can <span style="color: #e50505;">'''bleed'''</span> against Siege mobs, giving him another great use in the middle-late game.
+
+===Which hero should I use for Zeus stacking?===
+
+Elden and [[Dash]] can both stack zeus at a similar rate., Assuming you have [[Dash]]'s artifact, Perfect Mirror {{icon|Dash Artifact.png}} and <span style="color: #FFEE00;">'''100%'''</span> pierce on Elden. Elden deals his <span style="color: #FF00FF;">'''Current% health'''</span> to every enemy, But Dash can only deal his <span style="color: #FF00FF;">'''Current% health'''</span> to Siege mobs and Bosses, though he stacks faster and deals more <span style="color: #FF00FF;">'''Current% health'''</span> to make up for it.
+
+If you also use [[Abel]] {{icon|Abel Icon.png}}, Dash will be a better stacker because of [[Abel]]'s '''Harbinger''' passive turning the small mobs into the '''Fallen Angel''' Siege mob, harming Elden's ability to stack.
+
+Otherwise, Elden is an overall better choice as he can help you deal with the more problematic regular mobs such as [[Enemies#Warmonger|Warmongers]] {{icon|Warmonger Icon.png}} or [[Enemies#Banshee|Banshees]] {{icon|Banshee Icon.png}}, while also stacking about as well as [[Dash]], But [[Dash]] will be better against [[Enemies#Bosses|Bosses]]. It's best to experiment and see which of the two works best for you.
+
+For those willing to push actively, Esther {{icon|Esther_Icon.png}} has much greater zeus stacking capability and is unquestionably the best zeus stacker, her main issue is the lack of '''AOE''' but this isn't and issue that affects you if you actively tornado and cc the enemies. She can easily easily reach 4, 6 or even 8 times the number of stacks you would get in the same timespan with [[Dash]] or Elden, having great <span style="color: #FF00FF;">'''Current% health'''</span> herself as well as allowiing zeus do get all his 6 dashes off with ease. This is true if Esther is at least 10* since her stacking bonus is based on the amount of  <span style="color: #FF00FF;">'''Current% health'''</span> damage she does per hit. Her afk potential is similar to the other 2 options but is generally less consistent so Elden is recommended for afk pushing with non [[Abel]]{{icon|Abel Icon.png}} teams.
+
+=== Recommended Path ===
+
+Top + Middle > Bottom is recommended due to it providing +5% damage per enemy pierced, even for those who want to use Elden as a DPS hero.
+=== Hero Teams ===
+
+====Before Unlocking [[Zeus]]====
+
+=====Campaign=====
+
+Elden {{icon|Elden_Icon.png}} 🟢🟢🟢🟢🟢
+
+Elden can be a part of just about any early game campaign team due to fulfilling a role as a <span style="color: #FF00FF;">'''Current% health'''</span> dealer. He can also deal decent damage once you unlock [[Stats#Devastation|Devastation]], unlike Esther {{icon|Esther_Icon.png}}, the other common <span style="color: #FF00FF;">'''Current% health'''</span> choice at that day range.
+
+As a DPS hero, he still is alright even before having access to [[Zeus]].
+
+====After Unlocking [[Zeus]]====
+===== Campaign =====
+Elden {{icon|Elden_Icon.png}} [[Zeus]] {{icon|Zeus_Icon.png}} 🟢🟢🟢🟢
+
+Elden is a pretty strong choice to accompany [[Zeus]] as a <span style="color: #FF00FF;">'''Current% health'''</span> stacker, and can fit in lots of campaign teams, at the very least until you unlock the ability to [[Zeus#Solo Zeus|Solo Zeus]] at which point his usefulness drops, though he remains a viable DPS hero.
+
+At 15 {{icon|StarRainbow Resource.png}} with his artifact, he can <span style="color: #e50505;">'''bleed'''</span> against Siege mobs which is a very useful ability for him, as it makes him a pretty excellent choice for Sentinels {{icon|Sentinel Icon.png}}, especially when AFK pushing as his extra <span style="color: #FF00FF;">'''Current% health'''</span> can help get the Sentinels low quickly. It's especially useful for a DPS hero like [[Nero]] {{icon|Nero_Icon.png}} Who relies on his '''Execute''' ability to deal maximum damage.
+
+===== Vermilion =====
+Don't bother, unless he is your DPS hero. None of the enemies here are affected by the <span style="color: #FF00FF;">'''Lightning'''</span> element, so stacking for [[Zeus]] {{icon|Zeus_Icon.png}} or dealing any <span style="color: #FF00FF;">'''Current% health'''</span> is impossible, though his <span style="color: #FF00FF;">'''Current% health'''</span>  does stop [[The Fates#Vermillion|Vermillion's channel attack.]] If you do use him as a DPS hero here, don't bring [[Zeus]] !
+===== Cyber =====
+Don't bother, unless he is your DPS hero. None of the enemies here are affected by the <span style="color: #FF00FF;">'''Lightning'''</span> element, so stacking for [[Zeus]] {{icon|Zeus_Icon.png}} or dealing any <span style="color: #FF00FF;">'''Current% health'''</span> is impossible. If you do use him as a DPS hero here, don't bring [[Zeus]] !
+
+===== Void =====
+
+Elden {{icon|Elden_Icon.png}} [[Zeus]] {{icon|Zeus_Icon.png}} [[Lilibeth]] {{icon|Lilibeth_Icon.png}} 🟢🟢🟢
+
+Elden is a very useful Void hero due to his powerful <span style="color: #FF00FF;">'''Current% health'''</span> attacks. He can help wittle down Voidmaw {{icon|Voidmaw_Icon.png}} and also deal with the Void Boars {{icon|VoidBoar_Icon.png}}, Though [[Dash]] {{icon|Dash_Icon.png}} is a generally better void support before unlocking [[Voidhex]].
+
+* Note his <span style="color: #e50505;">'''bleed'''</span>  does NOT work against Void Boars !
+
+After unlocking [[Voidhex]], Elden becomes an even better Void hero due to the [[Voidhex#Nodes|'''Elden's Ring''']] node, allowing his Lightning Blades to bounce around and deal tons of extra <span style="color: #FF00FF;">'''Current% health'''</span> damage, and pairing him alongside [[Dash]] and [[Zeus]] is what you should do to maximize <span style="color: #FF00FF;">'''Current% health'''</span> damage on Voidmaw.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Elden SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Elden Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Godspeed || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.13.0
+|
+*Added Elden.
+|-
+|1.15
+|
+*Elden Rework - Elden now shoots a surge of Lightning Blades that no longer bounce, deals current% health damage and crit damage%, dimishishing per mob hit
+|-
+|1.16
+|
+*Base:
+ㅤㅤ- 4x/+4x -> 3x/+3x Damage
+<br>
+<br>ㅤㅤ- 8 -> 12 Projectiles
+<br>
+<br>ㅤㅤ- 6/7/8/9/10% -> 1/2/3/4/5% Current% Health
+<br>
+<br>ㅤㅤ- 1/2/3/4/5% Critical Damage -> 11/12/13/14/15% Critical Damage
+|-
+|1.18
+|
+*Skill Tree
+ㅤㅤ- 2 x 25% Critical Damage Nodes -> 2 x 45% Critical Damage
+<br>ㅤㅤ- Additional 100% Damage Node
+*Base Damage
+ㅤㅤ- 33% increase
+|-
+|1.21.0
+|
+*New Nodes
+ㅤㅤ- 3 x 1.00 Damage
+<br>ㅤㅤ- 2 x +1.5% Current% health damage
+<br>
+*Skills visual update
+|-
+|1.21.8
+| - 2 x 1.5% current % health -> 1 x 3% Current% Health + 1 x orbital piercing
+|-
+|1.22.10
+| - 3 x 2.0 Damage -> 3 x 3.0 Damage
+|-
+|1.24.1
+| - Lightning Blades now pierce orbitals by default
+<br> - Middle (+45% of your critical damage) and top (+5% damage per enemy pierced) node positions swapped
+<br>
+<br> - New bottom end node (+50% of your critical damage)
+- 1x optional free Skill Tree Reset
+|-
+|1.30.0
+| - Bottom end node +50% -> +500% critical damage
+|-
+|1.31.0
+| - 1/2/3/4/5% -> 2/3/4/5/6% Current% Health Damage
+- Bottom node: 45% critical damage -> +3% Current% Health Damage
+- Middle node: +45% critical damage -> +90% critical damage
+<br>
+<br> - Reduced Lightning Blades projectile spread by 25%
+<br>
+<br> - 1x optional free Skill Tree Reset
+|-
+|2.0.0
+| - +500% critical damage -> +900 critical damage
+|-
+|2.9.0
+|New Artifact effect - At 15*, enemies bleed and are unable to heal for 7.5s
+|}
+
+[[category:Heroes]]

@@ -1,0 +1,39 @@
+{{Main page box/start
+| title = Useful wiki pages
+| class = centered-content
+}}
+<div class="mp-links columns-4">
+* {{MP link| Getting Started
+|link=Getting Started
+|image=DefenderShocked.svg       
+|size=92px}}
+* {{MP link| Rubies
+|link=Rubies
+|image=Ruby Resource.png       
+|size=92px}}
+* {{MP link| Skills               
+|link=Skills
+|image=UntappedPower Skill.svg
+|size=92px}}
+* {{MP link| Runes
+|link=Runes
+|image=Blank rune.svg
+|size=92px}}
+* {{MP link| World Map
+|link=World Map
+|image=WorldMapIcon.svg
+|size=160px}}
+* {{MP link| Book of Heroes
+|link=Book of Heroes
+|image=Artifact KA BookOfProphecies(1).svg
+|size=92px}}
+* {{MP link| Weapons
+|link=Weapons
+|image=Galatine.svg
+|size=92px}}
+* {{MP link| World Tree
+|link=World Tree
+|image=World_Tree_Icon.svg
+|size=92px}}
+</div>
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]]</noinclude><!-- don't edit this line -->

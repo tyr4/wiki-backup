@@ -1,0 +1,82 @@
+{{Hero infobox
+|title=Orsted
+|image=Orsted_Icon.png
+
+|Rarity=World
+|Archetype=Support, Marker
+|Labyrinth Element=None
+|Catalysts={{Icon|TwistedFang Catalyst.png}} {{Icon|AzureBead Catalyst.png}}
+
+|Damage=x2 / x12.2T /
+|Attack Speed=5.0s / 3.5s /
+}}
+<!-- TODO: maxed+ Damage and Attack Speed, where Orsted is unlocked. -->
+Orsted is a World hero unlocked in the '''[[Wasteland]]''', by going through the top teleport spot. He can be summoned with 50 Hero Tickets {{Icon|Ticket Resource.png}}. He is a mana support: every bit of mana you spend gives the whole party more damage, and he refills your mana when it runs low.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Orsted has three abilities, being '''Bird of Prey''', '''Power Conversion''' and '''Second Wind'''.
+
+'''Bird of Prey''' - Orsted fires a projectile that <span style="color: #e50505;">'''marks'''</span> enemies for 5.0s, making them take <span style="color: #FFEE00;">'''+100%(up to +200%)'''</span> additional damage.
+
+'''Power Conversion''' - Orsted increases ALL damage by <span style="color: #FFEE00;">'''+1%(up to +5%)'''</span> for every <span style="color: #00BFFF;">'''10 Mana'''</span> spent, up to a maximum of <span style="color: #FFEE00;">'''100000'''</span> stacks.
+
+'''Second Wind''' - When your mana drops to 10%, Orsted restores <span style="color: #FFEE00;">'''30%(up to 100%)'''</span> of your mana.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Orsted SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +2% damage per 10 mana spent each.
+* '''Third node''' - +100% mark damage.
+* '''Bottom path''' - for 10s after Second Wind triggers, all mana you spend is instantly refunded. Mana spent during this window still counts for Power Conversion.
+* '''Top path''' - Second Wind restores an additional 70% mana (100% in total).
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Power Conversion buffs ALL damage, not only heroes.
+* His bottom path lets you spam spells for 10s, quickly building stacks.
+* In [[Expedition]], {{Icon|Fimbulwinter_Icon.png}} '''Fimbulwinter''' can be set to cast automatically every 3 seconds for 50 mana, which stacks Power Conversion on its own over a long run. <!-- TODO: spell name -->
+* Mobs that drain mana contribute to his stacks as well. Except during ten seconds when '''Second Wind''' with bottom node is triggered (only spell casts contribute to stacks during those ten seconds).
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Only stacks while you spend mana. In a mostly AFK campaign push his stacks stay low (around 200).
+
+=== Is Orsted good as a support? ===
+Yes, if you actively cast spells or run long [[Expedition]]s. His marks also give guaranteed critical strikes to [[Lilith]] {{icon|Lilith Icon.png}}.
+
+=== Recommended Path ===
+Bottom path if you cast spells actively: 10 seconds of free mana after every Second Wind means a lot of extra stacks.
+
+=== Hero Teams ===
+
+===== Expedition =====
+Orsted {{icon|Orsted_Icon.png}} 🟢🟢🟢🟢🟢
+
+With{{Icon|Fimbulwinter_Icon.png}} '''Fimbulwinter''' and\or {{Icon|Vortex_Icon.png}} '''Vortex''' spells toggled he stacks by himself for the whole run.
+
+===== Vermilion =====
+Orsted {{icon|Orsted_Icon.png}} 🟢🟢🟢🟢🟢
+
+Useful if you stagger Vermilion and kill the Ghouls with spells: the mana he gives back turns into extra damage.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Orsted SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Orsted Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Infernal || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

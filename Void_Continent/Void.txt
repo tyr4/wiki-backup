@@ -1,0 +1,9 @@
+{{General infobox
+|title=Void
+|image=Void_Icon.png
+
+|Type=Boss Fight
+|Day Requirement=18250
+|Bosses=Voidmaw {{Icon|Voidmaw_Icon.png}}
+}}
+[[category:Void Continent]]

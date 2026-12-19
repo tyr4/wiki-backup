@@ -1,0 +1,83 @@
+{{Hero infobox
+|title=Dark Merlin
+|image=Dark_Merlin_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS/Support
+|Labyrinth Element=None
+|Catalysts={{Icon|AncientRoot Catalyst.png}} {{Icon|SpiritualHerb Catalyst.png}}
+
+|Damage=x12 / x227B /
+|Attack Speed=18.0s / 12.5s /
+}}
+<!-- TODO: maxed+ Damage and Attack Speed. -->
+Dark Merlin is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#Classic|Classic]] banner or obtained from check-ins.
+
+Dark Merlin hits '''every''' enemy on the battlefield with <span style="color: #555555;">'''Darkness'''</span> that deals <span style="color: #FF0000;">'''maximum health'''</span> damage. With his end nodes he can outright eradicate regular mobs, and his first nodes add uncleansable freezes and slows.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Dark Merlin has one ability, being '''Eradicate Life'''.
+
+'''Eradicate Life''' - Dark Merlin consumes the battlefield with <span style="color: #555555;">'''Darkness'''</span>, dealing an additional <span style="color: #FFEE00;">'''10%(up to 15%)'''</span> <span style="color: #FF0000;">'''of their maximum health'''</span> as damage to <span style="color: #FFEE00;">'''ALL'''</span> enemies.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:DarkMerlin SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First top node''' - 50% chance to slow enemies by 50% for 2s, even enemies immune to slows.
+* '''First middle node''' - +5% <span style="color: #FF0000;">'''maximum health'''</span> damage.
+* '''First bottom node''' - 50% chance to freeze enemies for 2s, even enemies immune to freezes. This freeze cannot be cleansed.
+* '''Top path''' - 50% chance to '''eradicate''' non-boss mobs, dealing <span style="color: #FFEE00;">'''100%'''</span> <span style="color: #FF0000;">'''of their maximum health'''</span> as damage.
+* '''Bottom path''' - 50% chance to '''eradicate''' non-boss mobs, dealing <span style="color: #FFEE00;">'''100%'''</span> <span style="color: #FF0000;">'''of their maximum health'''</span> as damage.
+* '''Yellow nodes''' - reduce the cooldown. On the top path 2 nodes give <span style="color: #FFEE00;">'''-0.25s'''</span> each and the third <span style="color: #FFEE00;">'''-0.5s'''</span>. On the middle and bottom paths 5 nodes give <span style="color: #FFEE00;">'''-0.1s'''</span> each and the last two <span style="color: #FFEE00;">'''-0.25s'''</span> each.
+
+With both end paths (15{{Icon|StarRainbow Resource.png}}) every hit eradicates the mobs it can.
+
+===[[Fates#Artifacts|Artifact]]===
+
+'''Tome of Doom''' {{icon|Dark Merlin Artifact.png}} - <span style="color: #FFEE00;">'''+5'''</span> <span style="color: #00BFFF;">'''Mana'''</span> whenever Dark Merlin eradicates an enemy.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Hits every enemy on the battlefield.
+* Eradicate wipes out regular mobs, which makes him great for clearing waves, for example on the in-between levels of [[Void]].
+* The strongest hero of the [[Halloween Event]]: eradicate deals 100 damage to regular mobs there.
+* His first nodes give freezes and slows that work even on immune enemies, and the freeze cannot be cleansed.
+* His artifact gives mana back for every eradicated enemy.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Useless against enemies immune to <span style="color: #FF0000;">'''maximum health'''</span> damage (Manaeaters, Sentinels, Banshees, Lucifer, Vermillion herself, Voidmaw). Banshees also resist darkness.
+* Very slow attack.
+* Eradicating mobs instantly leaves fewer targets for [[World Tree|Smite]], which can hurt Bloodthirster stacking.
+
+=== Recommended Path ===
+Top path is suggested due to more significant CD reduction on yellow nodes.
+
+=== Hero Teams ===
+
+===== Void =====
+Dark Merlin {{icon|Dark Merlin_Icon.png}} [[Dash]] {{icon|Dash_Icon.png}} 🟢🟢🟢🟢
+
+A 15{{Icon|StarRainbow Resource.png}} Dash stacks Smite from Void Dragons and [[Voidmaw]], so Dark Merlin can eradicate regular mobs freely (see [[Dash]]).
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:DarkMerlin SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Dark Merlin Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Dark Emperor || 800 {{Icon|Ruby_Resource.png}} || 80 {{Icon|CandyCorn_Resource.png}} ([[Halloween Event]])
+|}
+
+[[category:Heroes]]

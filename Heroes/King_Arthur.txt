@@ -1,0 +1,77 @@
+{{Hero infobox
+|title=King Arthur
+|image=King_Arthur_Icon.png
+
+|Rarity=<span class="legendary-gradient"> Legendary </span>
+|Archetype=DPS
+|Labyrinth Element=None
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|AzureBead Catalyst.png}}
+
+|Damage=x10 / x30.6T
+|Attack Speed=0.8s / 0.4s
+}}
+<!-- TODO: Attack on max+ -->
+
+King Arthur is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#New Age|New Age]] banner or obtained from check-ins.
+
+King Arthur is a piercing projectile DPS. With his artifact he '''mimics your attacks''', firing every time you fire, so he benefits from your Agility and can trigger [[World Tree|Smite]] and stack Bloodthirster together with your own projectiles.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+King Arthur has three abilities, being '''Arthur Pendragon''', '''In Time Of Need''' and '''Excalibur Unleashed'''.
+
+'''Arthur Pendragon''' (Attack) - King Arthur's projectiles <span style="color: #00FFFF;">'''pierce'''</span> all enemies.
+
+'''In Time Of Need''' (Passive) - King Arthur shoots up to <span style="color: #FFEE00;">'''+2'''</span> additional projectiles, based on your missing health. After 10{{Icon|StarRed Resource.png}}, King Arthur shoots up to <span style="color: #FFEE00;">'''+1'''</span> additional projectile every 5{{Icon|StarGold Resource.png}}.
+
+'''Excalibur Unleashed''' (Conditional) - If '''Excalibur''' has been discovered, King Arthur's projectiles critically strike for <span style="color: #FFEE00;">'''10%'''</span> (up to <span style="color: #FFEE00;">'''100%'''</span>) <span style="color: #e50505;">'''of your critical damage'''</span>.
+
+=== Skills & Artifact ===
+
+<details>
+<summary> Skills & Artifact </summary>
+[[File:KingArthur_SkillsImage.png|class=responsive-image]]
+[[File:KingArthur_Artifact.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +45% critical damage each.
+* '''Middle node''' - King Arthur also mimics your attacks while Excalibur is equipped.
+* '''Bottom path''' - your excess Agility (see below) is also converted into King Arthur's projectile damage.
+* '''Top path''' - King Arthur's mimicked projectiles stack Light buffs. With '''Void Excalibur''' equipped they stack every buff.
+
+==== Artifact ====
+'''Book of Prophecies''' {{Icon|KingArthur_Artifact.png}} - If any weapon other than Excalibur is equipped, King Arthur mimics your attacks, attacking whenever you attack.
+
+==== Excess Agility ====
+The Defender's fire rate caps at <span style="color: #FFEE00;">'''10'''</span> projectiles per second. Agility above that is converted into a projectile damage multiplier (for example 240 Agility = ×24 projectile damage). With his bottom path King Arthur gets this multiplier too.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Mimicking your attacks means his projectiles can trigger Smite, helping Bloodthirster stack faster.
+* Profits from excess Agility with his bottom path.
+* Piercing projectiles hit everything in a line.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Needs his artifact (or the third node with Excalibur) to mimic your attacks.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:KingArthur_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ King Arthur Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Ice || 600 {{Icon|Ruby_Resource.png}} || 60 {{Icon|Sock_Resource.png}} ([[Christmas Event]])
+|-
+| Void || 600 {{Icon|Ruby_Resource.png}} || -
+|-
+| Dragon || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

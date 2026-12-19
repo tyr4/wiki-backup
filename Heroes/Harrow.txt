@@ -1,0 +1,84 @@
+{{Hero infobox
+|title=Harrow
+|image=Harrow_Icon.png
+
+|Rarity=World
+|Archetype=Support
+|Labyrinth Element=None
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|AncientRoot Catalyst.png}}
+
+|Damage=x100 / x1.22aa / x1.07ac
+|Attack Speed=7.50s / 6.00s / 6.00s
+}}
+<!-- TODO: Labyrinth Element, Catalysts. -->
+Harrow is a World hero unlocked in [[Void Continent|Void]]. He is bought in the Void hero shop with Void Tickets {{Icon|TicketVoid Resource.png}}; one Void Ticket gives 5 copies.
+
+Harrow is a support hero who collects the souls of killed enemies, giving every Hero in the party more damage per soul. His Soul Manipulation also protects the stacking of heroes who stack from effects on enemies, so that killing mobs early does not ruin their stacks.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Harrow has three abilities, being '''Soul Harvest''', '''Soul Society''' and '''Soul Manipulation'''.
+
+'''Soul Harvest''' (Attack) - Harrow fires a small piercing projectile that critically strikes for <span style="color: #FFEE00;">'''2%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> for every enemy killed since the last Soul Harvest.
+
+'''Soul Society''' (Passive) - Harrow collects the souls of killed enemies, increasing the damage of all Heroes in the party by <span style="color: #FFEE00;">'''+1%'''</span> (up to <span style="color: #FFEE00;">'''+15%'''</span>) per collected soul.
+
+'''Soul Manipulation''' (Passive) - 20 of his collected souls per star possess the enemies on the battlefield evenly, increasing the stacking rate of Heroes' buffs by the same amount. It only starts working once you start killing.
+
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Harrow_SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +1% damage per collected soul each.
+* '''Third node''' - Soul Harvest marks enemies hit, making them take +100% damage for 6s.
+* '''Bottom path''' - +12% damage per collected soul.
+* '''Top path''' - at 10 stacks, the buff effect is multiplied by 10. <!-- TODO: confirm exactly which effect is multiplied -->
+
+=== Who does Soul Manipulation help? ===
+Soul Manipulation is meant for heroes who stack from effects applied to enemies, such as [[Daryon Devilkin]] {{Icon|Daryon Devilkin_Icon.png}} and [[Morgan Le Fay]] {{Icon|Morgan Le Fay_Icon.png}}: their stacking normally drops when mobs die too early, and Harrow's souls prevent that (see their pages). It does not seem to speed up heroes who stack from other sources, such as [[Abel]] {{Icon|Abel_Icon.png}} (hits taken by your base) or [[Ophelia]] {{Icon|Ophelia_Icon.png}} (healing).
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* +15% damage for all Heroes per soul, which grows with every kill.
+* Required for [[Daryon Devilkin]] teams, very useful for [[Morgan Le Fay]].
+* Works best in long fights with many kills, such as [[Expedition]] and Nightmare.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Soul Manipulation does nothing for heroes whose stacks do not come from effects on enemies.
+* Needs kills to start working.
+
+== Hero Teams ==
+=== Campaign ===
+Harrow {{Icon|Harrow_Icon.png}} [[Daryon Devilkin]] {{Icon|Daryon Devilkin_Icon.png}} 🟢 🟢 🟢 🟢
+
+See [[Daryon Devilkin]]: without Harrow, Daryon usually peaks at 150-200 stacks.
+
+=== Cyber ===
+Harrow {{Icon|Harrow_Icon.png}} [[Joan of Arc]] {{Icon|Joan of Arc_Icon.png}} 🟢 🟢 🟢 🟢
+
+Joan stacks from slows applied to enemies, so Harrow keeps her stacking even while drones die.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Harrow SkinsImage.png|class=responsive-image]]
+
+</details>
+
+{| class="wikitable"
+|+ Harrow Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Eight Gates || 800 {{Icon|Ruby_Resource.png}} || -
+|-
+| Lich King || 800 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

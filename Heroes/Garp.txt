@@ -1,0 +1,127 @@
+{{Hero infobox
+|title=Garp
+|image=Garp_Icon.png
+
+|Rarity= <span class="epic-gradient"> Epic </span>
+|Archetype=Support
+|Labyrinth Element=None
+|Catalysts={{Icon|MysteriousCandy Catalyst.png}} {{Icon|TwistedFang Catalyst.png}} 
+
+|Damage=x3.0 / x340B / x296aa
+|Attack Speed=8.0s /5.0s / 5.0s
+}}
+
+Garp is one of the 6 <span class="epic-gradient"> Epic </span> heroes available from the very start of the game. He is obtainable in [[Banners|Both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}.
+
+<details> 
+<summary> Lore </summary>
+'''Garp''' was on one off his fishing trips when a plague took over his village. When he came back, his people had already been wiped out. The plague spared no one, not even the children.
+
+The village would've celebrated '''Garp's''' homecoming as usual, as he would always return with an assortment off exotic fish from all across the lands. For this, '''Garp''' was known as the Hero of the Village.
+
+After investigating what was left of the village, '''Garp''' realized that [[Greg]], the village chief was not among the dead. '''Garp''' set out to find answers, hoping to find [[Greg]] in time
+</details>
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Garp has two abilities, being '''Hook, Line & Sinker''' and '''Hero's Will.'''
+
+
+'''Hook, Line & Sinker''' - Garp attacks and '''Knocks''' <span style="color: #FFEE00;">'''ALL'''</span> enemies '''up''' for <span style="color: #FFEE00;">'''1.0s'''</span> to <span style="color: #FFEE00;">'''2.0s'''</span>, based on how near they are to the wall
+
+'''Hero's Will.''' - Garp can '''knockup''' enemies that are too heavy to be '''knocked up'''. 
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:Garp SkillsImage.png|class=responsive-image]]
+</details>
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Is an <span class="epic-gradient"> Epic </span> hero, so you will gain his copies naturally when summoning most other heroes.
+
+* Very useful Crowd Control hero early on before you unlock stacking heroes such as [[Joan of Arc]] {{icon|Joan of Arc Icon.png}} or [[Zeus]] {{icon|Zeus Icon.png}} or better CC options, as he can fit into any team without issue.
+
+* Can be paired with [[Abel]] {{icon|Abel Icon.png}} to aid with his '''Harbinger''' ability and help stall his Fallen Angel {{icon|FallenAngel Icon.png}}, which is useful for [[Abel]] Nightmares, being his main role later in the game.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Falls off as a [[Campaign]] support after unlocking the [[Labyrinth]] and the tier 4 wind spell, Updraft {{icon|Updraft Icon.png}}, which completely replaces him.
+
+* Not very useful outside of [[Campaign]] and [[Expedition]].
+
+=== Is Garp a good support hero? ===
+Yes. He is surprisingly usable even at 0 stars and is one of the stronger crowd control options you'll have access to earlygame, having a mapwide attack as well as not having any anti-synergies. Due to the '''knockup''' getting stronger the closer enemies get to your wall, he can be particularly useful against bosses that dash to your wall such as the Caveman {{icon|Caveman Icon.png}} and the Minotaur {{icon|Minotaur Icon.png}}, provided you can tank a hit or two, or against Siege mobs like Manaeaters {{icon|Manaeater Icon.png}}.
+
+When compared to other common crowd control heroes such as [[Elaine]] {{icon|Elaine Icon.png}}, [[Maximus]] {{icon|Maximus Icon.png}}, or [[Soulbringer Hank]] {{icon|Soulbringer Hank Icon.png}} Garp {{icon|Garp Icon.png}} is the only one that can be used consistently with no ascension investment, as [[Elaine]]'s cooldown is too long for her effect (and her effect isn't field wide until 4 {{icon|StarGold Resource.png}}), [[Maximus]] {{icon|Maximus Icon.png}} can't crowd control at all until 4 {{icon|StarGold Resource.png}}, and [[Soulbringer Hank]] {{icon|Soulbringer Hank Icon.png}} is locked behind an evolution, making Garp {{icon|Garp Icon.png}} an easy choice, not requiring any investment for him to be worth using.
+
+=== Recommended Path ===
+
+'''top / bottom > middle'''
+
+Top and Bottom are identical and recommended before middle, due to the abundance of siege mobs and enemies that tend to stick around the backline of the map, making the middle path's extra maximum '''knockup''' duration redundant against them. By going for the middle node first you do get 0.25 more seconds of '''knockup''' duration over top or bottom, but it's only going to be very useful against too many mobs. 
+
+While middle isn't a bad path, top / bottom are very slightly better, especially if you're ascending Garp one node at a time as those paths have two -0.25 cooldown nodes as opposed to middle's 1.5x damage and -0.5 second cooldown node.
+
+=== Hero Teams ===
+
+==== Campaign ====
+Garp {{icon|Garp Icon.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}}
+
+Garp {{icon|Garp Icon.png}} is an amazing [[Campaign]] support early on as his knock up effect is powerful and is field wide, even if you have zero stars on him. For the early portions of the game, he is one of the core crowd control heroes you should be using in [[Campaign]].
+
+After unlocking [[Fates#Fate Heroes|Fate Heroes]], you would want to stop using him in campaign to make up room for stacker heroes that increase your damage, and his effect is replaced by the tier 4 wind spell, Updraft {{icon|Updraft Icon.png}}. He can be useful with [[Abel]] {{icon|Abel Icon.png}} as he can knock up the Fallen Angel {{icon|FallenAngel Icon.png}}, but that still sacrifices a full hero slot for some extra crowd control, which is basically never worth it.
+
+==== Expedition ====
+{{icon|Garp Icon.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}} {{Icon|Generic Hero.png}}, or  {{icon|Garp Icon.png}} {{icon|Abel Icon.png}} {{icon|King Arthur Icon.png}} {{Icon|Ophelia_Icon.png}} {{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}} for [[Abel]] {{icon|Abel Icon.png}} Nightmares, the last 2 slots can be filled with [[Percival]] {{icon|Percival Icon.png}}, [[Mikhail]] {{Icon|Mikhail_Icon.png}}, [[Voidsmith Zare]] {{Icon|Voidsmith Zare Icon.png}} or [[Dash]] {{Icon|Dash_Icon.png}}(if 15* with arti).
+
+
+
+
+Garp {{icon|Garp Icon.png}} just like in [[Campaign]] is a pretty essential hero in early [[Expedition]] due to how cheap and powerful he is, but slowly he gets phased out as you start to ascend your other crowd control heroes like [[Maximus]] {{icon|Maximus Icon.png}},  [[Soulbringer Hank]] {{icon|Soulbringer Hank Icon.png}}, and [[Dewiit]] {{icon|Dewitt Icon.png}} or [[Luna]] {{icon|Luna Icon.png}}, and unlock stacking heroes that replace his spot as you attempt to maximize your damage count.
+
+However, he later makes a comeback into your nightmare teams after bloodthirster 3 is unlocked, being an essential component for [[Abel]] {{icon|Abel Icon.png}} Nightmares as he is the only thing that can stall the Fallen Angels {{icon|FallenAngel Icon.png}}  with his '''Knockup''' which can be extended by [[Percival]] {{icon|Percival Icon.png}},  giving you time to stack Bloodthirster.
+
+==== Hunt ====
+Garp is not very useful in [[Hunt]] as there generally are better crowd control and support options, but he can be used early on, later to be replaced by other heroes like  [[Joan of Arc]] {{icon|Joan of Arc Icon.png}}, [[Dewiit]] {{icon|Dewitt Icon.png}}, [[Griflet]] {{icon|Griflet Icon.png}} and [[Clarissa]] {{icon|Clarissa Icon.png}}.
+
+==== Vermilion ====
+Don't bother, as although the '''Knockup''' effect works, it does nothing to help you increase your damage output and crowd control is undesirable in Vermilion.
+
+==== Cyber ====
+Garp's {{icon|Garp Icon.png}} '''Knockup''' effect can stagger Trojan's {{icon|Trojan Icon.png}} '''Minigun''' attack, though this is very inconsistent due to his relatively high cooldown and you're much better off just using Updraft {{icon|Updraft Icon.png}}, while saving a hero slot.
+
+==== Void ====
+Don't bother. While [[Void#Voidmaw|Voidmaw]] {{icon|Voidmaw Icon.png}} can be '''knocked up''' by Garp {{icon|Garp Icon.png}}, She becomes immune to it after enraging. There are much better heroes to use in his place.
+
+== Skins ==
+<details> 
+<summary> Skins </summary>
+[[File:Garp SkinsImage.png|class=responsive-image]]
+
+</details>
+
+{| class="wikitable"
+|+ Garp Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Santa || 600 {{Icon|Ruby_Resource.png}} || 60 {{Icon|Sock Resource.png}}
+|}
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.0
+|
+* Added Garp.
+
+|}
+
+[[category:Heroes]]

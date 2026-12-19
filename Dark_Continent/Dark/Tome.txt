@@ -1,0 +1,64 @@
+<!-- Page: Dark/Tome (the page "Dark Tome" redirects here) -->
+The '''Dark Tome''' is a book on the [[Dark Continent]]. You spend [[Catalysts]] {{Icon|Catalysts.png}} and other resources on permanent upgrades. Each upgrade has its own currency, and its level is shown as "Pg." (pages). Your '''Tome Score''' is the sum of all upgrade levels.
+
+The cost of the next level is shown under each upgrade (owned / required). The upgrade button turns orange when you can afford it.
+
+The book currently has three chapters. Chapter 1 unlocks at day 9125, chapter 2 unlocks at day 18250, and chapter 3 unlocks at Day 36500.
+
+
+== Chapter 1 ==
+
+{| class="wikitable"
+|+ This chapter unlocks at day 9125.
+! # !! Upgrade !! Effect per level !! Currency !! Notes
+|-
+| 1-1 || '''The Tumultuous Past''' || +1% Hero Tickets {{Icon|Ticket_Resource.png}} from Temple of Time || Royal Harps {{Icon|RoyalHarp Catalyst.png}} || {{Icon|X.png}}
+|-
+| 1-2 || '''The Hopeful Present''' || +1 Hero Ticket {{Icon|Ticket_Resource.png}} from the [[Ticket Usher]] per hour || Spiritual Herbs {{Icon|SpiritualHerb Catalyst.png}} || If you do not have the '''[[In App Purchases|Express Pack]]''', you will only get 0.5 tickets per level.
+|-
+| 1-3 || '''The Dark Future''' || +X% Hero Tickets {{Icon|Ticket_Resource.png}} || Magical Yarn {{Icon|MagicalYarn Catalyst.png}} || This page scales with a logarithmic formula; The more levels you have in it, the less % you get.
+|-
+| 1-4 || '''A Twisted Fate''' || +1 Offering || Fossils {{Icon|Fossil_Resource.png}} || {{Icon|X.png}}
+|-
+| 1-5 || '''The Shackles of Humanity''' || +2% Keys || Cursed Shackles {{Icon|CursedShackle Catalyst.png}} || {{Icon|X.png}}
+|-
+| 1-6 || '''The Fangs of War''' || +2% Fossils || Twisted Fangs {{Icon|TwistedFang Catalyst.png}} || {{Icon|X.png}}
+|}
+
+== Chapter 2 ==
+{| class="wikitable"
+|+ This chapter unlocks at day 18250.
+! # !! Upgrade !! Effect per level !! Currency !! Notes
+|-
+| 2-1 || '''The Roots of Evil''' || +X Health || Ancient Roots {{Icon|AncientRoot Catalyst.png}} || The amount of health you get from this page goes up exponentially per level.
+|-
+| 2-2 || '''The Ice Age''' || +X Mana || Azure Beads {{Icon|AzureBead Catalyst.png}} || The amount of mana you get from this page goes up exponentially per level.
+|-
+| 2-3 || '''Sweet Temptations''' || +1% Clone Cost Reduction || Mysterious Candy {{Icon|MysteriousCandy Catalyst.png}} || This also speeds up the Rune Forger, since the forge speed depends on the clone cost reduction. Additionally, note that as of the latest version, '''Clone Cost''' is capped at 20%.
+|-
+| 2-4 || '''Per Aspera Ad Astra''' || +1 Starforce || Hero Tickets {{Icon|Ticket_Resource.png}} || {{Icon|X.png}}
+|-
+| 2-5 || '''Dust To Dust''' || +1 Dodge || Dust {{Icon|Dust_Resource.png}} || {{Icon|X.png}}
+|-
+| 2-6 || '''The Defender Supreme''' || +X% Movement Speed || Time Stones {{Icon|TimeStone_Resource.png}} || This page acts a placeholder and cannot be interacted with as of the latest version.
+|}
+
+== Chapter 3 ==
+{| class="wikitable"
+|+ This chapter unlocks at day 36500.
+! # !! Upgrade !! Effect per level !! Currency !! Notes
+|-
+| 3-1 || '''Memento Mori''' || +1 '''Maxforce''' || Fate Tickets {{Icon|TicketFates_Resource.png}} || {{Icon|X.png}}
+|-
+| 3-2 || '''The Dark Continent''' || +~2% STR, DEX, INT (83% at page 42) || Dark Tickets {{Icon|TicketDark_Resource.png}} || This is the only page whose bonus does not get affected by '''[[Dark/DLC1|The dark DLC's]]''' multipliers to tome bonuses.
+|-
+| 3-3 || '''The Void Continent''' || +1 Void Starforce || Void Tickets {{Icon|TicketVoid_Resource.png}} || {{Icon|X.png}}
+|-
+| 3-4 || '''The Dark Scrolls''' || +1 Dark Starforce || Scrolls
+{{Icon|Scroll_Resource.png}} || {{Icon|X.png}}
+|}
+
+
+
+
+[[category:Dark Continent]]

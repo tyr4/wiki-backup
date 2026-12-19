@@ -1,0 +1,186 @@
+The purpose of this guide is to talk about what should be focused on when starting your gameplay and what to keep in mind.
+
+This guide assumes that you're completing the tutorial.
+
+==Weapons==
+As you've noticed, campaign bosses (every 5 days) drop a [[Crate]] {{Icon|Crate Resource.png}}, which can be used to roll new [[Weapons]] in the weapons tab.
+
+Once you've progressed a bit and have reached day 200~, it's recommended to only limit yourself to opening Golden Rolls {{Icon|CrateGolden Resource.png}}, which guarantee a legendary weapon, and even then its recommended to only do them once you've reached day 1500~.
+
+This is because once you've reached day 200, you could reliably get the [[Caladbolg]] {{Icon|Caladbolg_Icon.png}} weapon, which only costs 200 [[Fossils]] {{Icon|Fossil Resource.png}}, letting you save your Crates {{Icon|Crate Resource.png}}.
+
+This is important because Crates {{Icon|Crate Resource.png}} are a limited resource and provide a huge amount of [[Rubies]] {{Icon|Ruby Resource.png}} the more you progress.
+
+==Heroes==
+It's important to unlock all the slots as soon as possible, [[Heroes]] are crucial and later are the main source of damage in the game.
+
+Always summon heroes by using 10 [[Tickets]] {{Icon|Ticket Resource.png}} at once, this improves your chances at getting higher rarity heroes.
+
+Good starting heroes are:
+* [[Paul]] {{Icon|Paul_Icon.png}} - Has nice damage and is useful until around day 5000 and even later in some gamemodes.
+* [[Hank]] {{Icon|Hank_Icon.png}} - Can deal some knockback and help with a bit of crowd control.
+* [[Tristan]] {{Icon|Tristan_Icon.png}} - Can deal some slowness and help with crowd control.
+* [[Esther]] {{Icon|Esther_Icon.png}} - Can deal <span style="color: #FF00FF;">'''Purple Damage'''</span> (More on this later) which is really useful.
+* [[Eleanor]] {{Icon|Eleanor_Icon.png}} - Has nice damage  and shoots really fast, is useful until around day 5000 and even later in some gamemodes.
+* [[Garp]] {{Icon|Garp_Icon.png}} - Can knock all the mobs, sieges and bosses up for a certain duration, which really helps with crowd control.
+* [[Mikhail]] {{Icon|Mikhail_Icon.png}} - Deals slowness to all the enemies on the map almost permanently, and is mitigating some damage dealt to your wall. a crucial hero in early days.
+**It's recommended to first summon heroes under the 'New Age' banner to get at least one copy of Mikhail.
+* [[Dash]] {{Icon|Dash_Icon.png}} - Deals damage only to sieges and bosses, could be useful but pretty low priority.
+* [[Luna]] {{Icon|Luna_Icon.png}} or [[Dewitt]] {{Icon|Dewitt_Icon.png}} - both heroes are applying freeze to all the enemies on the battlefield for different duration, which makes them really good for crowd control.
+
+It's also recommended to unlock the 30 [[Friends]] Slots as fast as possible and fill your friend list, as daily gifting with friends doesn't cost anything and is crucial for evolving your heroes.
+
+==Quests==
+After finishing day 1 you'll unlock Quests, which could be found in the menu in the top right of the main menu near the 'Battle' button.
+
+Quests are daily and will reset together with the game, providing you 30 Rubies {{Icon|Ruby_Resource.png}} overall once you complete all 3 of them.
+
+Finishing the Quests is always recommended as its your main source of Rubies {{Icon|Ruby_Resource.png}} in the game besides opening Crates {{Icon|Crate_Resource.png}}.
+
+==Idling==
+When you're in the main menu's settings or in the [[Dungeon]] or [[Expedition]] gamemodes, you will see a blue button with a cloud icon, that'd be the '''Idle''' button.
+
+What it does is letting you continue getting resources or rewinding even when the game is closed.
+
+It's usually recommended to idle only in the Dungeons or Expedition gamemodes, as they're providing unique resources such as Keys {{Icon|Key Resource.png}} and Fossils {{Icon|Fossil Resource.png}}
+
+To view the rates of idling these gamemodes and rewinds, simply go to the '''Settings''' in the top of the main menu near the 'Battle' button, and from there go to '''Journal''', then to the last (purple) tab, and then go to '''Idle'''.
+
+==Walls==
+Different walls are accessible through the 'Walls' menu near the 'Battle' button.
+
+Walls provide different bonuses on purchase and are permanent once you unlock them, even if you change your current wall to another one.
+
+When buying walls, It's best to prioritize Walls which boost Elixir {{Icon|Elixir Resource.png}} gains, as its the most crucial material in the game.
+
+Just get all the elixir walls from the top one until the 5th from the bottom, the last 4 are worth less.
+
+The Gold {{Icon|Coin Resource.png}} boosting walls are a good investment once you've reached day 3000.
+
+The Damage boosting walls are generally low priority because their bonus is additive and provides poor return compared to spending Rubies on essential walls.
+
+==Recommendation - What Should I Read About Next?==
+Reading about the different gamemodes - [[Campaign]], [[Dungeon]], [[Expedition]] and [[Hunt]] is a good idea to get yourself some familiarity with the early game.
+
+Reading about [[Stats]], [[Skills]] and [[Gear]] could give you ideas about how to improve your damage without getting a new weapon all the time.
+
+Reading about [[Spells]] could make you an overall better player :)
+
+Reading about [[Heroes]] and in specifics in the [[Book of Heroes]] could give you some idea about beginner teams.
+
+And finally, reading about [[Packs]] if you're interested in purchasing stuff with real life money, because packs are the highest priority.
+
+==Damage Types==
+'''[!] This section could be overwhelming for new players as its more advanced, its okay to finish reading the guide here and return to this part later!'''
+[[File:DamageRecapExample.png|thumb|right|class=responsive-image200px|Damage Recap example, different kinds of damage can be seen.]] 
+When pausing the game during a fight or getting to the Defeat / Victory screens, you will see a damage recap at the left, letting you know how much damage [[The Defender]], aswell as [[Heroes]] and [[Spells]] have dealt during the fight.
+
+There are 3 types of damage in the game currently:
+*<span style="color: #00CCFF;">'''Blue Damage'''</span>: Also known as 'True Damage', is the damage dealt to enemies purely by the damage of the defender / heroes / spells.
+**For example, the Defender only deals Blue Damage
+**Other examples include [[Roland]] {{Icon|Roland_Icon.png}} and Updraft {{Icon|Updraft_Icon.png}}, as both only deal Blue Damage. 
+*<span style="color: #FF00FF;">'''Purple Damage'''</span>: Also known as '%currhp', is damage dealt by <span style="color: #FF00FF;">% of current HP</span> effects.
+**For example, both [[Esther]] {{Icon|Esther_Icon.png}} and Thunderbolt {{Icon|Thunderbolt_Icon.png}} only deal <span style="color: #FF00FF;">% of current HP</span> effects to enemies, meaning they only deal Purple Damage.
+*<span style="color: #FF0000;">'''Red Damage'''</span>: Also known as '%maxhp', is damage dealt by <span style="color: #FF0000;">% of max HP</span> effects.
+**For example, both [[Dark Merlin]] {{Icon|Dark Merlin_Icon.png}} and Fireball {{Icon|Fireball_Icon.png}} only deal <span style="color: #FF0000;">% of max HP</span> effects to enemies, meaning they only deal Red Damage.
+
+<details>
+<summary>Heroes and Spells that are able to deal <span style="color: #FF00FF;">'''Purple Damage'''</span> and <span style="color: #FF0000;">'''Red Damage'''</span></summary>
+{| class="wikitable"
+! <span style="color: #FF00FF;">'''Purple Damage'''</span>
+! <span style="color: #FF0000;">'''Red Damage'''</span>
+|-
+|'''Heroes:'''
+[[Zeus]] {{Icon|Zeus_Icon.png}}<br>
+[[Percival]] {{icon|Percival_Icon.png}}<br>
+[[Elden]] {{icon|Elden_Icon.png}}<br>
+[[Dash]] {{icon|Dash_Icon.png}} (only to siege mobs and bosses, once you get his end nodes)<br>
+[[Esther]] {{Icon|Esther_Icon.png}}<br>
+[[Job Stormborn]] {{Icon|Job Stormborn_Icon.png}} (only when Zap {{Icon|Zap_Icon.png}} is equipped)<br>
+|'''Heroes:'''
+[[Daryon Devilkin]] {{Icon|Daryon Devilkin_Icon.png}}<br>
+[[Nero]] {{Icon|Nero_Icon.png}}<br>
+[[Merlin]] {{Icon|Merlin_Icon.png}}<br>
+[[Dark Merlin]] {{Icon|Dark Merlin_Icon.png}}<br>
+[[Saul]] {{Icon|Saul_Icon.png}}<br>
+[[Job Stormborn]] {{Icon|Job Stormborn_Icon.png}}and [[Job]] {{Icon|Job_Icon.png}}<br>
+|-
+|'''Spells:'''
+Zap {{Icon|Zap_Icon.png}}<br>
+Thunderbolt {{Icon|Thunderbolt_Icon.png}}<br>
+Thunderstorm {{Icon|Thunderstorm_Icon.png}}<br>
+Ragnarok {{Icon|Ragnarok_Icon.png}}<br>
+Hollow Purple {{Icon|HollowPurple_Icon.png}}<br>
+|'''Spells:'''
+Fireball {{Icon|Fireball_Icon.png}}<br>
+Flamelance {{Icon|Flamelance_Icon.png}}<br>
+Armageddon {{Icon|Armageddon_Icon.png}}<br>
+Incinerate {{Icon|Incinerate_Icon.png}}<br>
+|}
+</details>
+It's important to note that there are enemies which have resistance to certain damage types, making Blue Damage important:
+* Manaeaters {{Icon|Manaeater_Icon.png}}, Sentinels {{Icon|Sentinel_Icon.png}}, Banshees {{Icon|Banshee_Icon.png}}, Vermilion {{Icon|Vermilion_Icon.png}}, Lucifer {{Icon|Lucifer_Icon.png}}, Phantoms {{Icon|Phantom_Icon.png}} and Voidmaw {{Icon|Voidmaw_Icon.png}} are completely immune to <span style="color: #FF0000;">'''Red Damage'''</span>.
+* Trojan {{Icon|Trojan_Icon.png}} and his drones have resistance to <span style="color: #FF0000;">'''Red Damage'''</span>, making them receive it as %currhp damage.
+* Trojan {{Icon|Trojan_Icon.png}} and his drones are immune to <span style="color: #FF00FF;">'''Purple Damage'''</span>.
+* Voidmaw {{Icon|Voidmaw_Icon.png}} has some resistance to <span style="color: #FF00FF;">'''Purple Damage'''</span>, making him take less damage from it.
+* Ghouls {{Icon|Ghoul_Icon.png}} are immune to <span style="color: #FF00FF;">'''Purple Damage'''</span> and <span style="color: #00CCFF;">'''Blue Damage'''</span>, taking damage only from <span style="color: #FF0000;">'''Red Damage'''</span>
+
+==Ending==
+And that's it for the beginning!
+if you have any more question feel free to either comment here in the 'Discussion' tab, or go to the Official Discord and ask there under #help or #game-chat.
+
+~CalmSteel
+
+<!--==Enemies==
+''For the sake of getting started, only mobs relevant to the first 1000 days of the Campaign gamemode will be talked about here.''
+There are currently 3 types of enemies in the game, each can be found in different gamemodes and have different perks.
+===Mobs===
+
+These are all the mobs which are currently in the game:
+Dino {{Icon|Dino_Icon.png}}
+Rex {{Icon|Rex_Icon.png}}
+Caps {{Icon|Cap_Icon.png}}
+Gargoyle {{Icon|Gargoyle_Icon.png}}
+Blob {{Icon|Slime_Icon.png}} (often called Slime)
+Shade {{Icon|Shade_Icon.png}}
+Frosk {{Icon|Frosk_Icon.png}}
+Warmonger {{Icon|Warmonger_Icon.png}}
+Banshee {{Icon|Banshee_Icon.png}}
+Spirit {{Icon|Spirits_Icon.png}}
+Keybearer {{Icon|Keybearer_Icon.png}}
+Scorch {{Icon|Scorch_Icon.png}}
+Drone {{Icon|Drone_Icon.png}}
+Void Boar {{Icon|VoidBoar_Icon.png}}
+===Sieges===
+These are all the sieges which are currently in the game:
+Krieg {{Icon|Krieg_Icon.png}}
+Blitz {{Icon|Blitz_Icon.png}}
+Kong {{Icon|Kong_Icon.png}}
+Indura {{Icon|Indura_Icon.png}}
+Manaeater {{Icon|Manaeater_Icon.png}}
+Sentinel {{Icon|Sentinel_Icon.png}}
+Keymother {{Icon|Keymother_Icon.png}}
+Fallen Angel {{Icon|FallenAngel_Icon.png}}
+Ghoul {{Icon|Ghoul_Icon.png}}
+Phantom {{Icon|Phantom_Icon.png}}
+===Bosses===
+These are all the bosses which are currently in the game:
+Caveman {{Icon|Dino_Icon.png}}
+Dragon {{Icon|Dino_Icon.png}}
+Ancient {{Icon|Dino_Icon.png}}
+Minotaur {{Icon|Dino_Icon.png}}
+Lucifer {{Icon|Dino_Icon.png}}
+Undead {{Icon|Dino_Icon.png}}
+Witch {{Icon|Dino_Icon.png}} and her Reapers {{Icon|Dino_Icon.png}}
+Asmodeus {{Icon|Dino_Icon.png}}
+Leviathan {{Icon|Dino_Icon.png}}
+Belphegor {{Icon|Dino_Icon.png}}
+Mammon {{Icon|Dino_Icon.png}}
+Vermilion {{Icon|Dino_Icon.png}}
+Trojan {{Icon|Dino_Icon.png}}
+Viridian {{Icon|Viridian_Icon.png}}
+Templar {{Icon|Templar_Icon.png}}
+Lancer {{Icon|Lancer_Icon.png}}
+Voidmaw {{Icon|Voidmaw_Icon.png}} and its Void Dragons {{Icon|VoidDragon_Icon.png}}-->
+
+[[category:Guides]]

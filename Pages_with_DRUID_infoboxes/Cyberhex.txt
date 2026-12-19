@@ -1,0 +1,70 @@
+{{Gamemode infobox
+|title=The Cyberhex
+|image=CyberhexFacility.png
+
+|Type=Utilities Facility
+|Day Requirement=7000 (Cyber 20)
+|Bosses=
+|Resource=
+}}
+The Cyberhex is unlocked after the completion of [[Cyber]] 20 and is very useful for the Cyber gamemode.
+
+To activate the Cyberhex, you need to go to the top middle of the [[Wasteland]] (near the linked teleporter), there you will see an NPC which has a question mark and red glowing machine near him.
+
+[[File:CyberhexInterface.png|thumb|right|First Interface of the Cyberhex, where you choose which hero to put in it.]]
+There, you will see a GUI of your heroes, you will need to choose one hero to put in the Cyberhex.
+That hero won’t be usable at all during the time he's in the Cyberhex, but bonuses applied by him (for example, [[Ser Gregor]]’s {{Icon|Ser Gregor_Icon.png}} One for All) would still work.
+
+''Recommended heroes to use in the Cyberhex are [[Tristan]] {{Icon|Tristan_Icon.png}} or [[Pike]] {{Icon|Pike_Icon.png}}.''
+
+[[File:CyberhexInterface2.png|thumb|right|Second interface of the Cyberhex, where you choose your bonuses and penalties according to your Cyberforce.]]
+
+After you leave a hero in the Cyberhex, you will get Cyberforce according to the Ascensions of the hero you’ve put in.
+These stars are used to get various bonuses or penalties from the Cyberhex itself, which can be accessed by the menu in the left.
+
+You can choose a path for the bonuses and penalties you want, and it can be changed anytime as long as a hero is inside the Cyberhex.
+
+==Bonuses and Penalties==
+[[File:Cyberhex.png|thumb|right|All the nodes in the Cyberhex]]
+===<span style="color:#00FF88;">Bonuses</span>===
+* Deep Scan - '''Trojan's''' {{Icon|Trojan_Icon.png}} health bar zooms in to '''100%''' each time it drops below '''1%'''.
+* Virtual Machine {{Icon|VirtualMachine.png}} - Gain '''+1''' Revive every '''Cyber'''.
+* Overclocking {{Icon|Overclocking.png}} - -100 '''Days''' required to upgrade '''Rate''' of Elixir Generators.
+* Firewall {{Icon|Overclocking.png}} - Your highest equipped '''<span style="color:#FF0000;">Fire</span>''' spell is automatically casted at '''Trojan''' every '''10s''' at no cost.
+* Real-Time Protection {{Icon|Real-Time Protection.png}} - If equipped, '''Updraft {{Icon|Updraft_Icon.png}}''' is automatically casted whenever '''Trojan {{Icon|Trojan_Icon.png}}''' miniguns.
+* Antivirus {{Icon|Antivirus.png}} - Prevents '''Trojan {{Icon|Trojan_Icon.png}}''' from firing minigun back-to-back.
+* Admin Access {{Icon|AdminAccess.png}} - -100 '''Days''' required to enter a '''Cyber'''.
+* Quick Scan {{Icon|QuickScan.png}} - '''x1.5''' game speed in '''Cyber'''.
+
+===<span style="color:#FF4444;">Penalties</span>===
+* TROJAN.SCRIPT.SPEED.GENERIC {{Icon|TrojanSpeedGeneric.png}} - Increases '''Trojan's {{Icon|Trojan_Icon.png}}''' movement speed by '''+100%'''.
+* MALWARE.SPAWN.AGENT.GENERIC {{Icon|MalwareSpawnAgentGeneric.png}} - Increases '''Drone''' waves spawn rate by '''+25%'''.
+* MALWARE.HEURISTIC.THREAT {{Icon|MalwareThreat.png}} - Increases damage received in the '''Cyber''' by '''+20%'''.
+
+
+==Strategy==
+Since around day 7000 by the time you unlock the Cyberhex, the priorities in the beginning are getting '''Firewall''' {{Icon|Firewall.png}} and the 2 '''Revives''' {{Icon|VirtualMachine.png}} + '''Overclock''' {{Icon|Overclocking.png}}, which costs 9 Cyberforce.
+
+When you get to 12 Cyberforce, you could get Real-Time Protection  {{Icon|Real-Time Protection.png}} as well.
+
+After that, you could either go for Quick Scan {{Icon|QuickScan.png}} + Admin Access {{Icon|AdminAccess.png}} or for Antivirus  {{Icon|Antivirus.png}} + Overclock {{Icon|Overclocking.png}}, depending on how well you’re doing in your Cybers.
+
+To get most of the bonuses without Penalties, you will need 19 Cyberforce, and it's currently impossible to get all the bonuses without penalties.
+
+===Tips and Tricks===
+* The Firewall {{Icon|Firewall.png}} node is active from the moment Trojan spawns, and as long as you have enough mana it will shoot the '''<span style="color:#FF0000;">Fire</span>''' spell, but if you don’t have enough mana then the downtime will be calculated, and when you’ll have enough Mana the spell would be able to fire multiple times according to it.
+**<u>For Example:</u> if you didn’t have enough Mana to use '''Incinerate''' {{Icon|Incinerate_Icon.png}} for 20 seconds, a 20 seconds downtime will be calculated, and Incinerate would be shot twice once the you’ll have enough mana, without the 10s cooldown but with the spell cooldown of 5s. because of the spell cooldown occurring twice, for 10 seconds total, there will be another Incinerate shot in the end, resulting in 3 total Incinerate shots.
+* The Real-Time Protection {{Icon|Real-Time Protection.png}} node has a slight delay in activation, so if you’re low on HP its recommended to activate Updraft {{Icon|Updraft_Icon.png}} manually.
+* If you have a lot of Cybers to do and went for the Antivirus {{Icon|Antivirus.png}} + Overclock {{Icon|Overclocking.png}} nodes instead of the Quick Scan {{Icon|QuickScan.png}} node, you can switch between the paths until you’re done with the Cybers, just be careful not to collect your Elixir Generator if you’ve used the Overclock bonus for it!
+* If you want to briefly use the hero inside the Cyberhex for something other than Cyber, you could get him out, use him and return him back inside after you’re done, just remember to return him before doing Cybers or collecting your Elixir Generator!
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+|2.8.0
+|Added the Cyberhex
+|-
+|}
+[[category:Wasteland]]

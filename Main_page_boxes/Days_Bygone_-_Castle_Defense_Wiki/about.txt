@@ -1,0 +1,11 @@
+{{Main page box/start
+| title = About Days Bygone - Castle Defense
+}}
+This is a wiki about the Days Bygone mobile game, which is downloadable in both iOS and Android, aswell as Windows using emulators.
+
+The wiki contains information about most parts of the game and will be updated with each update.
+
+The wiki is written by the community and is currently unofficial.
+
+Have fun reading and learning stuff about the game, and discussing content with the fellow wiki readers under the discussion tab!
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]]</noinclude><!-- don't edit this line -->

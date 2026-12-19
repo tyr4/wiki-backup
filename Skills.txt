@@ -1,0 +1,538 @@
+Skills are permanent upgrades obtainable and upgradable with <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}}, which is obtainable by '''[[Rewinding|rewinding]]'''. There are 28 skills in total, with each providing a boost to one stat, with some examples being Critical Damage, <span class="gold-gradient"> '''Gold''' </span>, <span style="color: #00EC00;">'''Health'''</span>, <span style="color: #0066FF;">'''Mana'''</span> regeneration, and Weapon stats.
+
+<details>
+<summary> '''List of All skills and Abbreviations''' </summary>
+* The skills here are ordered by their order in the in-game skill menu.
+
+{|Class="wikitable"
+! Skill Name
+
+! Skill Description
+
+! Effect
+
+! Cap
+
+! Milestones
+
+! Notes
+
+
+|-
+|Elixir Mastery {{Icon|ElixirMastery_Skill.png}} (EM)
+|Increases the amount of elixir earned from all sources.
+| +1.05x <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} per level
+|{{Icon|X.png}}
+|{{Icon|X.png}}
+|This skill is guaranteed to be one of your first ten skills, alongside Time Jump {{Icon|TimeJump_Skill.png}} and Deja Vu {{Icon|DejaVu_Skill.png}}.
+|
+|-
+|Hard Labor {{Icon|HardLabor_Skill.png}} (HL)
+|Increases the amount of gold earned from all sources.
+| +1.05x Gold {{Icon|Coin_Resource.png}} per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]].
+|
+|-
+|Untapped Power {{Icon|UntappedPower_Skill.png}} (UP)
+|Increases your overall damage output multiplicatively.
+| +1.05x Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]], which can be increased with the '''[[World Tree#Nodes|Third Eye]]''' node in the [[World Tree]].
+|
+|-
+|Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}} (BD)
+|Increases your critical damage output multiplicatively.
+| +1.05x Critical Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]], which can be increased with the '''[[World Tree#Nodes|Perfect Storm]]''' node in the [[World Tree]].
+|
+|-
+|Mob Slayer {{Icon|MobSlayer_Skill.png}} (MS)
+|Increases your overall damage output against ALL non-boss mobs. (Includes siege mobs, multiplicative)
+| +1.05x Damage against mobs per level
+|{{Icon|X.png}}
+|This skill has a 3x [[Skills#Milestones|milestone]].
+|
+|-
+|Boss Slayer {{Icon|BossSlayer_Skill.png}} (BS)
+|Increases your overall damage output against ALL bosses. (multiplicative)
+| +1.05x Damage against bosses per level
+|{{Icon|X.png}}
+|This skill has a 3x [[Skills#Milestones|milestone]].
+|
+|-
+|Inspire {{Icon|Inspire_Skill.png}} (INS)
+|Increases the damage dealt by your heroes. (multiplicative)
+| +1.1x Hero Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]], which can be increased with the '''[[World Tree#Nodes|Influence]]''' node in the [[World Tree]].
+|
+|-
+|Arcane Arts {{Icon|ArcaneArts_Skill.png}} (AA)
+|Increases the damage dealt for all spells. (multiplicative)
+| +1.1x Spell Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]], which can be increased with the '''[[World Tree#Nodes|Forbidden Arts]]''' node in the [[World Tree]].
+|
+|-
+|Weighted Shots {{Icon|WeightedShots_Skill.png}} (WS)
+|Increases the damage dealt per projectile. (multiplicative)
+| +1.05x Projectile Damage per level
+|Capped at level 20 normally, Uncapped after [[Skills#Skill Awakenings|awakening]].
+|This skill has a 2x [[Skills#Milestones|milestone]].
+|This skill is the only skill in the game to lose it's cap after an [[Skills#Skill Awakenings|awakening]].
+|-
+|Hidden Strength {{Icon|HiddenStrength_Skill.png}} (HS)
+|Increases your overall damage output additively.
+| +2 Damage per level
+|{{Icon|X.png}}
+|This skill has a 10x [[Skills#Milestones|milestone]].
+|This skill increases all damage dealt multiplicatively by 1.4x per level of '''[[Fates#Offerings#|Realized Strength]]'''. Awakening this skill provides a one time 2x boost to the all damage boost.
+|-
+|Explosive Strength {{Icon|ExplosiveStrength_Skill.png}} (ES)
+|Increases your critical damage output additively.
+| +10% Critical Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]].
+|This skill increases all damage dealt multiplicatively by 1.4x per level of '''[[Fates#Offerings#|Disasterous Strength]]'''. Awakening this skill provides a one time 2x boost to the all damage boost.
+|-
+|Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}} (I&D)
+|Increases your idle damage output multiplicatively.
+| +1.05x Idle Damage per level
+|{{Icon|X.png}}
+|This skill has a 2x [[Skills#Milestones|milestone]].
+|
+|-
+|Quick hands {{Icon|QuickHands_Skill.png}} (QH)
+|Increases your agility.
+| +0.2 Agility per level
+|Capped at level 20 normally, and level 120 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases your agility by up to +4 agility at level 20 and +24 agility at level 120.
+|-
+|Keen Perception {{Icon|KeenPerception_Skill.png}} (KP)
+|Increases your critical chance.
+| +4% Critical Chance per level.
+|Capped at level 5 normally, and level 50 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases your critical chance by up to 20% at level 5, and 200% at level 50.
+|-
+|Accelerated Growth {{Icon|AcceleratedGrowth_Skill.png}} (AG)
+|Increases your [[Getting Started#Idling|Idle Speed]].
+| +2% [[Getting Started#Idling|Idle Speed]] per level.
+|Capped at level 50 normally, and level 100 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases your idle speed by up to +100% [[Getting Started#Idling|Idle Speed]] at level 50, and +200% [[Getting Started#Idling|Idle Speed]] at level 100.
+|-
+|Time Jump {{Icon|TimeJump_Skill.png}} (TJ)
+|Retains a percentage of days when you rewind, letting you skip ahead of time ever time you rewind.
+| +5% Day retention per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases the day retention effect by up to +50% at level 10, and +75% at level 15.
+
+It is also guaranteed to be one of your first ten skills, alongside Elixir Mastery {{Icon|ElixirMastery_Skill.png}} and Deja Vu {{Icon|DejaVu_Skill.png}}.
+|-
+|Deja Vu {{Icon|DejaVu_Skill.png}} (DJV)
+|Retains a percentage of your Stat levels when you rewind. Capped stats are retained for twice the percentage.
+| +5% Stat retention per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases the Stat retention effect by up to +50% at level 10, and +75% at level 15.
+It is also guaranteed to be one of your first ten skills, alongside Elixir Mastery {{Icon|ElixirMastery_Skill.png}} and Time Jump {{Icon|TimeJump_Skill.png}}.
+* The stat retention effect cannot go above 100%.
+|-
+|Bargaining Chip {{Icon|BargainingChip_Skill.png}} (BC)
+|Reduces the cost to upgrade stats.
+| +5% Cost reduction per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases the cost reduction effect by up to +50% at level 10, and +75% at level 15.
+|-
+|Inner Demons {{Icon|InnerDemons_Skill.png}} (ID)
+|Reduces the cooldown of all spells.
+| -5% Spell Cooldown per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|Every level decrases spell cooldown by up to -50% at level 10, and -75% at level 15.
+|-
+|Fear Mongering {{Icon|FearMongering_Skill.png}} (FM)
+|Reduces the HP of ALL non-boss mobs. (Sieges included)
+| -5% Mob HP per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill reduces the HP by up to -50% at level 10, and -75% at level 15.
+|-
+|Anti Siege {{Icon|AntiSiege_Skill.png}} (AS)
+|Reduces the HP of all siege mobs.
+| -5% Siege Mob HP per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill reduces the HP by up to -50% at level 10, and -75% at level 15.
+|-
+|Sheer Intimidation {{Icon|SheerIntimidation_Skill.png}} (SI)
+|Reduces the HP of ALL bosses.
+| -5% Siege Mob HP per level
+|Capped at level 10 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill reduces the HP by up to -50% at level 10, and -75% at level 15.
+|-
+|Tinker's construct {{Icon|TinkersConstruct_Skill.png}} (TC)
+|Increases all Weapon stats.
+| +1.05x Weapon stats per level
+|Capped at level 20 normally, and level 60 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases the weapon stats by up to +2x at level 20, and +4x at level 60.
+|-
+|Runic Affinity {{Icon|RunicAffinity_Skill.png}} (RA)
+|Increases the effectiveness of all runes.
+| +1.05x Rune effects per level
+|Capped at level 20 normally, and level 60 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases the rune effects by up to +2x at level 20, and +4x at level 60.
+|-
+|Vitality {{Icon|Vitality_Skill.png}} (Vit)
+|Increases <span style="color: #00EC00;">'''Health'''</span> capacity. (Increases <span style="color: #00EC00;">'''Health'''</span> additively)
+| +10 HP per level
+|Capped at level 10 normally, and level 30 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases your HP by up to +100 at level 10, and +300 at level 30.
+|-
+|Rejuvenation {{Icon|Rejuvenation_Skill.png}} (Rejuv)
+|Increases the rate in which <span style="color: #00EC00;">'''Health'''</span> is Regenerated. 
+| +0.4 HP regeneration per level
+|Capped at level 5 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases HP regeneration by up to +2 at level 5, and +6 at level 15.
+|-
+|Intelligence {{Icon|Intelligence_Skill.png}} (Int)
+|Increases <span style="color: #0066FF;">'''Mana'''</span> capacity. (Increases <span style="color: #0066FF;">'''Mana'''</span> additively)
+| +10 <span style="color: #0066FF;">'''Mana'''</span> per level
+|Capped at level 10 normally, and level 30 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases your <span style="color: #0066FF;">'''Mana'''</span> by up to +100 at level 10, and +300 at level 30.
+|-
+|Neuroregeneration {{Icon|Neuroregeneration_Skill.png}} (Neuro)
+|Increases the rate in which <span style="color: #0066FF;">'''Mana'''</span> is Regenerated. 
+| +0.4 <span style="color: #0066FF;">'''Mana'''</span> regeneration per level
+|Capped at level 5 normally, and level 15 after [[Skills#Skill Awakenings|awakening]].
+|{{Icon|X.png}}
+|This skill increases <span style="color: #0066FF;">'''Mana'''</span> regeneration by up to +2 at level 5, and +6 at level 15.
+|}
+</details>
+
+
+</details>
+
+==Unlocking Skills==
+
+Skills are unlocked at day 51, alongside '''[[Rewinding]]'''. In order to unlock skills, you must discover them by purchasing them with <span style="color: #ff00ff;">'''Elixir'''</span>, with discovering becoming more expensive the more skills you have discovered. When discovering a skill, you get a random one out of the 28 in the game, with there being no set order.
+
+* '''Deja Vu {{Icon|DejaVu_Skill.png}}''', '''Time Jump {{Icon|TimeJump_Skill.png}}''', and '''Elixir Mastery {{Icon|ElixirMastery_Skill.png}}''' are all guaranteed to be discovered by the 10th discovered skill, with '''Deja Vu {{Icon|DejaVu_Skill.png}}''' appearing after Time Jump and Elixir Mastery.
+
+* You can recall any skill you have and get a new random one for <math> 8+2*D </math> {{Icon|Ruby_Resource.png}} rubies where D is the amount of skills you have discovered, refunding all elixir spent on the skill.
+[[File:SkillDiscovery Image.png|thumb|right|Discovering the first skill for 1 Elixir {{Icon|Elixir_Resource.png}}.]]
+
+<details>
+<summary> List of skill discovery costs </summary>
+{| class="wikitable"
+! Skill
+! Cost
+! Skill
+! Cost
+! Skill
+! Cost
+|-
+| 1st Skill
+| {{Icon|Elixir_Resource.png}} 1
+| 11th Skill
+| {{Icon|Elixir_Resource.png}} 1,210
+| 21st Skill
+| {{Icon|Elixir_Resource.png}} 88,510
+|-
+| 2nd Skill
+| {{Icon|Elixir_Resource.png}} 2
+| 12th Skill
+| {{Icon|Elixir_Resource.png}} 1,790
+| 22nd Skill
+| {{Icon|Elixir_Resource.png}} 164,480
+|-
+| 3rd Skill
+| {{Icon|Elixir_Resource.png}} 7
+| 13th Skill
+| {{Icon|Elixir_Resource.png}} 2,620
+| 23rd Skill
+| {{Icon|Elixir_Resource.png}} 327,620
+|-
+| 4th Skill
+| {{Icon|Elixir_Resource.png}} 20
+| 14th Skill
+| {{Icon|Elixir_Resource.png}} 3,810
+| 24th Skill
+| {{Icon|Elixir_Resource.png}} 706,520
+|-
+| 5th Skill
+| {{Icon|Elixir_Resource.png}} 49
+| 15th Skill
+| {{Icon|Elixir_Resource.png}} 5,560
+| 25th Skill
+| {{Icon|Elixir_Resource.png}} 1,670,000
+|-
+| 6th Skill
+| {{Icon|Elixir_Resource.png}} 100
+| 16th Skill
+| {{Icon|Elixir_Resource.png}} 8,210
+| 26th Skill
+| {{Icon|Elixir_Resource.png}} 4,360,000
+|-
+| 7th Skill
+| {{Icon|Elixir_Resource.png}} 185
+| 17th Skill
+| {{Icon|Elixir_Resource.png}} 12,340
+| 27th Skill
+| {{Icon|Elixir_Resource.png}} 12,740,000
+|-
+| 8th Skill
+| {{Icon|Elixir_Resource.png}} 318
+| 18th Skill
+| {{Icon|Elixir_Resource.png}} 19,040
+| 28th Skill
+| {{Icon|Elixir_Resource.png}} 42,280,000
+|-
+| 9th Skill
+| {{Icon|Elixir_Resource.png}} 515
+| 19th Skill
+| {{Icon|Elixir_Resource.png}} 30,380
+|-
+| 10th Skill
+| {{Icon|Elixir_Resource.png}} 802
+| 20th Skill
+| {{Icon|Elixir_Resource.png}} 50,560
+|}
+</details>
+
+
+
+
+==Skill Awakenings==
+
+[[File:AwakeningSelection_Image.png|thumb|right|A year Seven awakening pick between 3 skills: Time Jump, Accelerated Growth, and Idleness & Dissipation. Note the player in this screenshot has not upgraded Time Jump due to him playing on a [[Challenge_Runs#No Rewind|No Rewind]] account.]]
+
+After you discover all 28 skills, the "Discover" button is replaced with the "Awaken" button. Every in game year (365 days), you will be presented with the ability to '''Awaken''' one of your skills. You will have the option to pick one skill from three random skills to awaken. 
+
+
+Awakening a skill either increases it's initial boost by 2x and adds [[Skills#Milestones|milestones]] to it, or increases it's maximum level, with two exceptions:
+
+* Elixir Mastery {{Icon|ElixirMastery_Skill.png}} gets a 2x boost to it's effect, but has no milestones.
+
+* Weighted Shots {{Icon|WeightedShots_Skill.png}} loses it's level cap and becomes an uncapped skill, while also getting milestones and a 1.5x boost to it's effect.
+
+Awakened skills also get an orange frame to replace the old wooden frame: {{Icon|ElixirMastery_Skill.png}} -> {{Icon|ElixirMastery_SkillAwk.png}}
+
+When presented with a choice of awakenings, you may press the red "Reroll" button to reroll all 3 skills for 200 {{Icon|Ruby Resource.png}} Rubies per reroll.
+
+* Rerolling a choice with a skill in it will not stop the skill from possibly appearing in the next reroll, meaning that there is a chance for a reroll to yield the same results as the choice before it.
+
+* You may also recall skill awakenings for a sum of 250 {{Icon|Ruby Resource.png}} Rubies. Recalling a skill like that will bring you back to the awakening screen. Note the above statement is still true.
+
+==Milestones==
+
+Just like uncapped [[Stats#Stat Milestones|Stats]], uncapped [[Skills#Awakening|awakened]] skills have milestones as well. Starting at level 10000 (10k), every uncapped skill besides {{Icon|ElixirMastery_Skill.png}} Elixir Mastery gets a bonus to their effect, every time you increase their level by 10x (10k, 100k, 1m, 10m and so on).
+
+- For Hard Labor {{Icon|HardLabor_Skill.png}}, Explosive Strength,{{Icon|ExplosiveStrength_Skill.png}} Weighted Shots {{Icon|WeightedShots_Skill.png}} and Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}}, the milestone multiplier is 2x, and cannot be changed.
+
+- For Mob Slayer {{Icon|MobSlayer_Skill.png}} and Boss Slayer {{Icon|BossSlayer_Skill.png}}, the milestone multiplier is 3x, and cannot be changed.
+
+- For Hidden Strength {{Icon|HiddenStrength_Skill.png}}, the milestone multiplier is 10x, and cannot be changed.
+
+- For Untapped Power {{Icon|UntappedPower_Skill.png}}, Inspire {{Icon|Inspire_Skill.png}} and Arcane Arts {{Icon|ArcaneArts_Skill.png}}, the base milestone multiplier is 2x, and it can be increased with the [[World Tree#Nodes|Third Eye]], [[World Tree#Nodes|Influence]], and [[World Tree#Nodes|Forbidden Arts]] [[World Tree]] nodes respectively, with each level of those increasing the milestone multiplier for the respective skill by +1x.
+
+- For Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}}, the base milestone multiplier is 2x, and it can be increased with the [[World Tree#Nodes|Perfect Storm]] [[World Tree]] node, with each level of it increasing the milestone multiplier for the respective skill by +0.15x.
+
+==Strategy Guides==
+The following sections will focus on strategy guides regarding Skills.
+
+===Disovering Skills===
+When starting out, there are a couple of skills you want to keep an eye on, like Elixir Mastery {{Icon|ElixirMastery_Skill.png}}, Deja vu {{Icon|DejaVu_Skill.png}} and Time Jump {{Icon|TimeJump_Skill.png}}. These three are guaranteed to be three of your first skills discovered, and they will help you with obtaining more <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} and making your [[Rewinding|rewinds]] a whole lot easier by letting you retain some of your stats and days from before the [[Rewinding|rewind]].
+
+Most other skills to watch out for are damage based skills, both uncapped and capped, such as Untapped Power {{Icon|UntappedPower_Skill.png}} and Tinker's Construct {{Icon|TinkersConstruct_Skill.png}}. These skills will help you increase your total damage output, allowing you to progress further and get more <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} per [[Rewinding|rewind]], with this being the basic progression loop of the game.
+
+There are some uncapped skills that you should avoid spending a lot of <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} on in the very early game:
+
+Inspire {{Icon|Inspire_Skill.png}} increases hero damage and is an excellent damage skill later on in the game, but at the very beginning [[Book of Heroes|Heroes]] won't be your main damage dealers, The [[Defender]] will be, and therefore you should keep it slightly behind your other skills until around day 500.
+
+Arcane Arts {{Icon|ArcaneArts_Skill.png}} increases spell damage, making it very weak until you unlock some upgrades for [[Spells|spells]] and <span style="color: #0066FF;">'''Mana'''</span> later on in [[World Tree|world tree]]. Even then, using [[Spells|spells]] as your damage dealers isn't mandatory and you may play the game without ever leveling Arcane Arts.
+
+Hidden Strength {{Icon|HiddenStrength_Skill.png}} increases additive damage, which is very useful, but [[Weapons|weapons]] do the same thing and scale significantly better. After the very beginning, this skill isn't worth investing in at all due to getting outclassed by weapons, until day 2000 when you unlock [[Fates#Offerings|Offerings]], which require Hidden Strength to be at a specific level.
+
+Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}} increases idle damage, which sounds good in theory but only amounts to a small percentage of increased idle rewards. This skill really doesn't do much and should only be upgraded periodically, and can be largely ignored in the very early game.
+
+* Every uncapped skill should be upgraded to its max level, but you should prioritize either skills that are easy to cap (like Rejuvenation {{Icon|Rejuvenation_Skill.png}} and Inner Demons {{Icon|InnerDemons_Skill.png}}) or skills that increase your damage output (like Quick Hands {{Icon|QuickHands_Skill.png}} or Fear Mongering {{Icon|FearMongering_Skill.png}}).
+
+===Awakening Guide===
+
+Due to skill rerolls being very expensive at 200 rubies each, it is not recommended to go for the best skills in each in game year. Instead, the community has composed a list of 11 skills known as '''Essential Skills''', with these skills being Time Jump {{Icon|TimeJump_Skill.png}}, Elixir Mastery {{Icon|ElixirMastery_Skill.png}}, Hard Labor {{Icon|HardLabor_Skill.png}}, Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}}, Untapped Power {{Icon|UntappedPower_Skill.png}}, Inspire {{Icon|Inspire_Skill.png}}, Mob slayer {{Icon|MobSlayer_Skill.png}}, Boss slayer {{Icon|BossSlayer_Skill.png}}, Runic Affinity {{Icon|RunicAffinity_Skill.png}}, Deja Vu {{Icon|DejaVu_Skill.png}} and Bargaining Chip {{Icon|BargainingChip_Skill.png}}. 
+
+The basic idea is that if you see one of those skills while rerolling for awakenings, you should take it, though there are a lot of exceptions and choices to be made in case you find either two or three of them at once, find specific ones too early or late, passing a certain year, or considering rather strong, non Essential awakenings.
+
+Although the 11 essential skills are skills you should aim to awaken as soon as possible, note that they're not equal to each other. This section will try to cover every scenario where you might want one essential skill over the other, in case you happen to get two or more of them in one awakening choice. 
+
+Awakening skills is a very dynamic part of the game, and the best choice for you will depend on a lot of factors, such as the pace you're playing the game in, your in game year, and the amount of rubies you have on hand or are planning to purchase.
+
+====Essential Skills====
+
+As said above, the 11 Essential Skills are the most important ones to aim for. Before years nine-eleven, if you don't get the opportunity to awaken any essential skills, you should [[Skills#Awakening Skills|reroll]]. In case you happen to find two or more essential skills in one awakening choice, consult the following lists:
+
+<details>
+<summary> Before day 3000 ([[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}) </summary>
+Time Jump {{Icon|TimeJump_Skill.png}} > Elixir Mastery {{Icon|ElixirMastery_Skill.png}} > Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}} > Runic Affinity {{Icon|RunicAffinity_Skill.png}}  > Untapped Power {{Icon|UntappedPower_Skill.png}} > Inspire {{Icon|Inspire_Skill.png}} > Explosive Strength {{Icon|ExplosiveStrength_Skill.png}} > Mob slayer {{Icon|MobSlayer_Skill.png}} > Boss slayer {{Icon|BossSlayer_Skill.png}}, *Hard Labor {{Icon|HardLabor_Skill.png}} ,  *Deja Vu {{Icon|DejaVu_Skill.png}}, *Weighted Shots {{Icon|WeightedShots_Skill.png}}
+
+
+* Explosive Strength {{Icon|ExplosiveStrength_Skill.png}} is a pseudo essential skill, because it is equal to Beautiful Disaster up until day 3000, where you unlock the Gold Stat. After doing so, the Crit Damage stat which gives you additive Critical Damage overshadows Explosive Strength, and renders the skill's main effect to be quite useless, While it is a very strong skill to awaken, you may choose to awaken a different essential over it due to the fact it won't be permanently useful, and that's the reason for it being relatively low on the list.
+
+
+* Despite being an essential, Bargaining Chip {{Icon|BargainingChip_Skill.png}} is not mentioned here because it is relatively weak before [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}. You may choose to take it around years 6-8 if you already have Hard Labor awakened, but note it comes with a tradeoff of making it harder to get to day 3000 while not being too strong after day 3000.
+
+
+* While Inspire {{Icon|Inspire_Skill.png}} is a very powerful damage skill comparable to Untapped Power, your heroes will not deal as much damage as your Defender for the first 1000 days or so, and so inspire will not be as strong of a choice in years one and two. You may even consider rerolling past it if you have spent your rubies smartly, plan to buy more rubies or are a slow player. Note this awakening does not synergize well with Weighted Shots {{Icon|WeightedShots_Skill.png}} when it comes to your main damage dealers in campaign, as inspire is an awakening that increases your Hero Damage.
+
+
+* *Hard Labor {{Icon|HardLabor_Skill.png}} is one of the best awakenings to have once reaching day 3000's [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}, so you should try and awaken it before year Nine to be prepared. However, Hard Labor is still worth awakening before then for multiple reasons; It can help you upgrade the [[Stats#Devastation|Devastation]] {{Icon|Devastation_Stat.png}} stat early on, being an overall net increase for damage. It can also be used alongside awakened Deja Vu {{Icon|DejaVu_Skill.png}} and the Retention Totem for some nice gains to the gold and damage stats even before gold meta, and as said above it's a good awakening to have before hitting day 3000.
+
+
+
+* *Deja Vu {{Icon|DejaVu_Skill.png}} is another skill that is great to have by [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}, though less important than Hard Labor is. Before [[Stats#Gold Meta|Gold Meta]], you may choose to take it to get up to 100% stat retention alongside the Retention Totem, which can further boost the damage you get from gold meta, but it comes at a cost of not helping you get to day 3000, which will make the grind there harder. You should take it if you are fine with this tradeoff, or if you already have awakened Hard Labor and have the Retention Totem at it's max level.
+
+
+* *Weighted Shots {{Icon|WeightedShots_Skill.png}} is another skill worth looking at early on, though it's a lot more situational. You can pick this skill up early between years one and three to help your defender deal damage, as it becoming uncapped is a pretty substantial boost to damage. However, awakening Weighted Shots this early will cause it to clash with {{Icon|Inspire_Skill.png}}, since both skills boost different damage dealers. While Weighted Shots is still a very nice awakening to have for [[Expedition]] runs, it's value will be greatly diminished after you get to day 1600-2000, where your heroes will start dealing all of your damage once again. '''This strategy is recommended for people who either are fine with recalling Weighted Shots in favor of an essential skill, potentially wasting lots of rubies in the process, and less so to the average player trying to progress through the game. Keeping Weighted Shots will result in the day 2000-3000 range being slower than it would otherwise.'''
+
+</details>
+
+<details>
+<summary> Day 3000+ </summary>
+
+Time Jump {{Icon|TimeJump_Skill.png}} > Hard Labor {{Icon|HardLabor_Skill.png}} ≈ Elixir Mastery {{Icon|ElixirMastery_Skill.png}} > <sup>1</sup>Deja Vu {{Icon|DejaVu_Skill.png}} > Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}} > Runic Affinity {{Icon|RunicAffinity_Skill.png}} > Untapped Power {{Icon|UntappedPower_Skill.png}} > Inspire {{Icon|Inspire_Skill.png}} > Mob slayer {{Icon|MobSlayer_Skill.png}} > Boss slayer {{Icon|BossSlayer_Skill.png}} > <sup>2</sup>Deja Vu {{Icon|DejaVu_Skill.png}} > Bargaining Chip {{Icon|BargainingChip_Skill.png}}
+
+if your Retention Totem is maxed, Deja Vu is in position 1. Otherwise, it is in position 2.
+
+* Hard Labor {{Icon|HardLabor_Skill.png}} and Elixir Mastery {{Icon|ElixirMastery_Skill.png}} are about equal at this stage. While Elixir Mastery will net you more overall <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} per rewind, Hard Labor will give you a sizeable damage boost and help you reach the next awakening better. If presented with both, it is mostly up to preference.
+</details>
+
+====General Awakening Notes====
+
+* Mob Slayer {{Icon|MobSlayer_Skill.png}} and Boss Slayer {{Icon|BossSlayer_Skill.png}} are interchangeable and up to preference. If you struggle with bosses often, consider taking Boss Slayer over Mob Slayer. Boss Slayer may also help keep your rewinds shorter if you aren't killing the bosses in your rewinds immediately. Once you awaken one of them, the other one will become a more important awakening, due to there being an imbalance between the damage you deal to mobs and to bosses.
+
+* Runic Affinity {{Icon|RunicAffinity_Skill.png}} gives your runes the same boost no matter what your [[Runes|rune]] tiers are, as long as they have at least 2x Damage at base, because it's effect is multiplicative.
+
+====Non Essential Skills====
+
+After getting to years nine-eleven, assuming you have 8 or more Essential skills awakened, you should stop rerolling to save rubies, as hunting down the last 2-3 Essentials will be costly, and there are better uses for your rubies. While you still definitely should pick Essential skills if you happen to see them, you will have to now choose between less powerful awakenings.
+
+Unlike esssentials, these awakenings are a lot harder to rank appropiately due to their bonuses being a lot more dependent on the specific player. For example, players who don't cast [[spells]] often may choose to awaken Tinker's Construct {{Icon|TinkersConstruct_Skill.png}} over Neuroregeneration {{Icon|Neuroregeneration_Skill.png}}. Instead, non essentials skills are sorted into three tiers of usefulness ("Good", "Okay" and "Bad"), with some exceptions that may dictate which tier a skill belongs to.
+
+* The skills in the lists are very loosely ordered from left to right based on whats generally the most recommended choice to take, but as said above it is all up to preference.
+
+<details>
+<summary> Good Non Essential Skills </summary>
+
+Accelerated Growth {{Icon|AcceleratedGrowth_Skill.png}}, Weighted Shots {{Icon|WeightedShots_Skill.png}}, Neuroregeneration {{Icon|Neuroregeneration_Skill.png}}, Inner Demons {{Icon|InnerDemons_Skill.png}}
+
+
+* Accelerated Growth {{Icon|AcceleratedGrowth_Skill.png}} is the best non essential awakening for those who [[Getting Started#Idling|Idle]] often, as it offers a massive increase to your idle resources, both Keys {{Icon|Key_Resource.png}} and Fossils {{Icon|Fossil_Resource.png}}, however it is not very useful if you mostly AFK.
+
+
+* Weighted Shots {{Icon|WeightedShots_Skill.png}} has already been mentioned before in the Essentials guide as a niche pick, but it's main use is to aid with [[Expedition]] runs as it boosts the Galatine {{Icon|Galatine_Icon.png}} weapon and the strategies revolving around it greatly, Helping a lot in [[Expedition#Nightmare|Nightmare]] runs.
+
+
+* Neuroregeneration {{Icon|Neuroregeneration_Skill.png}} and Inner Demons {{Icon|InnerDemons_Skill.png}} are rather interchangable and are great awakenings to aid you with casting more [[spells]], and even have some uses for those who don't cast many spells with the aid of the toggleable spell FImbulwinter {{Icon|Fimbulwinter_Icon.png}}.
+</details>
+
+<details>
+<summary> Okay Non Essential Skills </summary>
+
+Tinker's Construct {{Icon|TinkersConstruct_Skill.png}}, Explosive Strength {{Icon|ExplosiveStrength_Skill.png}}, Hidden Strength {{Icon|HiddenStrength_Skill.png}}, Fear Mongering {{Icon|FearMongering_Skill.png}}, Anti Siege {{Icon|AntiSiege_Skill.png}}, Intelligence {{Icon|Intelligence_Skill.png}}, Sheer Intimidation {{Icon|SheerIntimidation_Skill.png}}, *Quick Hands {{Icon|QuickHands_Skill.png}}
+
+
+* This tier is mainly made out of Non essentials that give damage. 
+
+
+* TInker's Construct {{Icon|TinkersConstruct_Skill.png}} gives 2x [[Weapons|weapon]] stats, doubling your damage and your [[Weapons|weapon's]] secondary stat, if it has one. 
+
+
+* Explosive Strength and Hidden Strength {{Icon|HiddenStrength_Skill.png}} both boost your damage by 2x due to their [[Fates#Offerings|Fate bonuses]] doubling with the awakenings, with the actual additive damage values being useless after [[Stats#Gold Meta|Gold Meta]] in Explosive Strength's {{Icon|ExplosiveStrength_Skill.png}} case and after the first 100 days or so in Hidden Strength's {{Icon|HiddenStrength_Skill.png}} case.
+
+
+* Fear Mongering {{Icon|FearMongering_Skill.png}}, Anti Siege {{Icon|AntiSiege_Skill.png}} and Sheer Intimidation {{Icon|SheerIntimidation_Skill.png}} further decrease the HP of [[Enemies|Mobs, Siege Mobs, and Bosses]] to 75% respectively, effectively doubling your damage since the enemies have half as much hp as they did before. Note Fear Mongering {{Icon|FearMongering_Skill.png}} decreases both the HP of Mobs and Siege Mobs, making it strictly better than Anti Siege {{Icon|AntiSiege_Skill.png}} which just decreases Siege Mob HP. This also means that with both awakenings, Siege mob HP gets reduced by 82.5%.
+
+
+* Intelligence {{Icon|Intelligence_Skill.png}} is another skill that helps you cast spells just like Inner Demons and Neuroregeneration do, but it's slightly less powerful than them. It can still be worth more than the other skills in this tier if you cast spells often, and can even increase your damage by the same amount if you use Orsted {{Icon|Orsted_Icon.png}} in your teams.
+
+
+* *Quick Hands can give you a decent damage boost if your DPS hero is [[King Arthur]] {{Icon|King_Arthur_Icon.png}} and you have his bottom end node, making it around as strong as Tinker's Construct {{Icon|TinkersConstruct_Skill.png}} if applicable. Otherwise, it is basically completely useless, only offering a small amount of extra projectile damage for your [[Defender]].
+</details>
+
+<details>
+<summary> Bad Non Essential Skills </summary>
+
+Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}}, Keen Perception {{Icon|KeenPerception_Skill.png}}, Vitality {{Icon|Vitality_Skill.png}}, Rejuvenation {{Icon|Rejuvenation_Skill.png}}, Arcane Arts {{Icon|ArcaneArts_Skill.png}}
+
+
+* Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}} is a worse version of Accelerated Growth {{Icon|AcceleratedGrowth_Skill.png}}, requiring a lot more Elixir {{Icon|Elixir_Resource.png}} to be spent for an increase in [[Getting Started#Idling|Idle]] gains that be more than a couple %. With that being said, you may take it over a damage non essential awakening in the Okay tier if you rewind often and would rather the slight boost to resources.
+
+
+* Keen Percetion {{Icon|KeenPerception_Skill.png}} is another damage non essential that increases your critical chance, which will get converted to a bit of damage once you max out [[Stats#Devastation|Devastation]] {{Icon|Devastation_Stat.png}}. It is not worth awakening this skill early on because there are other, better sources of critical chance such as [[Hunt]] gear and your Perception [[runes|rune]] {{Icon|CriticalChance_Rune.png}}.
+
+
+* Vitality {{Icon|Vitality_Skill.png}} gives you a very weak survivability boost of +200 <span style="color: #00EC00;">'''Health'''</span> and gets outshined by your <span style="color: #00EC00;">'''Health'''</span> [[runes|rune]] {{Icon|<span style="color: #00EC00;">'''Health'''</span>_Rune.png}}.
+
+
+* Rejuvenation {{Icon|Rejuvenation_Skill.png}} gives you another very weak survivability boost by boosting your <span style="color: #00EC00;">'''Health'''</span> regen to 6 a second, which will both become useless with as you level up your <span style="color: #00EC00;">'''Health'''</span> [[runes|rune]] {{Icon|<span style="color: #00EC00;">'''Health'''</span>_Rune.png}} and get outshined by healer heroes such as [[Clarissa]] {{Icon|Clarissa_Icon.png}}.
+
+
+* Lastly, Arcane Arts {{Icon|ArcaneArts_Skill.png}} buffs [[Spells|Spell]] Damage, which is very weak compared to hero damage before making significant progress in the [[World Tree]] and should be picked as your very last awakening as it is only useful at this stage of the game in [[Challenge Runs|Challenge run]] accounts.
+</details>
+
+===Leveling Skills===
+
+After the initial Discovery phase, the recommended skills to level are Elixir Mastery {{Icon|ElixirMastery_Skill.png}}, Beautiful Disaster {{Icon|BeautifulDisaster_Skill.png}}, Untapped Power {{Icon|UntappedPower_Skill.png}}, Inspire {{Icon|Inspire_Skill.png}}, Mob slayer {{Icon|MobSlayer_Skill.png}}, Boss slayer {{Icon|BossSlayer_Skill.png}}, and Hard Labor {{Icon|HardLabor_Skill.png}}. Elixir Mastery will generally be the first skill you level, followed by the rest of the essential damage skills in the order seen here.
+
+* If Hard labor {{Icon|HardLabor_Skill.png}} is awakened and you have access to the [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}, Level Hard Labor before leveling the other essential damage skills.
+
+* Explosive Strength {{Icon|ExplosiveStrength_Skill.png}} is a very strong awakening before [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}} and is equal to Beautiful Disaster. After Gold Meta, it's main effect is largely useless and it should instead be upgraded every once in a while for it's fate offering bonus (see [[Skills#Leveling Non Essentials|the section below]]).
+
+* If you are running the [[World Tree#Mage|Mage]] playstyle, replace Inspire {{Icon|Inspire_Skill.png}} With Arcane Arts {{Icon|ArcaneArts_Skill.png}}, as your damage comes from [[spells]] and not [[Book of Heroes|Heroes]].
+
+* If you picked Weighted Shots {{Icon|WeightedShots_Skill.png}} early, replace inspire {{Icon|Inspire_Skill.png}} With it as your damage will come from your [[Defender|defender's]] projectile damage and not your hero damage. However, don't neglect Inspire {{Icon|Inspire_Skill.png}} completely as around day 1600 your heroes may start outdamaging your [[Defender]] once the strategy will come to an end.
+
+====Leveling Non Essentials====
+
+This section will focus on the uncapped Non Essential skills, and when they should be leveled compared to the main essential skills.left
+
+* After [[Stats#Gold Meta|Gold Meta]] {{Icon|Gold_Stat.png}}, Explosive Strength {{Icon|ExplosiveStrength_Skill.png}} and Hidden Strength {{Icon|HiddenStrength_Skill.png}} serve the exact same role of boosting all damage dealt through the '''[[Fates#Offerings#|Explosive Strength]]''' and '''[[Fates#Offerings#|Realized Strength]]''' offerings respectively. You should only level the skills when these offering nodes require you to in order to keep increasing their effects.
+
+* Weighted Shots {{Icon|WeightedShots_Skill.png}}, while very important in [[Expedition]] runs using Galatine {{Icon|Galatine Icon.png}} due to increasing your projectile damage, is not as important as your main damage skills, and should be left around 1 milestone (or 1 [https://en.wikipedia.org/wiki/Order_of_magnitude | order of magnitude]) behind, as that will make upgrading it very cheap while not losing you a lot of projectile damage.
+
+* Due to providing such a weak effect, Idleness & Dissipation {{Icon|Idleness&Dissipation_Skill.png}} can be basically completely ignored if you mostly AFK for your resources, and even players who [[Getting Started#Idling|Idle]] constantly won't benefit from leveling it often. You should keep it at least 1-2 [https://en.wikipedia.org/wiki/Order_of_magnitude | order of magnitudes] behind your main damage skills.
+
+* Arcane Arts {{Icon|ArcaneArts_Skill.png}} increases [[Spell]] Damage, which is not something you should rely on unless you plan on becoming a [[World Tree#Mage|Mage]]. Note doing so is completely optional, and even if you plan on becoming one, there is no reason to level Arcane Arts until you do. This skill can be left at level 1 until/unless you swap to the [[World Tree#Mage|Mage]] playstyle.
+
+====1-4-10====
+
+The most common pattern to follow when leveling skills is the 1-4-10 pattern. While it is not perfectly optimal, it is enough to get you by the majority of the game and is easy to remember without relying on extrenal rewind sheets. For those who are interested in rewind sheets, check the [[Skills#Optimal Rewind Calculator|Optimal Rewind Calculator]] section.
+
+This is a two step pattern, with the steps being 1-4 and 4-10. The "1" symbolizes the skill's starting point for the strategy, which for this example will be 1 million for all skills. 
+
+'''The 1-4-10 Strategy involves starting the pattern with Elixir Mastery {{Icon|ElixirMastery_Skill.png}}. You increase it's level from 1 (being the "1") to 4 million (being the "4"), increasing your <span style="color: #ff00ff;">'''Elixir'''</span>  {{Icon|Elixir_Resource.png}} gain by 4x, then increase the level of your main damage skills from 1 to 4 million, and then push days in [[Campaign]] to get progress and get more elixir, concluding the first 1-4 step.'''
+
+'''The second step is the same: Start by increasing Elixir Mastery's level from 4 to 10 million (being the "10"), multiplying <span style="color: #ff00ff;">'''Elixir'''</span>  {{Icon|Elixir_Resource.png}} gain by 2.5x, then increase the level of your main damage skills from 4 to 10 million. Note that the awakened main damage skills here will receive a milestone from being upgraded to 10 million. After another [[Campaign]] push, concluding a full cycle of the pattern.'''
+
+'''After finishing both steps, the cycle repeats, with level 10 million in our example becoming the new "1", meaning that you now go on to level your skills to 40 million, 100 million, 400 million, 1 billion and so on.'''
+
+You may also hear people talking about a "1-2" (1 million to 2 million) or a "2-4" (2 million to 4 million) as extra intermeditary steps. You may choose to go for those if they can get to a day which will provide you with a strong damage boost, like a new awakening or Apple {{Icon|Apple_Resource.png}}.
+
+====Optimal Rewind Calculator====
+
+For players seeking the maximum efficiency out of their rewind grinds, the [https://docs.google.com/spreadsheets/d/1ChZHbUy914-4r9vvcjviKCUfBqnJKiUvpnsG321XoWM/edit?gid=0#gid=0| Optimal Rewind Calculator] is available, With it giving you a more exact set of levels to go for in order to hit a certain day, basing itself on the amount of gold you have and the Retention Totem. Note that in order to edit the sheet you must make a copy of it, and note that the sheet was made for players who have at the very least made it to the [[World Tree]].
+
+The sheet also has some smaller calculators in it, such as one to calculate days gained from a new [[Weapons|weapon]], Rewinds required in order to [[Runes#Unleashes|unleash a rune]], <span style="color: #ff00ff;">'''Elixir'''</span>  {{Icon|Elixir_Resource.png}} gain from progressing in [[Campaign]], and more calculators related to the bigger rewind calculator.

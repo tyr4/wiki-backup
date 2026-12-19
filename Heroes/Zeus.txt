@@ -1,0 +1,71 @@
+{{Hero infobox
+|title=Zeus
+|image=Zeus_Icon.png
+
+|Rarity=World
+|Archetype=DPS, Support
+|Labyrinth Element=<span style="color: #FF00FF;">'''Lightning'''</span>
+|Catalysts={{Icon|MagicalYarn Catalyst.png}} {{Icon|AncientRoot Catalyst.png}}
+
+|Damage=x10 / x478T /
+|Attack Speed=11.0s / 9.5s /
+}}
+<!-- TODO: maxed+ Damage and Attack Speed -->
+Zeus is a <span class="legendary-gradient"> Legendary </span> World hero can be obtained in [[Fates]] during the week when he has a rate-up. He dashes through enemies dealing <span style="color: #FF00FF;">'''current health'''</span> damage, and he grows the damage of the whole party with every <span style="color: #FF00FF;">'''current health'''</span> effect your heroes apply.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Zeus has three abilities, being '''Thunderclap And Flash''', '''Storm Lineage''' and '''Eye Of The Storm'''.
+
+'''Thunderclap And Flash''' - Zeus dashes forward at a blinding speed, <span style="color: #e50505;">'''critically striking'''</span> all enemies in his path for <span style="color: #FFEE00;">'''10%'''</span> <span style="color: #FF00FF;">'''of their current health'''</span> and <span style="color: #FFEE00;">'''100%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>.
+:''Zeus can dash for up to <span style="color: #FFEE00;">'''6'''</span> times per attack, dealing <span style="color: #FFEE00;">'''x2'''</span> damage and reducing the cooldown of his next attack by <span style="color: #FFEE00;">'''1.0s'''</span> per additional dash.''
+
+'''Storm Lineage''' - Zeus increases <span style="color: #FFEE00;">'''ALL'''</span> damage dealt by <span style="color: #FFEE00;">'''+1%(up to +25%)'''</span> for every <span style="color: #FFEE00;">'''10'''</span> <span style="color: #FF00FF;">'''current health'''</span> effects applied by a '''Hero''' in the party.(defender skills does NOT contribute to this)
+:''At <span style="color: #FFEE00;">'''100(down to 50)'''</span> stacks, '''Thunderclap And Flash''' gains an additional dash. Thereafter, an additional dash is gained each time stacks are doubled.''
+
+'''Eye Of The Storm''' - Zeus increases all <span style="color: #FF00FF;">'''current health'''</span> effects by <span style="color: #FFEE00;">'''10%(up to 50%)'''</span>.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Zeus SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First top node''' - Zeus requires <span style="color: #FFEE00;">'''50'''</span> less stacks to kickstart additional '''Thunderclap And Flash''' dashes.
+* '''First middle node''' - <span style="color: #FFEE00;">'''+2%'''</span> damage for every <span style="color: #FFEE00;">'''10'''</span> <span style="color: #FF00FF;">'''current health'''</span> effects.
+* '''First bottom node''' - <span style="color: #FFEE00;">'''+2%'''</span> damage for every <span style="color: #FFEE00;">'''10'''</span> <span style="color: #FF00FF;">'''current health'''</span> effects.
+* '''Top path end''' - <span style="color: #FFEE00;">'''+40%'''</span> all <span style="color: #FF00FF;">'''current health'''</span> effects ('''Eye Of The Storm''').
+* '''Bottom path end''' - <span style="color: #FFEE00;">'''+20%'''</span> damage for every <span style="color: #FFEE00;">'''10'''</span> <span style="color: #FF00FF;">'''current health'''</span> effects.
+
+'''Eye Of The Storm''' increases effects relatively: with all nodes a <span style="color: #FFEE00;">'''1%'''</span> <span style="color: #FF00FF;">'''current health'''</span> effect becomes <span style="color: #FFEE00;">'''1.5%'''</span>, not <span style="color: #FFEE00;">'''51%'''</span>.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* '''Storm Lineage''' increases <span style="color: #FFEE00;">'''ALL'''</span> damage dealt, not only his own.
+* Strengthens every <span style="color: #FF00FF;">'''current health'''</span> effect in the party.
+* His dash hits every enemy in its path, and extra dashes shorten his next cooldown.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Needs other heroes that apply <span style="color: #FF00FF;">'''current health'''</span> effects. Without them '''Storm Lineage''' gains stacks very slowly.
+* Takes time to stack at the start of a level.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Zeus SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Zeus Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Cursed King || 1000 {{Icon|Ruby_Resource.png}} || -
+|-
+| Old God || 1000 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

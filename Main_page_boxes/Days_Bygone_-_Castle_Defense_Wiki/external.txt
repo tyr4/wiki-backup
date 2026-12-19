@@ -1,0 +1,13 @@
+{{Main page box/start
+ | title = Links
+}}
+<div class="mp-links columns-2">
+* {{MP link| Youtube      |link=https://www.youtube.com/channel/UCYUS40HlWKWXOBm6H1_QFxg           |image=YoutubeIcon.svg |size=64x64px }}
+* {{MP link| Discord       |link=https://discord.gg/rTnST57tuW    |image=DiscordIcon.svg  |size=64x64px }}
+* {{MP link| Reddit       |link=https://www.reddit.com/r/DaysBygone/ |image=RedditIcon.svg  |size=64x64px }}
+* {{MP link| Facebook      |link=https://www.facebook.com/daysbygone/            |image=FacebookIcon.svg |size=64x64px }}
+* {{MP link| Official site |link=https://frivolition.com/daysbygone
+    |image=WebsiteIcon.svg |size=64x64px}}
+
+</div>
+{{Main page box/end}}<noinclude>[[Category:Main page boxes]]</noinclude><!-- don't edit this line -->

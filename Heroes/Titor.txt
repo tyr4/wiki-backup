@@ -1,0 +1,65 @@
+{{Hero infobox
+|title=Titor
+|image=Titor_Icon.png
+
+|Rarity=World
+|Archetype=Support
+|Labyrinth Element=None
+|Catalysts={{Icon|CursedShackle Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=х10/х61.2T/
+|Attack Speed=2.5s/1.0s/1.0s
+}}
+<!-- TODO: Damage and Attack Speed ( maxed+). -->
+
+Titor is a World hero unlocked in [[Void Continent|Void]]. He is bought in the Void hero shop with Void Tickets {{Icon|TicketVoid Resource.png}}; one Void Ticket gives 5 copies.
+
+Titor is a utility hero: he speeds up the whole game while he is in your party, in every gamemode.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Titor has two abilities, being '''Void Piercer''' and '''Void-Time Continuum'''.
+
+'''Void Piercer''' (Attack) - Titor critically strikes for <span style="color: #FFEE00;">'''100%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>. It is a single projectile that does not pierce.
+
+'''Void-Time Continuum''' (Passive) - Titor increases game speed by <span style="color: #FFEE00;">'''+6%(up to +20%)'''</span>.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Titor_SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''Middle nodes''' - +2% game speed each.
+* '''Top path''' - +4% game speed.
+* '''Bottom path''' - +4% game speed.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Makes everything faster, in every gamemode.
+* In [[Vermillion]], a faster game means more Ghouls spawn during the 90 seconds.
+* Increases idle gains when present on your team
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Takes a party slot without adding damage.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Titor_SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Titor Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Cyborg || 600 {{Icon|Ruby_Resource.png}} || -
+|-
+| Covert Ops || 600 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

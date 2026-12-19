@@ -1,0 +1,75 @@
+{{General infobox
+|title=Ticket Usher
+|image=TicketUsherCollectable.png
+
+|Type=Resource Facility
+|Day Requirement=6000 (Cyber 10)
+|Resource=Tickets {{Icon|Ticket Resource.png}}
+}}
+The Ticket Usher is unlocked after completing [[Cyber]] 10 and is located in the bottom left of the Wasteland.
+
+To activate the Ticket Usher, you'll have to give it a Cyber Core {{Icon|CyberCore Resource.png}}, which will be returned to you once you collect the tickets {{Icon|Ticket Resource.png}}.
+The core can also be locked in to always keep the Ticket Usher active.
+
+At the start, the Ticket Usher will generate 5 tickets {{Icon|Ticket Resource.png}} per hour, and the rate is upgradeable in Book 1 in the [[Tome]] for additional 0.5 tickets {{Icon|Ticket Resource.png}} per upgrade with the spiritual herb {{Icon|SpiritualHerb Catalyst.png}} as payment.
+
+The cost of upgrading the hourly rate is as follows:
+<math>UpgradeCost = 1000 + 200 * CurrentLevel</math>
+
+Further bonus to this upgrade is provided after finishing Days 5, 10 and 15 from [[Dark DLC 1]].
+
+If the hourly rate is upgraded while the usher isn't empty, then the additional tickets are added to the usher immediately.
+
+Collection of the tickets can be done 4 hours after the first activation or the last collection.
+The default capacity is 20 and is upgradeable by increments of 20 for 200 rubies {{Icon|Ruby Resource.png}}, and there is no known max capacity for it at the moment.
+
+'''All the above values excluding the capacity upgrade price and initial collection time are doubled if the user has the Express pack.
+In that case, the EXPRESS word will show near the Ticket Usher title in the Interface.'''
+
+==Usage==
+[[File:TicketUsherInterface.png|thumb|right|Interface of the Ticket Usher]]
+As you can see in the image in the right, the interface shows:
+* How many tickets {{Icon|Ticket Resource.png}} have been generated in the moment since the last collection / activation.
+* The capacity of the ticket usher, and how much time is left until its reached.
+* Hourly generation rate of tickets {{Icon|Ticket Resource.png}}
+
+When the Ticket Usher isn't collectable, the button near the tickets {{Icon|Ticket Resource.png}} generated bar will be red and show how much time is left until collection is available.
+
+Once collection is available, it will switch to a green button with a 'CLAIM' text, which would let you collect the tickets that are in the Ticket Usher.
+
+In the right of the Power row, there's the lock icon which lets you lock the Cyber Core {{Icon|CyberCore Resource.png}} in the Ticket Usher to keep it working after collection.
+
+There's also the option to upgrade the capacity right under it, which costs 200 rubies {{Icon|Ruby Resource.png}} and has is no known max capacity for it at the moment.
+
+==Events==
+Once every 4 weeks, there's an event called '''Ticket Overdrive''', Which starts at the daily reset in Friday.
+
+During the event, the player is given a bonus of up to 5 times the tickets {{Icon|Ticket Resource.png}} when collecting the Ticket Usher, for an accumulated capacity of 24 Hours, meaning the player gets 6 days' worth of tickets {{Icon|Ticket Resource.png}} from the usher in a single day.
+
+This event is extremely powerful if your Ticket Usher is upgraded, because unlike the Ticket Rush event, this event's bonus tickets {{Icon|Ticket Resource.png}} are only capped by your capacity, and not by the amount of tickets it gives.
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.28.0
+| Introduced the Ticket Usher as a new Wasteland facility.
+|-
+| 1.31.0
+|
+*Added Ticket Usher Lock/Unlock mechanic for the Cyber Core.
+*Cyber Core will remain in the Ticket Usher even after claiming Tickets.
+*Changed Ticket Usher Capacity display from Hours to Tickets.
+|-
+| 2.2.0
+| Added the Ticket Overdrive event.
+|-
+| 2.5.0
+| [Bugfix] Fixed Tome displaying the incorrect effect values for Ticket Usher Tickets for players without Express Edition.
+|-
+| 2.6.0
+| Added more levels of Ticket Usher Capacity.
+|-
+|}
+[[category:Wasteland]]

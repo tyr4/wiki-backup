@@ -1,0 +1,208 @@
+{{Hero infobox
+|title=Iseria Greenleaf
+|image=Iseria_Icon.png
+
+|Rarity=World
+|Archetype=Support, Marker
+|Labyrinth Element=None
+|Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|MagicalYarn Catalyst.png}}
+
+|Damage=x1 / x23.6M / x5.87T
+|Attack Speed=2.0s / 0.25s / 0.25s
+}}
+Iseria is unlocked in the fate continent and can be summoned using Fate Tickets {{Icon|TicketFates Resource.png}} when she is on the fate rate up.
+
+She has a niche, yet valuable use of giving you a large damage boost in Labyrinth, during Rewinds, and in Dungeon. Her damage boost is based on her in-game DAMAGE multiplier seen below. She also marks enemies, though her mark doesn't stack with itself, making it incomparable to other marking heroes.
+
+Her damage boost provided by Full Control is strong particularly in rewinds, where she can help a lot when dealing with overpushing or a bad last portal, while also allowing you to push further.
+
+Full control is also useful in dungeon, albeit less so. With her dungeon node, she will give you a very small boost to keys gained when idling with her in the party, and if you're afking dungeon instead, she can help you afk a higher floor than you would otherwise be able to deal with.
+
+<details> 
+<summary> Lore </summary>
+The Dreamer, Iseria Greenleaf is a legendary high elf archer from the Greenleaf family. As a warg, she is able to enter the vessel of another living being and control their actions.
+
+Never look into her eyes, or even worse, let her touch you.
+
+Iseria was one of the original Seven aduenturers recruited by Daryon Devilkin to defeat Dreadmaw. During the battle, things took a turn for the worst and plans had to change. As their last resort, the group decided to seal the beast instead. Iseria warged into Dreadmaw and flew into the Void. She never returned to her body.
+
+Before the historic battle, Iseria left her only daughter in the care of her most trusted friend, the legendary mage Merlin. Merlin kept his oath and hid her identity for centuries.
+
+The last time he saw her, Merlin instructed her to hide her elven ears and disguise as a human boy. On the very same night, the Hidden Leaf was invaded and the elves were massacred. Iseria's daughter carries on her legacy as the last elf.
+</details>
+
+== Abilities & Skills ==
+===Abilities===
+Iseria has three abilities, being Flawless Duet, Hidden Leaf, and Full Control.
+
+'''Flawless Duet''' - Iseria manipulates the sacred weapon Basquias, piloting the blade towards the nearest enemy (Iseria's default attack).
+
+'''Hidden Leaf''' - Enemies touched by Basquias are marked, taking an additional 200% damage for 2.0s. Note this mark does not stack, making it far less powerful than it seems to be.
+<details>
+<summary> Example Video </summary>
+{{#ev:youtube|mppaNpLJPDI|||||start=23&end=33}}
+</details>
+
+'''Full control''' - In the Labyrinth, Iseria possesses the entire party, increasing ALL damage dealt by x1.00/+0
+* The "+0" indicates the number of days of damage Iseria's Full Control provides.
+<details>
+<summary> Example Video </summary>
+{{#ev:youtube|mppaNpLJPDI|||||start=5&end=15}}
+</details>
+
+=== Skills ===
+
+<details> 
+<summary> Skills </summary>
+[[File:iseria SkillsImage copy.png]]
+</details>
+
+Iseria's top middle and bottom middle node both increase Hidden Leaf's mark damage by 400%.
+
+Iseria's middle node allows her Full control buff to work even when she's not equipped in your labyrinth party. Note it only does so in Labyrinth, so Dungeon and Rewind teams will still need her to be in the party, even with her middle node.
+
+Iseria's top end and bottom end node make Full Control active during Rewinds, and during Dungeon, respectively.
+
+It is recommended to go for the top middle node, middle node, and top end node first, because she really is not that useful in dungeon, since you usually idle in Dungeon instead of being AFK, in which case she only provides a negligible boost to keys per minute. On the other end, she is incredibly useful in rewinds, allowing you to reach a higher day without having to worry about your last portal.
+
+NOTE: If you have accidentally picked the wrong path for her, it is recommended to reset her skill tree to pick the top end path, because that node will help a lot when rewinding and will allow you to push further without having to worry about your last portal.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> === 
+
+* With the corresponding node at 10 stars, Iseria can help boost your damage by a large margin if you are struggling to complete your rewinds due to overpushing or a low last portal skip.
+
+* She can give you a "free" clear in a Labyrinth room with her on the team due to her high damage boost (can be made global with her middle node).
+
+=== <span style="color:#ff4444;">Cons</span> ===
+
+* Iseria is useless outside of Labyrinth, Rewinding, and Dungeon. 
+* Requires at least 10 stars to be used in Rewinds.
+
+<details>
+<summary> '''Damage values''' </summary>
+{|class="wikitable"
+! Ascensions
+
+! Amount of days gained
+|-
+|1
+|11
+|-
+|2
+|22
+|-
+|3
+|33
+|-
+|4
+|43
+|-
+|5
+|54
+|-
+|6
+|65
+|-
+|7
+|76
+|-
+|8
+|87
+|-
+|9
+|98
+|-
+|10
+|108
+|-
+|11
+|130
+|-
+|12
+|158
+|-
+|13
+|191
+|-
+|14
+|227
+|-
+|15
+|265
+|-
+|16
+|304
+|-
+|17
+|343
+|-
+|18
+|382
+|-
+|19
+|421
+|-
+|20
+|460
+|-
+|21
+|460 (Dark star ascensions do not give heroes any damage benefit)
+|}
+</details>
+=== Should I Summon Iseria? ===
+
+If you find yourself struggling to finish rewinds, and need an extra damage boost, then get her to 10 stars (41 Fate Tickets). Otherwise, while you should still get her to 10 stars, you can focus on the other three fate heroes first.
+
+=== For those considering 15 stars: ===
+As the other end node only applies her damage boost in Dungeon, it is not important to get it at all, meaning you should just upgrade Iseria periodically, when rewinding gets tougher for you, as the boost to her damage multiplier and Full Control ability will help a lot.
+
+
+=== Hero Team ===
+
+Iseria {{Icon|Iseria_Icon.png}} , [[Eleanor]] {{Icon|Eleanor_Icon.png}} 🟢 🟢 🟢 🟢 
+
+Slot her into your rewinding team if you struggle with the last portal.
+At 15 stars or above, you may also slot her into your Dungeon team for the same damage boost as well, or into your Idle team for a small boost to key gain.
+
+== Skins ==
+
+<details> 
+<summary> Skins </summary>
+[[File:iseria_SkinsImage.png]]
+
+</details>
+
+{| class="wikitable"
+|+ Iseria Skins
+|-
+! Skin Name !! Ruby Cost
+|-
+| Princess || 800 {{Icon|Ruby_Resource.png}}
+|-
+| Santa || 800 {{Icon|Ruby_Resource.png}}
+|}
+
+==Lore==
+TBC
+
+==Changelog==
+{| class="wikitable"
+! Game Version
+! Content
+|-
+| 1.39.0
+| Introduced Iseria as the second labyrinth hero in the game.
+|-
+| 2.0
+|
+* Now shows how much DPS Score/Days her buff increases in Full Control's tooltip.
+* Middle node now activates Full Control in every Labyrinth Room.
+|-
+| 2.2.0
+| Added the Princess Iseria skin
+|-
+| 2.7.0
+| Added the Santa Iseria skin
+|}
+[[category:Heroes]]

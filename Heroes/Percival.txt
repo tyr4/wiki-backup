@@ -1,0 +1,77 @@
+{{Hero infobox
+|title=Percival
+|image=Percival_Icon.png
+
+|Rarity=World
+|Archetype=Support
+|Labyrinth Element=<span style="color: #FF00FF;">'''Lightning'''</span>
+|Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
+
+|Damage=x16 / x1.53aa /
+|Attack Speed=5.0s / 0.5s /
+}}
+<!-- TODO: Labyrinth Element, maxed+ Damage and Attack Speed. -->
+Percival is a World hero unlocked in [[Void Continent|Void]]. He is bought in the Void hero shop with Void Tickets {{Icon|TicketVoid Resource.png}}; one Void Ticket gives 5 copies.
+
+Percival deals <span style="color: #FF00FF;">'''current health'''</span> damage and slows everything he hits, which makes him a great stacker for [[Zeus]] {{icon|Zeus Icon.png}} and [[Joan of Arc]] {{icon|Joan of Arc Icon.png}}. He also critically strikes knocked-up enemies.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Percival has three abilities, being '''Void Maneuver''', '''Humanity's Holy Grail''' and '''Wings Of Freedom'''.
+
+'''Void Maneuver''' - Percival lunges in a straight line, dealing damage to all enemies in his path (the hitbox is almost two Defenders wide). If he hits at least one enemy, he recasts Void Maneuver at the end of the line. If not, he lunges back to his original position.
+
+'''Humanity's Holy Grail''' - Percival deals an additional <span style="color: #FFEE00;">'''1%(up to 10%)'''</span> <span style="color: #FF00FF;">'''of their current health'''</span> as damage to enemies hit, and slows them by <span style="color: #FFEE00;">'''40%(up to 60%)'''</span> for 5.0s.
+
+'''Wings Of Freedom''' - Percival critically strikes knocked-up enemies for <span style="color: #FFEE00;">'''1000%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> and extends the knock-up duration by 1.0s.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Percival SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First two nodes''' - +10% slow each.
+* '''Third node''' - +3% <span style="color: #FF00FF;">'''current health'''</span> damage.
+* '''Top path''' - +3% <span style="color: #FF00FF;">'''current health'''</span> damage.
+* '''Bottom path''' - +3% <span style="color: #FF00FF;">'''current health'''</span> damage.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Current health damage plus a slow on every hit: stacks [[Zeus]] {{icon|Zeus Icon.png}} and [[Joan of Arc]] {{icon|Joan of Arc Icon.png}} very well.
+* Keeps recasting Void Maneuver as long as he hits something.
+* Wings Of Freedom pairs with knock-ups from [[Garp]] {{icon|Garp Icon.png}} or the Updraft spell.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* His current health damage does nothing in gamemodes where it is disabled, such as [[Cyber]] and [[The Fates#Vermillion|Vermillion]].
+
+=== Recommended Path ===
+Both end paths give the same bonus, so take either; the first two nodes are worth it only if you want a stronger slow.
+
+=== Hero Teams ===
+
+===== Campaign =====
+Percival {{icon|Percival_Icon.png}} [[Zeus]] {{icon|Zeus_Icon.png}} 🟢🟢🟢🟢
+
+Percival {{icon|Percival_Icon.png}} [[Joan of Arc]] {{icon|Joan of Arc_Icon.png}} 🟢🟢🟢🟢
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Percival SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Percival Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Captain || 600 {{Icon|Ruby_Resource.png}} || -
+|-
+| Devilman || 600 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

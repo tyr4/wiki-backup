@@ -1,0 +1,8 @@
+{{General infobox
+|title=Void Continent
+|image=VoidContinent_Icon.png
+
+|Type=Location
+|Day Requirement=18250
+}}
+[[category:Void Continent]]
