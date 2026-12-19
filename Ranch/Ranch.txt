@@ -11,7 +11,7 @@
 
 The Ranch is unlocked at day 500 and is accessible through the [[World Map]].
 
-Here you can walk around, pick one of 10 starter available pets, buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with your unlocked pets.
+Here you can walk around, pick one of 10 available starter pets, buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with your unlocked pets.
 
 ==NPCs==
 
@@ -23,7 +23,7 @@ Here you can walk around, pick one of 10 starter available pets, buy additional 
 
 ===Reek===
 
-Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available in the Ranch. Currently, he is a dialogue only NPC with 5 lines of dialogue that activate one after the other when interacting with him. Note the following lines of dialogue only trigger once you've chosen a pet:
+Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available in the Ranch. Currently, he is a dialogue-only NPC with 5 lines of dialogue that activate in a sequence when interacting with him. Note the following lines of dialogue only trigger after you've chosen a pet:
 
 {|class="wikitable"
 
@@ -51,28 +51,27 @@ Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available i
 
 ===Manifest===
 
-The '''Manifest''' is a cartwheel next to Reek {{Icon|Farmer_Npc.png}}. Interacting with it opens the '''Manifest''' menu, which allows you obtain Hay by sending resources to different locations. Currently, the only available location is the '''Graveyard''' which requires shipments of Fossils {{Icon|Fossil_Resource.png}}.
+The '''Manifest''' is a cartwheel located next to Reek {{Icon|Farmer_Npc.png}}. Interacting with it opens the '''Manifest''' menu, which allows you obtain to Hay by sending resources to different locations. Currently, the only available location is the '''Graveyard''' which requires shipments of Fossils {{Icon|Fossil_Resource.png}}.
 
-The first '''Graveyard''' shipment costs 10.00K Fossils {{Icon|Fossil_Resource.png}}, with every subsequent shipment costing 10 times as much as the previous. Each shipment rewards you with 1 Hay.
+The first '''Graveyard''' shipment costs 10.00K Fossils {{Icon|Fossil_Resource.png}}, with every subsequent shipment costing 10 times as much as the previous price. Each shipment rewards you with 1 Hay.
 
 Note that more manifest locations are planned in the future, as more pets come out.
 
 ===Shopkeeper===
 
-The '''Shopkeeper''' is an NPC located next to Reek {{Icon|Farmer_Npc.png}}. Interacting with him opens the '''Pet Shop''', where you can buy pets for Hay.
-If you've bought all the pets in the '''Pet Shop''', the Shopkeeper will display the dialogue: "You've adopted every pet I have! Come back later for new ones."
+The '''Shopkeeper''' is an NPC located next to Reek {{Icon|Farmer_Npc.png}}. Interacting with him opens the '''Pet Shop''', where you can buy pets for Hay. If you've bought all the pets in the '''Pet Shop''', the Shopkeeper will display the dialogue: "You've adopted every pet I have! Come back later for new ones."
 
 ==Pets==
 
 [[File:Ranch_PickPet.png|thumb|right|The "Pick a Starter" menu reserved for picking 1 of the 10 basic pets.]]
 
-When initially entering the Ranch and clicking the "Pets" menu, you will be presented with the option to pick one pet out of 10 different pets, 5 cats and 5 dogs.
+When initially entering the Ranch and clicking the "Pets" menu, you will be presented with the option to pick one option out of 10 different starter pets, five cats and five dogs.
 
-You can also get pets from the Shopkeeper; taming them costs 1 hay and they can be upgraded up to 4 times with each level costing 1 hay (max level being 5). Currently, the only shopkeeper pet you can purchase is the Rabbit.
+You can also get pets from the Shopkeeper; taming them costs 1 hay and they can be upgraded, with each level costing 1 hay up to a maximum level of five. The only shopkeeper pet currently purchasable is the Rabbit.
 
-Lastly, there are also seasonal pets; The only one that currently exists is the '''Reindeer''' pet, which is obtainable during the [[Christmas Event]].
+Lastly, there are seasonal pets, being acquired during special events. The only one that currently exists is the '''Reindeer''' pet, which is obtainable during the [[Christmas Event]].
 
-You may also give your pets a name; doing so for the first time is free, and each subsequent name change will cost 200 Rubies {{Icon|Ruby Resource.png}}.
+You may also give your pets a name, after which each subsequent name change will cost 200 Rubies {{Icon|Ruby Resource.png}}.
 
 
 ===List of available pets=== 
@@ -191,11 +190,11 @@ You may also give your pets a name; doing so for the first time is free, and eac
 
 ===Pet Closeness Levels and animations===
 
-Once you pick a pet, you'll be able to earn Pet Closeness {{Icon|PetCloseness Resource.png}}. Note this is '''NOT''' the Amity resource {{Icon|Amity Resource.png}}, but a different one reserved for pets.
+Once you pick a pet, you'll be able to earn Pet Closeness {{Icon|PetCloseness Resource.png}}. Note that this is '''NOT''' the Amity resource {{Icon|Amity Resource.png}}, but a different one reserved for pets.
 
-You get Pet Closeness {{Icon|PetCloseness Resource.png}} passively while playing the game, at a rate of 1 point per minute. Note you have to be in an active to earn these points; Idling in the main menu, staying at the defeat/complete screen of a gamemode, or [[Idling]] will not grant you Pet Closeness {{Icon|PetCloseness Resource.png}}. 
+You get Pet Closeness {{Icon|PetCloseness Resource.png}} passively while playing the game, at a rate of 1 point per minute. Note that you must be "active" to earn these points; sitting in the main menu, staying at the defeat/complete screen of a gamemode, or [[Idling]] will NOT grant you Pet Closeness {{Icon|PetCloseness Resource.png}}. 
 
-Note that pet levels do '''NOT''' increase the effects of pets, if they have any. They are purely cosmetic.
+Note that pet levels do '''NOT''' increase the effects of pets, that have them and are purely cosmetic.
 
 
 {|class="wikitable"
@@ -246,20 +245,20 @@ Note that pet levels do '''NOT''' increase the effects of pets, if they have any
 
 ===Obtaining Hay===
 
-Because there is currently only one location being the '''Graveyard''', getting 5 Hay to max out the Rabbit pet costs 111 million Fossils {{Icon|Fossil_Resource.png}}. You shouldn't aim to get the pet maxed as soon as possible, instead opting to get it one Hay at a time, whenever you can comfortably afford the shipment:
+Because there is currently only one shipment destination,  that being the '''Graveyard''', getting 5 Hay to max out the Rabbit pet costs a total of 111 million Fossils {{Icon|Fossil_Resource.png}}. You shouldn't aim to get the pet maxed out as soon as possible, instead opting to get it one Hay at a time, whenever you can comfortably afford the shipment:
 
-* The first Hay should be obtained around days 3000-4000, once you've gotten your tier 11 damage '''[[Runes]]'''; while you can afford it earlier than that  you're much better off focusing on your '''[[Runes]]''' as '''[[Runes#Unleashes|Unleashes]]''' will help you progress immensely, and 4% more Keys {{Icon|Key_Resource.png}} won't make that big of a difference.
+* The first Hay should be obtained around days 3000-4000, once you've obtained tier 11 damage '''[[Runes]]'''; although you can afford it earlier than that you're much better off focusing on your '''[[Runes]]''', as '''[[Runes#Unleashes|Unleashes]]''' will help you progress immensely, and 4% more Keys {{Icon|Key_Resource.png}} won't make that big of a difference.
 
-* The second Hay should be obtained around days 7000-8000; By that point you should be able to get the 100k Fossils {{Icon|Fossil_Resource.png}} required from 3 nightmares.
+* The second Hay should be obtained around days 7000-8000; By that point you should be able to obtain the 100k Fossils {{Icon|Fossil_Resource.png}} required from 3 nightmares.
 
 * The third Hay should be obtained around day 19000, with the help of some Fossil {{Icon|Fossil_Resource.png}} boosting '''[[Void#Augments|Void Augments]]''', '''All Fossils''' and '''Nightmare Fossils'''.
 
-* The fourth Hay can be obtained around days 22000-23000 once you've beat [[Void 100]] and have maxed the '''All Fossils''' and '''Nightmare Fossils''' augments, but you should delay it to around the same time as the 5th Hay (Post day 36500) if your '''[[Runes]]''' are behind your '''[[Runes#Unleashes|Unleashes]]'''.
+* The fourth Hay can be obtained around days 22000-23000 once you've beaten [[Void 100]] and have maxed the '''All Fossils''' and '''Nightmare Fossils''' augments, but you should delay it to around the same time as the 5th Hay (Post day 36500) if your '''[[Runes]]''' are behind your '''[[Runes#Unleashes|Unleashes]]'''.
 
 * The fifth Hay should be obtained after you have gotten your 3 damage '''[[Runes]]''' to V7 (void 7), since you'd be done with unleashes for a while after that, and by that point the shipment shouldn't take you more than 3 '''[[Expedition#Nightmare|Nightmare]]''' runs to complete.
 ===Miscellaneous===
 
-Make sure you give your pets names you won't end up regretting, as paying the 200 Ruby {{Icon|Ruby Resource.png}} rename price is not recommended.
+Make sure to give your pets names you won't end up regretting, as paying the 200 Ruby {{Icon|Ruby Resource.png}} rename fee is not recommended.
 
 ==Changelog==
 
@@ -273,7 +272,7 @@ Make sure you give your pets names you won't end up regretting, as paying the 20
 |v2.11.1
 |Added the Pet shop, the Rabbit, hay, the Manifest and the Graveyard location. 
 
-You can now see other player's pets when travelling to Continents.
+You can now see other player' pets when travelling to Continents.
 
 The world map has been updated with a banner for the Ranch area on the map.
 |}
