@@ -1,0 +1,203 @@
+Welcome to the Book of Heroes. Each page will take you to a brief guide discussing how to use each hero. If you would like to make any changes to these pages, please join the official Days Bygone Discord to join the official discussion channel.
+
+== Common Heroes ==
+<div class="mp-links columns-4">
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Tristan<br><small>Knight of Honor</small></div>
+|link=Tristan
+|image=Tristan_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Hank<br><small>The Cowardly Goblin</small></div>
+|link=Hank
+|image=HankEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Paul<br><small>The Slayer</small></div>
+|link=Paul
+|image=PaulEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Gwen<br><small>Student of Wizardy</small></div>
+|link=Gwen
+|image=Gwen_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Job<br><small>Lightning Mage</small></div>
+|link=Job
+|image=JobEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Fred<br><small>The Mysterious Knight</small></div>
+|link=Fred
+|image=FredEvo_Icon.gif      
+|size=92px}}
+</div>
+==Rare Heroes==
+<div class="mp-links columns-4">
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Arthur<br><small>DESCRIPTION</small></div>
+|link=Arthur
+|image=ArthurEvo_Icon.gif
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Cherry<br><small>DESCRIPTION</small></div>
+|link=Cherry
+|image=CherryEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Chandler<br><small>Unstoppable Force</small></div>
+|link=Chandler
+|image=Chandler_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Cusack<br><small>Immovable object</small></div>
+|link=Cusack
+|image=Cusack_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Greg<br><small>DESCRIPTION</small></div>
+|link=Greg
+|image=GregEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Pike<br><small>DESCRIPTION</small></div>
+|link=Pike
+|image=Pike_Icon.png      
+|size=92px}}
+</div>
+==Epic Heroes==
+<div class="mp-links columns-4">
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Elaine<br><small>DESCRIPTION</small></div>
+|link=Elaine
+|image=Elaine_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Eleanor<br><small>DESCRIPTION</small></div>
+|link=Eleanor
+|image=Eleanor_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Esther<br><small>DESCRIPTION</small></div>
+|link=Esther
+|image=Esther_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Garp<br><small>Hero of the Village</small></div>
+|link=Garp
+|image=Garp_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Maximus<br><small>DESCRIPTION</small></div>
+|link=Maximus
+|image=Maximus_Icon.png     
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Zare<br><small>DESCRIPTION</small></div>
+|link=Zare
+|image=ZareEvo_Icon.gif      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Griflet<br><small>King Arthur's Squire</small></div>
+|link=Griflet
+|image=Griflet_Icon.png      
+|size=92px}}
+</div>
+==Legendary Heroes==
+<div class="mp-links columns-4">
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Cain<br><small>DESCRIPTION</small></div>
+|link=Cain
+|image=Cain_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Clarissa<br><small>Heavy Bells</small></div>
+|link=Clarissa
+|image=Clarissa_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Dark Merlin<br><small>Legend Beyond Redemption</small></div>
+|link=Dark Merlin
+|image=Dark Merlin_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Dash<br><small>A Superhero</small></div>
+|link=Dash
+|image=Dash_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Dewitt<br><small>Grandpa Icicle</small></div>
+|link=Dewitt
+|image=Dewitt_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Elden<br><small>The best thunder caster</small></div>
+|link=Elden
+|image=Elden_Icon.png     
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">King Arthur<br><small>DESCRIPTION</small></div>
+|link=King Arthur
+|image=King Arthur_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Lilibeth<br><small>DESCRIPTION</small></div>
+|link=Lilibeth
+|image=Lilibeth_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Lilith<br><small>DESCRIPTION</small></div>
+|link=Lilith
+|image=Lilith_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Luna<br><small>DESCRIPTION</small></div>
+|link=Luna
+|image=Luna_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Merlin<br><small>The Morning Star</small></div>
+|link=Merlin
+|image=Merlin_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Mikhail<br><small>Survivor of the Demon War</small></div>
+|link=Mikhail
+|image=Mikhail_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Nero<br><small>Leader of the 4 Dark Clans</small></div>
+|link=Nero
+|image=Nero_Icon.png     
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Roland<br><small>The Strongest</small></div>
+|link=Roland
+|image=Roland_Icon.png      
+|size=92px}}
+</div>
+
+==World Heroes==
+<div class="mp-links columns-4">
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Boreas<br><small>The Night King</small></div>
+|link=Boreas
+|image=Boreas_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Iseria<br><small>The Dreamer</small></div>
+|link=Iseria
+|image=Iseria_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Joan of Arc<br><small>Leader of the Dawn Order</small></div>
+|link=Joan of Arc
+|image=Joan of Arc_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Zeus<br><small>The Honored One</small></div>
+|link=Zeus
+|image=Zeus_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Ophelia<br><small>Head Recruiter of the Dawn Order</small></div>
+|link=Ophelia
+|image=Ophelia_Icon.png     
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Orsted<br><small>The Tormentor</small></div>
+|link=Orsted
+|image=Orsted_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Abel<br><small>DESCRIPTION</small></div>
+|link=Abel
+|image=Abel_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Bellona<br><small>Queen of the Dark Elves</small></div>
+|link=Bellona
+|image=Bellona_Icon.png
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Daryon Devilkin<br><small>The Dishonored One</small></div>
+|link=Daryon Devilkin
+|image=Daryon Devilkin_Icon.png    
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Harrow<br><small>Leader of the Voidlings</small></div>
+|link=Harrow
+|image=Harrow_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Morgan Le Fay<br><small>DESCRIPTION</small></div>
+|link=Morgan Le Fay
+|image=MorganLeFay_Icon.png     
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Percival<br><small>Captain of the Void Corps.</small></div>
+|link=Percival
+|image=Percival_Icon.png      
+|size=92px}}
+* {{MP link| 1=<div style="text-align: center; line-height: 1.2;">Titor<br><small>The First Soldier</small></div>
+|link=Titor
+|image=Titor_Icon.png     
+|size=92px}}
+</div>
+[[category:Heroes]]

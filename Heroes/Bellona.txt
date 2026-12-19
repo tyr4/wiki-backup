@@ -1,0 +1,71 @@
+{{Hero infobox
+|title=Bellona
+|image=Bellona_Icon.png
+
+|Rarity=World
+|Archetype=DPS/Support
+|Labyrinth Element=None
+|Catalysts={{Icon|CursedShackle Catalyst.png}} {{Icon|TwistedFang Catalyst.png}}
+
+|Damage=x10 / x1.91aa /
+|Attack Speed=6.5s / 6.5s /
+}}
+<!-- TODO:  maxed+ Damage and Attack Speed -->
+Bellona is unlocked in the Dark continent and can be summoned using dark tickets {{Icon|TicketDark Resource.png}} when she is in the dark banner rate-up. Beloona is Dark hero: only one Dark hero ([[Abel]], [[Bellona]], [[Daryon Devilkin]]) can be in the party at a time.
+
+Bellona feeds on your health: every attack consumes part of your current health, and every bit of health consumed gives the party more damage.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Bellona has three abilities, being '''Hemoplague''', '''Transfusion''' and '''Blood Art'''.
+
+'''Hemoplague''' - Bellona critically strikes enemies in a few random small areas for <span style="color: #FFEE00;">'''100%'''</span> <span style="color: #e50505;">'''of your critical damage'''</span>. Its damage depends on your current health. 
+
+'''Transfusion''' - Every attack, Bellona consumes <span style="color: #FFEE00;">'''30%'''</span> of your current health.
+
+'''Blood Art''' - Bellona increases damage by <span style="color: #FFEE00;">'''+5%(up to +25%)'''</span> for every 100 health consumed, up to a maximum of <span style="color: #FFEE00;">'''5000'''</span> stacks.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Bellona SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''First node of every path''' - +1 attack area.
+* '''Top path''' - +20% damage per Blood Art stack.
+* '''Bottom path''' - Blood Art's effect is doubled at 10, 100 and 1000 stacks (x8 in total).
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* With healers ([[Roland]] {{icon|Roland Icon.png}}, [[Clarissa]] {{icon|Clarissa Icon.png}}, [[Griflet]] {{icon|Griflet Icon.png}}+[[King Arthur]] {{icon|King_Arthur Icon.png}}) she can keep consuming health and stack Blood Art up to its cap. The 5000 stack cap was added because these combos stacked without limit.
+* Consuming health also counts as lost health for the [[World Tree]] node '''Astaroth's Curse'''.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Only one Dark hero can be in the party, so she competes with [[Abel]] {{icon|Abel Icon.png}} and [[Daryon Devilkin]] {{icon|Daryon Devilkin Icon.png}}.
+* Without healing, consuming 30% of your current health every attack is risky. And with weak heals she will constantly hold your base on low HP.
+
+=== Hero Teams ===
+
+===== Campaign =====
+Bellona {{icon|Bellona_Icon.png}} [[Ophelia]] {{icon|Ophelia_Icon.png}} [[Clarissa]] {{icon|Clarissa_Icon.png}} 🟢🟢🟢
+
+Bellona consumes health, Clarissa and Ophelia's Healing Spring turn the healing back into damage stacks.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Bellona SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Bellona Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Maiden || 600 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]

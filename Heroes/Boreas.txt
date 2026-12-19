@@ -1,0 +1,102 @@
+{{Hero infobox
+|title=Boreas Verglas
+|image=Boreas_Icon.png
+
+|Rarity=World
+|Archetype=Support, Crowd Control
+|Labyrinth Element=<span style="color: #5cb1d9;">'''Ice'''</span>
+|Catalysts={{Icon|TwistedFang Catalyst.png}} {{Icon|AzureBead Catalyst.png}}
+
+|Damage=x3 / x547T /
+|Attack Speed=10.0s / 10.0s /10.0s
+}}
+<!-- TODO: Labyrinth Element, maxed+ Damage and Attack Speed, where Boreas is unlocked. -->
+
+Boreas Verglas is a world Hero unlocked in the Labyrinth of the Fates continent. He is a damage support and crowd control enchancing Hero.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Boreas has three abilities, being '''Ice Edge''', '''Absolute Zero''' and '''The Night King'''.
+
+'''Ice Age''' - For 10.0s, all freezes last <span style="color: #FFEE00;">'''10%(up to 50%)'''</span> longer and become uncleansable.
+
+'''Absolute Zero''' - After Ice Edge ends, Boreas critically strikes ALL enemies on the battlefield for <span style="color: #FFEE00;">'''1%(up to 10%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> for every enemy frozen during Ice Edge, up to <span style="color: #FFEE00;">'''1000%'''</span>.
+
+'''The Night King''' - Boreas increases ALL damage by <span style="color: #FFEE00;">'''+2%(up to +10%)'''</span> per stack. He gains a stack for every <span style="color: #FFEE00;">'''25s(down to 5s)'''</span> of freeze applied by Heroes (spells do not count). During Ice Edge he also gains a stack for every <span style="color: #FFEE00;">'''250s(down to 50s)'''</span> of freeze applied by spells.
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Boreas SkillsImage.png|class=responsive-image]]
+</details>
+
+* '''Top/Bottom middle nodes''' - +20% freeze duration during Ice Edge.
+* '''Middle node''' - +9% critical damage per frozen enemy (Absolute Zero).
+* '''Bottom path''' - +8% damage per Night King stack.
+* '''Top path''' - Night King needs 20s less freeze from Heroes and 200s less from spells per stack.
+
+== Lore ==
+[[File:BORS LOORE.png|thumb]]
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* His Ice Age offers great CC for sentinels.
+* Good support hero for freeze dps heroes.
+* A core hero in [[Cyber]].
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Requires a dedicated freeze hero ( [[Dewitt]] {{icon|Dewitt Icon.png}}, [[Maximus]] {{icon|Maximus Icon.png}}, [[Luna]] {{icon|Luna Icon.png}}) to get stacks at a decent rate.
+* Mediocre solo stacking capability.
+
+=== Recommended Path ===
+
+==== Top > Bottom ====
+Both paths are almost identical in effect though Top is marginally better.
+
+=== Hero Teams ===
+
+===== Campaining =====
+{{icon|Boreas_Icon.png}}{{Icon|Maximus Icon.png}}/{{icon|Luna Icon.png}}/{{icon|Dewitt Icon.png}}🟢🟢🟢🟢
+
+Boreas can be a great damage and crowd control support hero early on, especially with maximus, being able to fit on many teams, although later he generally gets swapped out and is only really used in freeze DPS teams.
+
+===== Vermilion =====
+Don't bother, unless freeze DPS in which case he is useable, though you might get better results with Orsted depending on your mana.
+
+===== Void =====
+{{icon|Boreas_Icon.png}}🟢🟢🟢🟢🟢
+
+Generally outclassed by other options, worth considering if you are Luna or Dewwit DPS and Zeus, Elden and Dash are all more than 1 ascension behind and thus no better void DPS options are available, even then there are better support options.
+
+===== Expedition =====
+{{icon|Boreas_Icon.png}}🟢🟢🟢🟢🟢
+
+Boreas is on of the few uncapped stackers, as well as providing great CC making him a great option for expedition pushing as well as early galatine Nightmares.
+
+===== Cyber =====
+{{icon|Boreas_Icon.png}} {{icon|Gwen_Icon.png}} {{icon|Saul_Icon.png}} 🟢🟢🟢
+
+Boreas' Ice age allows for a great deal of extra stalling towards the end of the fight as well as providing excellent damage with his stacks.
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Boreas SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Boreas Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Bloodmoon || 1000 {{Icon|Ruby_Resource.png}} || -
+|}
+
+== Trivia ==
+
+* The weapon he is wielding is called the Fairfrozen, remaining as a heirloom of the Verglas family. This is provable by its appearance as [[Dewitt]] {{icon|Dewitt Icon.png}}'s artifact.
+
+[[category:Heroes]]
