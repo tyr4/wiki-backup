@@ -1,0 +1,99 @@
+{{Hero infobox
+|title=Abel
+|image=Abel_Icon.png
+
+|Rarity=World
+|Archetype=Support/DPS
+|Labyrinth Element=None
+|Catalysts={{Icon|AncientRoot Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
+
+|Damage=x10 / x36.3T / x31.6ab
+|Attack Speed=2.0s / 0.5s / 0.5s
+}}
+<!-- TODO: maxed+ Damage and Attack Speed. -->
+
+Abel is a World hero unlocked on the [[Dark Continent]] (Day 8000). He is a Dark hero: only one Dark hero ([[Abel]], [[Bellona]], [[Daryon Devilkin]]) can be in the party at a time.
+
+== Abilities and Skills ==
+
+=== Abilities ===
+
+Abel has three abilities, being '''Wavering Cleave''', '''Death Dance''' and '''Harbinger'''.
+
+'''Wavering Cleave''' - Abel releases a piercing slash from his position, slightly taller than the Defender, that critically strikes for <span style="color: #FFEE00;">'''100%(up to 1000%)'''</span> <span style="color: #e50505;">'''of your critical damage'''</span> depending on how close the enemy is. Enemies that are too far away are not critically struck.
+
+'''Death Dance''' - Abel increases ALL damage by <span style="color: #FFEE00;">'''+10%(up to +50%)'''</span> for every hit your base receives. Dodged hits also count.
+
+'''Harbinger''' - Abel turns all non-Siege mobs into '''Fallen Angels''' (Siege mobs). Only works on mobs that can be polymorphed: Ghouls, Void Boars and [[Cyber]] drones are not affected. During rewinds he doesn't morph non-Siege mobs into '''Fallen Angels'''. 
+
+=== Skills ===
+
+<details>
+<summary> Skills </summary>
+[[File:Abel SkillsImage.png|class=responsive-image]]
+</details>
+
+Abel's skill tree is shaped like a flower:
+* '''First node''' - x1.5 damage.
+* '''7 nodes''' - x2 damage each.
+* '''4 nodes''' - +3% rewards from Fallen Angels and Keymothers each.
+* '''1 node''' - +900% critical damage.
+* '''1 node''' - Death Dance gives +40% more damage per hit.
+* '''1 node''' - x50 damage at 50 Death Dance stacks.
+
+== Strategies ==
+=== <span style="color:#00ff88;">Pros</span> ===
+* Death Dance stacks from every hit your base receives, including dodged ones, and has no stack cap.
+* Great synergy with the [[Dark Continent|Inverted Spear of Hell]] {{icon|InvertedSpearOfHell Icon.png}}: its +100% dodge window lets you take hits for free, and Abel can reach around 1000 stacks before it runs out.
+* Harbinger turns small mobs into Fallen Angels, so heroes that only critically strike Siege mobs and bosses, such as [[Dash]] {{icon|Dash Icon.png}}, can work as solo dps.
+
+=== <span style="color:#ff4444;">Cons</span> ===
+* Only one Dark hero can be in the party, so he competes with [[Bellona]] {{icon|Bellona Icon.png}} and [[Daryon Devilkin]] {{icon|Daryon Devilkin Icon.png}}.
+* Harbinger hurts heroes that need regular mobs: [[Elden]] {{icon|Elden Icon.png}} stacks [[Zeus]] {{icon|Zeus Icon.png}} worse, and [[Merlin]] {{icon|Merlin Icon.png}} cannot critically strike Siege mobs without his artifact.
+* Needs your base to get hit to stack.
+
+=== Is Abel good as a support? ===
+Yes. Death Dance is one of the strongest damage buffs in the game, and Harbinger makes him a key partner for [[Dash]] {{icon|Dash Icon.png}}. His own Wavering Cleave also deals good damage to enemies close to your wall.
+
+=== Is Abel good as a DPS? ===
+
+=== NO ===
+
+=== Recommended Path ===
+x50 at 50 stacks>+40% per stack> loot nodes.
+
+=== Hero Teams ===
+
+===== Campaign =====
+Abel {{icon|Abel_Icon.png}} [[Dash]] {{icon|Dash_Icon.png}} 🟢🟢🟢🟢
+
+Harbinger turns the small mobs into Siege mobs, so Dash can critically strike everything.
+
+===== Vermilion =====
+Abel {{icon|Abel_Icon.png}} 🟢🟢🟢🟢🟢
+
+Ghouls are not affected by Harbinger, but their hits on your base still stack Death Dance. Letting Ghouls build up while the Inverted Spear of Hell dodge window is active gives a lot of free stacks.
+
+===== Cyber =====
+Abel {{icon|Abel_Icon.png}} 🟢🟢🟢🟢🟢
+
+Harbinger does not work on Cyber machines, but drones hitting your base stack Death Dance while you wait for the Trojan.
+
+===== Void =====
+Not recommended
+
+== Skins ==
+<details>
+<summary> Skins </summary>
+[[File:Abel SkinsImage.png|class=responsive-image]]
+</details>
+
+{| class="wikitable"
+|+ Abel Skins
+|-
+! Skin Name !! Ruby Cost !! Event Cost
+|-
+| Arclight || 1000 {{Icon|Ruby_Resource.png}} || -
+|}
+
+[[category:Heroes]]
