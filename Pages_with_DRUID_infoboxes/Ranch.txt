@@ -9,9 +9,9 @@
 
 
 
-The Ranch is unlocked at day 500 and is accessible through the [[World Map]].
+The Ranch is unlocked on day 500 and is accessible through the [[World Map]].
 
-Here you can walk around, pick one of 10 available starter pets, buy additional pets from the Shopkeeper and see the amount of closeness {{Icon|PetCloseness Resource.png}} you have with your unlocked pets.
+Here you can walk around, pick one of 10 available starter pets, buy additional pets from the Shopkeeper and see how much Pet closeness {{Icon|PetCloseness Resource.png}} you have with your unlocked pets.
 
 ==NPCs==
 
@@ -23,7 +23,7 @@ Here you can walk around, pick one of 10 available starter pets, buy additional 
 
 ===Reek===
 
-Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available in the Ranch. Currently, he is a dialogue-only NPC with 5 lines of dialogue that activate in a sequence when interacting with him. Note the following lines of dialogue only trigger after you've chosen a pet:
+Reek the Farmer {{Icon|Farmer_Npc.png}} is one of two NPCs currently available in the Ranch. Currently, he is a dialogue-only NPC with five lines of dialogue that activate in a sequence when interacting with him. Note that the following lines of dialogue only trigger after you've chosen a pet:
 
 {|class="wikitable"
 
@@ -238,8 +238,11 @@ Note that pet levels do '''NOT''' increase the effects of pets, that have them a
 |6000 {{Icon|PetCloseness Resource.png}}
 | {{Icon|x.png}}
 |-
+|Close Friends
+|12000 {{Icon|PetCloseness Resource.png}}
+| {{Icon|x.png}}
+|-
 |}
-
 
 ==Strategy Guides==
 

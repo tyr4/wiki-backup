@@ -54,8 +54,7 @@ The book currently has three chapters. Chapter 1 unlocks at day 9125, chapter 2 
 |-
 | 3-3 || '''The Void Continent''' || +1 Void Starforce || Void Tickets {{Icon|TicketVoid_Resource.png}} || {{Icon|X.png}}
 |-
-| 3-4 || '''The Dark Scrolls''' || +1 Dark Starforce || Scrolls
-{{Icon|Scroll_Resource.png}} || {{Icon|X.png}}
+| 3-4 || '''The Dark Scrolls''' || +1 Dark Starforce || Scrolls {{Icon|Scroll_Resource.png}} || {{Icon|X.png}}
 |}
 
 
