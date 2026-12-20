@@ -2,7 +2,7 @@
 |title=Tristan
 |image=Tristan_Icon.png
 
-|Rarity=Common
+|Rarity=<span class="common-gradient"> Common </span>
 |Archetype=Support
 |Labyrinth Element=<span style="color: #FFFF00;">'''Light'''</span>
 |Catalysts={{Icon|RoyalHarp Catalyst.png}} {{Icon|CursedShackles Catalyst.png}}
@@ -10,7 +10,7 @@
 |Damage=x1.10 / x127B / x111aa
 |Attack Speed=3.0s / 1.0s / 1.0s
 }}
-'''Tristan''' is a Common support hero focused on slowing enemies and providing crowd control. He is also considered one of the best heroes to use for [[Cyberhex]], due to limited usefulness later in the game.
+'''Tristan''' is a '''<span class="common-gradient"> Common </span>''' support hero focused on slowing enemies and providing crowd control. He is also considered one of the best heroes to use for [[Cyberhex]], due to limited usefulness later in the game.
 
 === Lore ===
 Tristan Bittersteel is a Knight of honor, always standing up for the innocent. He will no longer stand for living in this justice-deprived world. Uncorrupted by power and greed, Tristan sets out to put an end to the injustice and suffering in this world.
@@ -46,7 +46,7 @@ Bouncy is particularly useful for spreading Tristan's projectiles across more en
 * His projectiles cannot bounce off Vermilion, making him much less effective there.
 
 === Viability ===
-Before unlocking [[Joan of Arc]] {{Icon|Joan of Arc Icon.png}}, Tristan is generally not recommended: his AoE is limited before 4{{Icon|StarGold Resource.png}}, his projectiles can be blocked by orbitals, and he cannot slow enemies that are immune to it.
+Before unlocking [[Joan of Arc]] {{Icon|Joan of Arc Icon.png}}, Tristan is generally not recommended: his AoE is limited before 4{{Icon|StarGold Resource.png}}, his projectiles can be blocked by orbitals, and he cannot slow immune enemies.
 
 After unlocking Joan of Arc, Tristan becomes a much stronger support option, and should generally be at least 10{{Icon|StarRed Resource.png}} by that point. Paired with Joan, his crowd control helps manage mobs while giving her more opportunities to gain stacks.
 
