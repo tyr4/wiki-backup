@@ -10,11 +10,10 @@
 |Damage=x10/x957T/
 |Attack Speed=10.0s/8.5s/
 }}
-<!-- TODO:  Damage and Attack Speed ( maxed+). -->
 
 Roland is one of the <span class="legendary-gradient"> Legendary </span> Heroes. He can be summoned with Tickets {{Icon|Ticket_Resource.png}} in the [[Banners#New Age|New Age]] banner or obtained from check-ins.
 
-Roland is a DPS hero whose blades hit '''every''' enemy on the battlefield. His critical damage scales with the number of enemies, his kills heal your base, and with [[Weapons|Durendal]] discovered every kill buffs the damage of all Heroes in the party, which makes him one of the strongest heroes for large waves.
+Roland is a hero whose blades hit '''every''' enemy on the battlefield. His critical damage scales with the number of enemies, his kills heal your base, and with [[Weapons|Durendal]] discovered every kill buffs the damage of all Heroes in the party, which makes him one of the strongest heroes for large waves.
 
 == Abilities and Skills ==
 
