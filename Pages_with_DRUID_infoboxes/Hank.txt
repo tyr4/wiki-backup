@@ -4,7 +4,7 @@
 
 |Rarity=<span class="common-gradient"> Common </span>
 |Archetype=Support
-|Labyrinth Element=<span style="color: #808080;">'''Wind'''</span>
+|Labyrinth Element=<span style="color: #afafaf;">'''Wind'''</span>
 |Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
 
 |Damage=x1.10 / x1.02T / x888aa
@@ -15,11 +15,16 @@
 
 === Abilities ===
 
-'''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by 2.50 units on impact.<br>
-'''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every 1 enemies on the battlefield, up to a maximum of 6 projectiles.<br>
-'''Souls Of The Damned''' - ''Passive'' - Whenever '''Hank''' shoots, 8 piercing projectiles erupt from the ground, critically striking enemies for 10% of your critical damage, and knocking them up for 0.5s.
+[[File:BoltaCTION.png|32px]] '''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by <span style=color:#fbe704;">2.50</span> units on impact.<br>
+[[File:Tacticalinsighticon.png|32px]] '''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every <span style=color:#fbe704;">1</span> enemies on the battlefield, up to a maximum of <span style=color:#fbe704;">6</span> projectiles.<br>
+[[File:Soulsofthedamnedicon.png|32px]] '''Souls Of The Damned''' - ''Passive'' - Whenever '''Hank''' shoots, <span style=color:#fbe704;">8</span> <span style=color:#01ffff;">piercing</span> projectiles erupt from the ground, critically striking enemies for <span style=color:#fbe704;">10%</span> <span style=color:#ff0000;">of your critical damage</span>, and knocking them up for <span style=color:#fbe704;">0.5s</span>. '''NOTE''' ''This ability is available '''ONLY''' after unlocking '''Hank's''' evolution.''
 
-
+===Skills===
+<details>
+<summary> Skill Tree </summary>
+[[File:SoulBringerHank SkillsImage.png]]
+</details>
+'''Hank's'''
 == Lore ==
 <details> 
 <summary> Lore </summary>
