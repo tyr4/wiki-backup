@@ -1,16 +1,31 @@
+
 {{Hero infobox
-|title=Hank
-|image=HankEvo_Icon.gif
+|tabs=Hank,Soulbringer_Hank
+
+|Hank_label=Hank
+|Soulbringer_Hank_label=Soulbringer Hank
+
+|Hank_image=[[File:Hank Icon.png|300px]]
+|Soulbringer_Hank_image=[[File:Soulbringer Hank Icon.png|300px]]
 
 |Rarity=<span class="common-gradient"> Common </span>
 |Archetype=Support
-|Labyrinth Element=<span style="color: #afafaf;">'''Wind'''</span>
+|Soulbringer_Hank_Labyrinth Element=<span style="color: #afafaf;">'''Wind'''</span>
 |Catalysts={{Icon|SpiritualHerb Catalyst.png}} {{Icon|MysteriousCandy Catalyst.png}}
 
-|Damage=x1.10 / x1.02T / x888aa
-|Attack Speed=2.0s / 0.5s / 0.5s
+|Hank_Damage=x1.10 / x151B / x132aa
+|Hank_Attack Speed=2.0s / 0.75s / 0.75s
+
+|Soulbringer_Hank_Damage=x1.10 / x1.02T / x888aa
+|Soulbringer_Hank_Attack Speed=2.0s / 0.5s / 0.5s
+
+|sections=General Info,Stats (Base / Maxed / Maxed+)
+|General Info=Rarity,Archetype,Labyrinth Element,Catalysts
+|Stats (Base / Maxed / Maxed+)=Damage,Attack Speed
 }}
-'''Hank''' is a <span class="common-gradient"> Common </span> is a crowd control support hero and can later evolved into '''Soulbringer Hank''' at the cost of 300 Amity{{Icon|Amity_Resource.png}}.
+
+'''Hank''' is a <span class="common-gradient"> Common </span> is a crowd control support hero and can later evolved into '''Soulbringer Hank''' at the cost of 300 Amity{{Icon|Amity_Resource.png}}.<br>
+Each ascension up until 15 {{Icon|StarRainbow Resource.png}} grants him a <span style=color:#fbe704;">0.1s</span> cooldown reduction alongside the standard damage multipliers associated with the <span class="common-gradient"> Common </span> '''rarity'''.
 == Abilities and Skills ==
 
 === Abilities ===
@@ -22,9 +37,13 @@
 ===Skills===
 <details>
 <summary> Skill Tree </summary>
-[[File:SoulBringerHank SkillsImage.png]]
+[[File:Sbhankskills.png]]
 </details>
-'''Hank's'''
+'''Hank's''' skills revolve around '''crowd control'''
+===Recommended Path===
+The best path for '''Hank''' is going for the middle <span style=color:#01ffff;">piercing</span> node, greatly improving his AOE, followed by either one of the 2 other paths as they are ''identical''.<br>
+
+Once you unlock '''Soulbringer Hank''' by completing his '''Evolution Quest''' after ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}} and purchasing it in the '''Friendship Store''' for 300 Amity{{Icon|Amity_Resource.png}}, the option to do a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' paths since the Skill Tree reimains symetrical.
 == Lore ==
 <details> 
 <summary> Lore </summary>
