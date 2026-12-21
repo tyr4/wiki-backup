@@ -1,0 +1,219 @@
+The '''Christmas Event''' is a two week event that takes place every year from late December to early January. It is played in the '''Event Hub''' on the [[World Map]], which is only active during the [[Christmas Event]] and the Christmas Event.
+
+[[File:Christmas_Map.png||thumb|right|400px|The Christmas event map.]]
+
+== Overview ==
+
+Socks {{Icon|Sock Resource.png}} serve as the event currency. They can be obtained from clearing the event gamemode (once per day), as well as from completing Daily and weekly event quests.
+
+Assuming you complete all event quests and fully complete the '''Christmas Minigame''', up to 184 {{Icon|Sock Resource.png}} can be obtained during the event's duration. Note that excess {{Icon|Sock Resource.png}} won't carry over to the next Christmas Event, so spend it all by the end of the event.
+
+The Christmas event area has four interactable npcs:
+
+Interacting with the Christmas present {{Icon|Present_Npc.png}} in the middle of the area will open the event [[Quests]] menu. These quests reward you with Socks {{Icon|Sock Resource.png}}.
+
+<details>
+<summary> List of Christmas Event Quests </summary>
+{|class="wikitable"
+
+! Type
+! Quest Name
+! Description
+! Notes
+! Reward
+|-
+| Daily
+| My December
+| Rewind 3 times.
+|  
+| 1 {{Icon|Sock Resource.png}}
+|-
+| Daily
+| Help Needed!
+| Complete the Event Minigame
+| Your score, or the amount of rounds doesn't matter for this quest, as long as you've finished the run.
+| 1 {{Icon|Sock Resource.png}}
+|-
+| Daily
+| Christmas Carol
+| Watch 3 Ads for Rubies.
+|  
+| 1 {{Icon|Sock Resource.png}}
+|-
+| Daily
+| Winter Is Coming
+| Consume 3 Nightmare Fuel {{Icon|NightmareFuel Resource.png}}.
+| If you do not have the [[Expedition#Nightmare|Nightmare]] difficulty unlocked, this quest will not be available for completion.
+| 1 {{Icon|Sock Resource.png}}
+|-
+| Daily
+| Finding Rudolph
+| Complete 1 [[Hunt]].
+| If you do not have [[Hunt]] unlocked, this quest will not be available for completion.
+| 1 {{Icon|Sock Resource.png}}
+|- 
+| Weekly
+| Back to December
+| Rewind 20 times.
+|  
+| 3 {{Icon|Sock Resource.png}}
+|-
+| Weekly
+| Well Behaved
+| Complete 20 Daily Quests.
+|  
+| 3 {{Icon|Sock Resource.png}}
+|-
+| Weekly
+| Keys To The North Pole
+| Gather Keys.
+| The amount of keys you need to gather depends on your max day. The formula for it is currently unknown.
+| 3 {{Icon|Sock Resource.png}}
+|-
+| Weekly
+| Winter Solstice
+| Cast 100 spells.
+|  
+| 3 {{Icon|Sock Resource.png}}
+|-
+| Weekly
+| Summoning Santa
+| Summon Heroes.
+| The amount of heroes you need to summon is your max day divided by 6.66, rounded down.
+| 3 {{Icon|Sock Resource.png}}
+|-
+|}
+</details>
+
+Interacting with the Snowman {{Icon|Snowman_Npc.png}} will open the Christmas Shop, where you'd be able to purchase the Exclusive Christmas wall, as well as skins and other resources.
+
+<details>
+<summary> List of Christmas Event Shop Items </summary>
+{|class="wikitable"
+! Item
+! Cost
+! Notes
+
+|-
+| Presents {{Icon|Presents Wall.png}}
+| 45 {{Icon|Sock Resource.png}}
+| As of the latest rendition of the event, this is the only Christmas wall available; the 2019, 2021, 2022, and 2023 Christmas walls are currently unobtainable.
+|-
+| Elixir {{Icon|Elixir Resource.png}}
+| 20 {{Icon|Sock Resource.png}}
+| You get 5 Rewinds worth of Elixir {{Icon|Elixir Resource.png}} from purchasing this item.
+|-
+| 10 Crates {{Icon|Crate Resource.png}}
+| 15 {{Icon|Sock Resource.png}}
+|  
+|-
+| Tickets {{Icon|Ticket Resource.png}}
+| 1 {{Icon|Sock Resource.png}}
+| The amount of hero tickets you get depends on your Max Day, with it incrementing by 1 every 100 days pushed up to a maximum of 100 Tickets {{Icon|Ticket Resource.png}} at day 10000.
+|-
+| 1 Scroll {{Icon|Scroll Resource.png}}
+| 45 {{Icon|Sock Resource.png}}
+|  
+|-
+| Time Stones {{Icon|TimeStone Resource.png}}
+| 5 {{Icon|Sock Resource.png}}
+| The amount of time stones you get depends on your Max Day, with it incrementing by 10 every 100 days pushed up to a maximum of 320 Time Stones {{Icon|TimeStone Resource.png}} at day 3200.
+|-
+| Admiral Clarissa {{Icon|AdmiralClarissa.png}}
+| 100 {{Icon|Sock Resource.png}}
+| A skin for [[Clarissa]] {{Icon|Clarissa Icon.png}}.
+|-
+| Santa Mikhail {{Icon|SantaMikahil.png}}
+| 80 {{Icon|Sock Resource.png}}
+| A skin for [[Mikhail]] {{Icon|Mikhail Icon.png}}.
+|-
+| Santa Iseria {{Icon|SantaIseria.png}}
+| 80 {{Icon|Sock Resource.png}}
+| A skin for [[Iseria]] {{Icon|Iseria Icon.png}}.
+|-
+| Wight Cain {{Icon|WightCain.png}}
+| 60 {{Icon|Sock Resource.png}}
+| A skin for [[Cain]] {{Icon|Cain Icon.png}}.
+|-
+| Ice King Arthur {{Icon|IceKingArthur.png}}
+| 60 {{Icon|Sock Resource.png}}
+| A skin for [[King Arthur]] {{Icon|King Arthur  Icon.png}}.
+|-
+| Santa Elf Eleanor {{Icon|SantaElfEleanor.png}}
+| 60 {{Icon|Sock Resource.png}}
+| A skin for [[Eleanor]] {{Icon|Eleanor Icon.png}}.
+|-
+| Santa Garp {{Icon|SantaGarp.png}}
+| 60 {{Icon|Sock Resource.png}}
+| A skin for [[Garp]] {{Icon|Garp Icon.png}}.
+|-
+| Santa Griflet {{Icon|Santa Griflet.png}}
+| 60 {{Icon|Sock Resource.png}}
+| A skin for [[Griflet]] {{Icon|Griflet Icon.png}}.
+|}
+</details>
+
+Interacting with the Christmas Elf, also known as Prestley {{Icon|Prestley_Npc.png}} will open a confirmation box asking you if you want to start the '''Christmas Minigame'''.
+
+After finishing the minigame for the day, it simply says "Merry Christmas" when interacting with it.
+
+==Minigame==
+
+The minigame is a simple memory matching game, where you have to flip cards two at a time until you find two that match. The minigame has 6 rounds in total, with increasing amounts of cards and a time limit for each stage. If you fail to complete the run within the time limit, your score will freeze and you will be presented with the option to continue playing through the rounds. 
+
+Each round you complete will reward you with one {{Icon|Sock Resource.png}}, up to a maximum of six {{Icon|Sock Resource.png}} attainable from each minigame, while the score rewards you with [[Profile Icons]] if you manage to get enough. You can only submit one Minigame run per day.
+
+{|class="wikitable"
+
+! Round
+! Cards
+! Time limit
+|-
+|1
+|8
+|20 seconds
+|-
+|2
+|12
+|30 seconds
+|-
+|3
+|16
+|40 seconds
+|-
+|4
+|20
+|50 seconds
+|-
+|5
+|24
+|60 seconds
+|-
+|6
+|32
+|80 seconds
+|-
+|}
+
+The fourth and final NPC you can interact with is the Reindeer Pet {{Icon|Reindeer_Pet.png}}. It is a [[Ranch#Pets|Pet]] you can purchase for 45 socks {{Icon|Sock Resource.png}}. Not much is known about it yet; expect this wiki page to be updated in a couple days with more relevant information.
+
+
+==Strategy Guides==
+
+===Spending Socks {{Icon|Sock Resource.png}}===
+
+If you've decided to not spend your Socks {{Icon|Sock Resource.png}} on skins or decorative walls, the best things to spend them on are Scrolls {{Icon|Scroll Resource.png}}, Crates {{Icon|Crate Resource.png}} and then either Time Stones {{Icon|TimeStone Resource.png}} or Tickets {{Icon|Ticket Resource.png}}. 
+
+- First of all, at the time this is being written, the effect of the Reindeer pet {{Icon|Reindeer_Pet.png}} is not known; Expect an updated list here if it does have a benefit tied into it. If it does not, then treat it as an additional cosmetic you may choose to spend your Socks {{Icon|Sock Resource.png}} on.
+
+- Scrolls {{Icon|Scroll Resource.png}} are very time gated, making them the #1 thing to do with the majority of your Socks {{Icon|Sock Resource.png}}. You will be able to get 4 scrolls assuming you do not miss more than 4 {{Icon|Sock Resource.png}} throughout the event's two week duration. 
+
+- Your excess Socks {{Icon|Sock Resource.png}} should go towards Crates {{Icon|Crate Resource.png}} and then Tickets {{Icon|Ticket Resource.png}}; extra Crates {{Icon|Crate Resource.png}} will give you some more Rubies {{Icon|Ruby Resource.png}}, and Tickets {{Icon|Ticket Resource.png}} cost only 1 Socks {{Icon|Sock Resource.png}} so they're the easiest way to get down to 0 {{Icon|Sock Resource.png}}. If you're below day 10000, wait until the very last day of the event before purchasing Tickets {{Icon|Ticket Resource.png}} as the amount of tickets you get per Socks {{Icon|Sock Resource.png}} scales with your max day.
+
+- Regarding Time Stones {{Icon|TimeStone Resource.png}}, if you don't have enough for minimum waves, get as many as you need to not have any extra waves/mob strength, while trying to make sure you can still get the same amount of scrolls {{Icon|Scroll Resource.png}}.
+
+===Minigame===
+
+This minigame does not have much to do with Days Bygone, so it is recommended you follow a guide like [https://www.freepuzzles.net/blog/how-to-play-memory-match-rules-tips FreePuzzles.net's] regarding strategy in the actual minigame itself. Note that the most important thing is that you have unlimited tries to beat the minigame; doing so is highly worth it, even if it's gonna take you a couple of tries.
+
+[[Category:Events]]
