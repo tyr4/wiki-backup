@@ -178,11 +178,11 @@ You may also give your pets a name, after which each subsequent name change will
 
 |-
 |Reindeer {{Icon|Reindeer_Pet.png}}
-| Unknown 
+| {{Icon|x.png}} 
 |45 {{Icon|Sock Resource.png}}
-|Unknown
-|Unknown
-|Almost everything about the Reindeer will remain Unknown until a few days after December 21st, when players will be able to purchase it and discover what it does.
+|{{Icon|x.png}}
+|{{Icon|x.png}}
+|This pet is purely cosmetic.
 |}
 </details>
 
@@ -193,7 +193,7 @@ Once you pick a pet, you'll be able to earn Pet Closeness {{Icon|PetCloseness Re
 
 You get Pet Closeness {{Icon|PetCloseness Resource.png}} passively while playing the game, at a rate of 1 point per minute. Note that you must be "active" to earn these points; sitting in the main menu, staying at the defeat/complete screen of a gamemode, or [[Idling]] will NOT grant you Pet Closeness {{Icon|PetCloseness Resource.png}}. 
 
-Note that pet levels do '''NOT''' increase the effects of pets, that have them and are purely cosmetic.
+Note that pet levels do '''NOT''' increase the effects of pets, that have them and are purely cosmetic. Additionally, some pets like the Bunny {{Icon|Bunny_Pet.png}} pet do NOT have any animations besides the "Sits by your side" animation. 
 
 
 {|class="wikitable"
@@ -233,11 +233,11 @@ Note that pet levels do '''NOT''' increase the effects of pets, that have them a
 |3000 {{Icon|PetCloseness Resource.png}}
 | Unlocks the "Plays by your side" animation.
 |-
-|Best Friends
+|Close Friends
 |6000 {{Icon|PetCloseness Resource.png}}
 | {{Icon|x.png}}
 |-
-|Close Friends
+|Good Friends
 |12000 {{Icon|PetCloseness Resource.png}}
 | {{Icon|x.png}}
 |-
