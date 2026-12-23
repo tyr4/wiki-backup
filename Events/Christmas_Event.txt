@@ -195,16 +195,14 @@ Each round you complete will reward you with one {{Icon|Sock Resource.png}}, up 
 |-
 |}
 
-The fourth and final NPC you can interact with is the Reindeer Pet {{Icon|Reindeer_Pet.png}}. It is a [[Ranch#Pets|Pet]] you can purchase for 45 socks {{Icon|Sock Resource.png}}. Not much is known about it yet; expect this wiki page to be updated in a couple days with more relevant information.
+The fourth and final NPC you can interact with is the Reindeer Pet {{Icon|Reindeer_Pet.png}}. It is a [[Ranch#Pets|Pet]] you can purchase for 45 socks {{Icon|Sock Resource.png}}. The pet is purely cosmetic and acts similarly to a '''Starter pet.'''
 
 
 ==Strategy Guides==
 
 ===Spending Socks {{Icon|Sock Resource.png}}===
 
-If you've decided to not spend your Socks {{Icon|Sock Resource.png}} on skins or decorative walls, the best things to spend them on are Scrolls {{Icon|Scroll Resource.png}}, Crates {{Icon|Crate Resource.png}} and then either Time Stones {{Icon|TimeStone Resource.png}} or Tickets {{Icon|Ticket Resource.png}}. 
-
-- First of all, at the time this is being written, the effect of the Reindeer pet {{Icon|Reindeer_Pet.png}} is not known; Expect an updated list here if it does have a benefit tied into it. If it does not, then treat it as an additional cosmetic you may choose to spend your Socks {{Icon|Sock Resource.png}} on.
+If you've decided to not spend your Socks {{Icon|Sock Resource.png}} on skins, the decorative wall, or the Reindeer {{Icon|Reindeer_Pet.png}} pet, the best things to spend them on are Scrolls {{Icon|Scroll Resource.png}}, Crates {{Icon|Crate Resource.png}} and then either Time Stones {{Icon|TimeStone Resource.png}} or Tickets {{Icon|Ticket Resource.png}}. 
 
 - Scrolls {{Icon|Scroll Resource.png}} are very time gated, making them the #1 thing to do with the majority of your Socks {{Icon|Sock Resource.png}}. You will be able to get 4 scrolls assuming you do not miss more than 4 {{Icon|Sock Resource.png}} throughout the event's two week duration. 
 
