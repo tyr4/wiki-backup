@@ -25,7 +25,7 @@
 }}
 
 '''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
-He can later be evolved into '''Soulbringer Hank''' by completing his quest purchase in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} .<br>
+He can later be evolved into '''Soulbringer Hank''' by completing his quest, which is purchasable in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} .<br>
 == Abilities and Skills ==
 
 === Abilities ===
@@ -72,7 +72,7 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 === <span style="color:#00ff88;">Pros</span> ===
 *<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|New Age, Classic and rate-up banners]].
 *<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against '''small mobs'''.
-*<span style="color:#00ff88;">[EVOLVED]</span> Free [[Labyrinth]] room.
+*<span style="color:#00ff88;">[EVOLVED]</span> Can easily solo clear an early [[Labyrinth]] room.
 
 === <span style="color:#ff4444;">Cons</span> ===
 *'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
@@ -85,7 +85,7 @@ No. Outside of ultra-early-game campaigning teams and [[expedition]] teams (befo
 ===Is '''Soulbringer Hank''' good?===
 Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[expedition]] for [[Expedition#galatine_stall|Galatine Stalling]]. 
 ===Teams===
-=====[[Campaining|Campaign]]=====
+=====[[Campaign]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 In the ultra-early game before you have any good heroes, '''Hank''' can be slotted into your campaigning team. If you got '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]] (~'''day 3500''') if not earlier.
 
