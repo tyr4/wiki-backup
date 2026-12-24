@@ -74,8 +74,9 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 
 === <span style="color:#ff4444;">Cons</span> ===
 *'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
-*Not good before '''evolution''', having mediocre CC.
+*Not good before '''evolution''', having mediocre '''CC'''.
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
+
 ===Is '''Hank''' good?===
 No. Outside of ultra-early-game campaigning teams and [[expedition]] teams(before getting [[Elaine]] {{Icon|Elaine Icon.png}}) he has basically zero uses.
 ===Is '''Soulbringer Hank''' good?===
