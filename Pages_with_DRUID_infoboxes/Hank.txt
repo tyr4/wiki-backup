@@ -39,7 +39,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his quest, whi
 [[File:Sbhankskills.png]]
 </details>
 ====Hank====
-'''Hank's''' skills revolve around '''crowd control'''. His first node is a <span style=color:#fbe704;">0.1s</span> cooldown reduction. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span> respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
+'''Hank's''' skills revolve around '''crowd control'''. His first node reduces cooldown by <span style=color:#fbe704;">0.1s</span>. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span> respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
 
 ====Soulbringer Hank====
 Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> Damage node.
@@ -57,13 +57,13 @@ Once you unlock '''Soulbringer Hank''' by completing his '''Evolution Quest''' a
 It is usually recommended to place '''Hank''' or '''Soulbringer Hank''' in '''slot 1''', which is the topmost slot, although all three '''top''' slots are generally fine and do not cause targeting issues.
 ===Evolution Quest===
 To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|Friendship Store]].<br>
-You can do this after gethering 300 Amity{{Icon|Amity_Resource.png}} and ascended '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
+You can do this after gathering 300 Amity{{Icon|Amity_Resource.png}} and ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
 Once this has been done, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
 To use the following strategy you '''MUST''' take the '''middle''' <span style=color:#01ffff;">+piercing</span> node.
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
-*Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all sieges are dead and the '''small mobs''' are bunched up in a small clump.
+*Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are bunched up in a small clump.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~30 minutes until the quest is complete.
 '''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like gust {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
 <br>
@@ -72,7 +72,7 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 === <span style="color:#00ff88;">Pros</span> ===
 *<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|New Age, Classic and rate-up banners]].
 *<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against '''small mobs'''.
-*<span style="color:#00ff88;">[EVOLVED]</span> Can easily solo clear an early [[Labyrinth]] room.
+*<span style="color:#00ff88;">[EVOLVED]</span> Can easily solo-clear an early [[Labyrinth]] room.
 
 === <span style="color:#ff4444;">Cons</span> ===
 *'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
