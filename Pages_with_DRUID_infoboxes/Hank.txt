@@ -26,7 +26,6 @@
 
 '''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
 He can later be evolved into '''Soulbringer Hank''' by completing his quest purchase in the [[Store|Friendship Store]] at the cost of 300 Amity{{Icon|Amity_Resource.png}} .<br>
-Each ascension up until 15 {{Icon|StarRainbow Resource.png}} grants him a <span style=color:#fbe704;">0.05s</span> cooldown reduction alongside the standard damage multipliers associated with the <span class="common-gradient"> Common </span> '''rarity'''.<br>
 == Abilities and Skills ==
 
 === Abilities ===
@@ -81,9 +80,10 @@ No. Outside of ultra-early-game campaigning teams and [[expedition]] teams(befor
 ===Is '''Soulbringer Hank''' good?===
 Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[expedition]] for [[Expedition#galatine_stall|Galatine Stalling]]. 
 ===Teams===
-=====[[Campaining|Campaigning]]=====
+=====[[Campaining|Campaign]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 In the ultra early game before you have any good heroes, '''Hank''' can be slotted into your campaigning team. If you got '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]](~'''day 3500''') if not earlier.
+
 =====[[Rewinding|Rewinding]]=====
 It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewinding. Past the early game where you might be lacking in options, their '''CC''' is either unnecessary or lacking, and the damage dealing potential is basically zero.
 =====[[Expedition|Expedition]]=====
