@@ -59,9 +59,9 @@ This is possible once you have gathered 300 Amity{{Icon|Amity_Resource.png}} and
 Once this has been done, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
 To use the following strategy you '''MUST''' take the '''middle''' <span style=color:#01ffff;">+piercing</span> node.
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
-*Equip Tornado {{Icon|Tornado Icon.png}}
-*Find a Dino {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one shot '''Sieges''' but not small mobs.
-*Use Tornado {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all sieges are dead and the small mobs are bunched up in a small clump.
+*Equip '''Tornado''' {{Icon|Tornado Icon.png}}
+*Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one shot '''Sieges''' but not '''small mobs'''.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all sieges are dead and the '''small mobs''' are bunched up in a small clump.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~30 minutes until the quest is complete.
 '''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' need to occasionally attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like gust {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
 <br>
@@ -69,8 +69,9 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 
 === <span style="color:#00ff88;">Pros</span> ===
 *<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|New Age, Classic and rate-up banners]].
-*<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against small mobs.
+*<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against '''small mobs'''.
 *<span style="color:#00ff88;">[EVOLVED]</span> Free [[Labyrinth]] room.
+
 === <span style="color:#ff4444;">Cons</span> ===
 *'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
 *Not good before '''evolution''', having mediocre CC.
