@@ -39,14 +39,14 @@ He can later be evolved into '''Soulbringer Hank''' by completing his quest, whi
 [[File:Sbhankskills.png]]
 </details>
 ====Hank====
-'''Hank's''' skills revolve around '''crowd control'''. His first node reduces cooldown by <span style=color:#fbe704;">0.1s</span>. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span> respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
+'''Hank's''' skills revolve around '''crowd control'''. His first node reduces cooldown by <span style=color:#fbe704;">0.1s</span>. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span>, respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
 
 ====Soulbringer Hank====
-Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> damage node.
+Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by an <span style=color:#fbe704;">x3</span> damage node.
 
 ===Recommended Path===
 ====Hank====
-The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the two other paths as they are ''identical''.<br>
+The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the other two paths as they are ''identical''.<br>
 
 ====Soulbringer Hank====
 Once you unlock '''Soulbringer Hank''', the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
