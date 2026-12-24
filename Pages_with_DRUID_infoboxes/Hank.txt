@@ -73,6 +73,7 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 *<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against small mobs.
 *<span style="color:#00ff88;">[EVOLVED]</span> Free [[Labyrinth]] room.
 === <span style="color:#ff4444;">Cons</span> ===
+*'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
 *Not good before '''evolution''', having mediocre CC.
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
 ===Is '''Hank''' good?===
@@ -82,8 +83,9 @@ Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''C
 ===Teams===
 =====[[Campaining|Campaigning]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-
 In the ultra early game before you have any good heroes, '''Hank''' can be slotted into your campaigning team. If you got '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]](~'''day 3500''') if not earlier.
+=====[[Rewinding|Rewinding]]=====
+It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewinding. Past the early game where you might be lacking in options, their '''CC''' is either unnecessary or lacking, and the damage dealing potential is basically zero.
 =====[[Expedition|Expedition]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 '''Hank''' is mediocre '''CC''' for [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}}. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} on the other hand is a permanent slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team as well as any early game [[expedition]] teams as soon as you unlock him, the only exceptions being [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late-game active [[expedition#galatine_stall|galatine stalling]] teams which swap him for an additional '''stacker'''.
