@@ -65,7 +65,7 @@ To use the following strategy you '''MUST''' take the '''middle''' <span style=c
 *Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one shot '''Sieges''' but not '''small mobs'''.
 *Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all sieges are dead and the '''small mobs''' are bunched up in a small clump.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~30 minutes until the quest is complete.
-'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' need to occasionally attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like gust {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
+'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like gust {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
 <br>
 With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]]{{Icon|Amity_Resource.png}}
 
@@ -98,7 +98,8 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 =====[[Hunt|Hunt]]=====
 '''Hank''' is useless as all [[enemies#hunt|Hunt enemies]] are '''knockback''' immune. While all non-'''boss''' [[enemies#hunt|Hunt enemies]] can be '''knocked up''', all the [[Hunt]] Bosses are immune to '''knock up''' and thus '''Soulbringer Hank''' is useless against them. '''Soulbringer Hank''' can be used for the first few [[Hunt#tiers|Hunt tiers]], but will generally be outclassed by proper '''crowd control''' options rather quickly.
 =====[[World Boss|World Boss]]=====
-'''Soulbringer Hank''' cannot '''knockup''' '''[[Vermillion]]''' nor the '''Ghouls''' he summons. He is also not a proper damage dealing hero. For the listed reasons, '''Hank''' and his evolution are '''NOT''' recommended for use in the '''[[Vermillion|World Boss]]''' gamemode at any point in progression. 
+'''Soulbringer Hank''' cannot '''knockup''' '''[[Vermillion]]''' nor the '''Ghouls''' he summons. He is also not a proper damage dealing hero. For these reasons, '''Hank''' and his evolution are '''NOT''' recommended for use in the '''[[Vermillion|World Boss]]''' gamemode at any stage of progression.
+
 =====[[Labyrinth|Labyrinth]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 
