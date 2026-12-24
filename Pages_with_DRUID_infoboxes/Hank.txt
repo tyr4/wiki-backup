@@ -58,7 +58,7 @@ It is usually recommended to place '''Hank''' or '''Soulbringer Hank''' in '''sl
 ===Evolution Quest===
 To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|Friendship Store]].<br>
 You can do this after gathering 300 Amity {{Icon|Amity_Resource.png}} and ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
-Once this has been done, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
+Once the purchase has been confirmed, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
 To use the following strategy, you '''MUST''' take the '''middle''' <span style=color:#01ffff;">+piercing</span> node.
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
