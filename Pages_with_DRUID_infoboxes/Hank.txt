@@ -46,7 +46,7 @@ Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0
 
 ===Recommended Path===
 ====Hank====
-The best path for '''Hank''' is going for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either one of the two other paths as they are ''identical''.<br>
+The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the two other paths as they are ''identical''.<br>
 
 ====Soulbringer Hank====
 Once you unlock '''Soulbringer Hank''' by completing his '''Evolution Quest''' after ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}} and purchasing it in the '''Friendship Store''' for 300 Amity{{Icon|Amity_Resource.png}}, the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
@@ -57,7 +57,7 @@ Once you unlock '''Soulbringer Hank''' by completing his '''Evolution Quest''' a
 It is usually recommended to place '''Hank''' or '''Soulbringer Hank''' in '''slot 1''', which is the topmost slot, although all three '''top''' slots are generally fine and do not cause targeting issues.
 ===Evolution Quest===
 To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|Friendship Store]].<br>
-You can do this after gathering 300 Amity{{Icon|Amity_Resource.png}} and ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
+You can do this after gathering 300 Amity {{Icon|Amity_Resource.png}} and ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
 Once this has been done, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
 To use the following strategy, you '''MUST''' take the '''middle''' <span style=color:#01ffff;">+piercing</span> node.
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
@@ -80,7 +80,7 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
 
 ===Is '''Hank''' good?===
-No. Outside of ultra-early game [[Campaign]] teams and [[Expedition]] teams (before getting [[Elaine]] {{Icon|Elaine Icon.png}}) he has basically zero uses.
+No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before getting [[Elaine]] {{Icon|Elaine Icon.png}}) he has practically zero uses.
 
 ===Is '''Soulbringer Hank''' good?===
 Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#galatine_stall|Galatine Stalling]].
@@ -106,7 +106,7 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 =====[[Labyrinth|Labyrinth]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 
-'''Hank''' is useless in Labyrinth outside of knocking back banshees in the ancient {{Icon|Ancient Icon.png}} room. Unlike his unevolved form, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} offers a great deal of use. He is one of two heroes possessing the <span style="color: #6D9794;">'''Wind'''</span> element alongside the ability to deal <span style=color:#ff0000;">critical damage</span>, the other of whom is [[Morgan Le Fay|Morgana]]{{icon|MorganLeFay_Icon.png}}, allowing him to clear <span style="color: #6D9794;">'''Wind'''</span> element [[Labyrinth#lancer|'''Lancer''']] {{Icon|Lancer Icon.png}} rooms. Even in areas without <span style="color: #6D9794;">'''Wind'''</span> element [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} can be used to solo-clear any early room or be saved for later rooms to '''CC''' [[Labyrinth#templar|'''Templars''']] {{Icon|Templar Icon.png}} and [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}.
+'''Hank''' is useless in [[Labyrinth]] outside of knocking back banshees in the [[enemies#labyrinth|ancient]] {{Icon|Ancient Icon.png}} room. Unlike his unevolved form, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} offers a great deal of use. He is one of two heroes possessing the <span style="color: #6D9794;">'''Wind'''</span> element alongside the ability to deal <span style=color:#ff0000;">critical damage</span>, the other of whom is [[Morgan Le Fay|Morgana]]{{icon|MorganLeFay_Icon.png}}, allowing him to clear <span style="color: #6D9794;">'''Wind'''</span> element [[Labyrinth#lancer|'''Lancer''']] {{Icon|Lancer Icon.png}} rooms. Even in areas without <span style="color: #6D9794;">'''Wind'''</span> element [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} can be used to solo-clear any early room or be saved for later rooms to '''CC''' [[Labyrinth#templar|'''Templars''']] {{Icon|Templar Icon.png}} and [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}.
 
 =====[[Cyber|Cyber]]=====
 '''Soulbringer Hank''' is '''NOT''' recommended for use in [[Cyber|'''Cyber''']]. He can help with '''crowd controlling''' '''drones''', but is incapable of '''knocking up''' [[cyber#trojan|'''Trojan''']] and is therefore generally heavily overshadowed by stackers and other '''CC''' options.
