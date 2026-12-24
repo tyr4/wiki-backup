@@ -42,7 +42,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his quest, whi
 '''Hank's''' skills revolve around '''crowd control'''. His first node reduces cooldown by <span style=color:#fbe704;">0.1s</span>. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span> respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
 
 ====Soulbringer Hank====
-Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> Damage node.
+Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> damage node.
 
 ===Recommended Path===
 ====Hank====
@@ -83,7 +83,8 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 No. Outside of ultra-early game [[Campaign]] teams and [[Expedition]] teams (before getting [[Elaine]] {{Icon|Elaine Icon.png}}) he has basically zero uses.
 
 ===Is '''Soulbringer Hank''' good?===
-Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[expedition]] for [[Expedition#galatine_stall|Galatine Stalling]]. 
+Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#galatine_stall|Galatine Stalling]].
+
 ===Teams===
 =====[[Campaign]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
@@ -94,7 +95,7 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 
 =====[[Expedition|Expedition]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-'''Hank''' is mediocre '''CC''' for [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}}. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} on the other hand is a permanent slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team as well as any early game [[expedition]] teams as soon as you unlock him, the only exceptions being [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game active [[expedition#galatine_stall|galatine stalling]] teams which swap him for an additional '''stacker'''. Also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">Polymorphs</span>]].
+'''Hank''' is mediocre '''CC''' for [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}}. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} on the other hand is a permanent slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team as well as any early game [[Expedition]] teams as soon as you unlock him, the only exceptions being [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game active [[expedition#galatine_stall|galatine stalling]] teams which swap him for an additional '''stacker'''. Also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">Polymorphs</span>]].
 
 =====[[Hunt|Hunt]]=====
 '''Hank''' is useless as all [[enemies#hunt|Hunt enemies]] are '''knockback''' immune. While all non-'''boss''' [[enemies#hunt|Hunt enemies]] can be '''knocked up''', all the [[Hunt]] Bosses are immune to '''knock up''' and thus '''Soulbringer Hank''' is useless against them. '''Soulbringer Hank''' can be used for the first few [[Hunt#tiers|Hunt tiers]], but will generally be outclassed by proper '''crowd control''' options rather quickly.
