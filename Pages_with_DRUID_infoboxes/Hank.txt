@@ -80,7 +80,7 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
 
 ===Is '''Hank''' good?===
-No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before unlocking [[Elaine]] {{Icon|Elaine Icon.png}}) he has practically zero uses.
+No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before unlocking [[Elaine]] {{Icon|Elaine Icon.png}}), he has practically zero uses.
 
 ===Is '''Soulbringer Hank''' good?===
 Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#galatine_stall|Galatine Stalling]].
@@ -101,7 +101,7 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 '''Hank''' is useless as all [[enemies#hunt|Hunt enemies]] are '''knockback''' immune. While all non-'''boss''' [[enemies#hunt|Hunt enemies]] can be '''knocked up''', all [[enemies#hunt|Hunt bosses]] are immune to '''knock up''', meaning '''Soulbringer Hank''' is useless against them. '''Soulbringer Hank''' can be used for the first few [[Hunt#tiers|Hunt tiers]], but will generally be outclassed by proper '''crowd control''' options rather quickly.
 
 =====[[World Boss|World Boss]]=====
-'''Soulbringer Hank''' cannot '''knockup''' '''[[Vermillion]]''' nor the '''Ghouls''' he summons. He is also not a proper damage-dealing hero. For these reasons, '''Hank''' and his evolution are '''NOT''' recommended for use in the '''[[Vermillion|World Boss]]''' game mode at any stage of progression.
+'''Soulbringer Hank''' cannot '''knock up''' '''[[Vermillion]]''' nor the '''Ghouls''' he summons. He is also not a proper damage-dealing hero. For these reasons, '''Hank''' and his evolution are '''NOT''' recommended for use in the '''[[Vermillion|World Boss]]''' game mode at any stage of progression.
 
 =====[[Labyrinth|Labyrinth]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
