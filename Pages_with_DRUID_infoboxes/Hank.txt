@@ -178,4 +178,8 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 | 2.6
 |
 *Added Cyborg '''Hank''' skin
+|-
+| 2.7
+|
+*Added Wight '''Hank''' skin
 |}
