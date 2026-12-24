@@ -41,7 +41,8 @@ He can later be evolved into '''Soulbringer Hank''' by completing his quest purc
 ====Hank====
 '''Hank's''' skills revolve around '''crowd control'''. His first node is a <span style=color:#fbe704;">0.1s</span> cooldown reduction. The '''middle path''' consists of two damage-multiplier nodes(<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span> respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown-reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
 ====Soulbringer Hank====
-Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction-node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> Damage node.
+Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by a <span style=color:#fbe704;">x3</span> Damage node.
+
 ===Recommended Path===
 ====Hank====
 The best path for '''Hank''' is going for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly improving his area of effect, followed by either one of the two other paths as they are ''identical''.<br>
