@@ -49,7 +49,7 @@ Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0
 The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the two other paths as they are ''identical''.<br>
 
 ====Soulbringer Hank====
-Once you unlock '''Soulbringer Hank''' by completing his '''Evolution Quest''' after ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}} and purchasing it in the '''Friendship Store''' for 300 Amity{{Icon|Amity_Resource.png}}, the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
+Once you unlock '''Soulbringer Hank''', the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
 
 ==Strategies==
 [[File:Hank Evolution shop.png|thumb|right|800px|'''Hank's''' evolution quest, purchasable in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}]]
@@ -63,7 +63,7 @@ To use the following strategy, you '''MUST''' take the '''middle''' <span style=
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
 *Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped togheter.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~30 minutes until the quest is complete.
 '''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like gust {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
 <br>
