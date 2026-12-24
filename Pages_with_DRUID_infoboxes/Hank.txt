@@ -88,7 +88,7 @@ Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''C
 ===Teams===
 =====[[Campaign]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-In the ultra-early game before you have any good heroes, '''Hank''' can be slotted into your campaign team. If you unlocked '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]] (~'''day 3500''') if not earlier.
+In the ultra-early game before you have any good heroes, '''Hank''' can be slotted into a campaign team. If you unlocked '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]] (~'''day 3500''') if not earlier.
 
 =====[[Rewinding|Rewind]]=====
 It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewinding. Past the early game where you might be lacking in options, their '''CC''' is either unnecessary or lacking, and their damage-dealing potential is basically zero.
