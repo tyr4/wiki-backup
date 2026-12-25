@@ -176,11 +176,11 @@ At 15 stars or above, you may also slot her into your Dungeon team for the same 
 {| class="wikitable"
 |+ Iseria Skins
 |-
-! Skin Name !! Ruby Cost
+! Skin Name !! Ruby Cost !! Event Cost
 |-
-| Princess || 800 {{Icon|Ruby_Resource.png}}
+| Princess || 800 {{Icon|Ruby_Resource.png}} || -
 |-
-| Santa || 800 {{Icon|Ruby_Resource.png}}
+| Santa || 800 {{Icon|Ruby_Resource.png}} || 80 {{Icon|Sock Resource.png}}
 |}
 
 ==Lore==

@@ -36,7 +36,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 ===Skills===
 <details>
 <summary> Skill Tree </summary>
-[[File:Sbhankskills.png]]
+[[File:SoulBringerHank SkillsImage.png]]
 </details>
 ====Hank====
 '''Hank's''' skills revolve around '''crowd control'''. His first node reduces cooldown by <span style=color:#fbe704;">0.1s</span>. The '''middle path''' consists of two damage-multiplier nodes (<span style=color:#fbe704;">x1.5</span> and <span style=color:#fbe704;">x2</span>, respectively), followed by a <span style=color:#01ffff;">+piercing</span> node. The '''top''' and '''bottom''' paths are identical, consisting of two <span style=color:#fbe704;">0.1s</span> cooldown reduction nodes and a <span style=color:#fbe704;">1.0</span> unit '''Knockback''' increase.<br>
