@@ -61,6 +61,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 |}
 |}
 
+</details>
 == Abilities and Skills ==
 
 === Abilities ===
@@ -94,9 +95,9 @@ To use the following strategy, you '''MUST''' take the '''middle''' <span style=
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
 *Find a '''Dino''' {{Icon|Dino Icon.png}} / '''Frosk''' {{Icon|Frosk Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal '''<span style=color:#ff0000;">critical damage</span>''' but do help with '''Crowd Control''' can help with that.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">critical damage</span> but do help with '''Crowd Control''' can help with that.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~15-30 minutes until the quest is complete, depending on the mob you decided to use.
-'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal '''<span style=color:#ff0000;">critical damage</span>''' in the specified circumstances.
+'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
 <br>
 With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}.
 
@@ -154,7 +155,6 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 '''Soulbringer Hank''' is '''NOT''' recommended for use in [[Void|'''Void''']], as although he can help [[Morgan Le Fay|Morgana]] {{icon|MorganLeFay_Icon.png}} gain Fae stacks and '''CC''' '''void boars''' before they '''enrage''' as well as '''Void Dragons''', he is vastly outclassed at this stage of the game in both '''crowd control''' and '''stacking''' capability.
 
 
-</details>
 
 == Skins ==
 <details> 
