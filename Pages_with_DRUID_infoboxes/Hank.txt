@@ -25,10 +25,11 @@
 }}
 
 '''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
-He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}}.<br>
+He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} if Hank is ascended up to at least 5 {{Icon|StarGold Resource.png}}.<br>
 == Abilities and Skills ==
 
 === Abilities ===
+Hank has two abilities by default being '''Bolt Action''' and '''Tactical Insight'''. After evolving to Soulbringer Hank, it gains the ability '''Souls Of The Damned'''.
 
 [[File:BoltaCTION.png|32px]] '''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by <span style=color:#fbe704;">2.50</span> units (base <span style=color:#fbe704;">0.50</span>) on impact.<br>
 [[File:Tacticalinsighticon.png|32px]] '''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every <span style=color:#fbe704;">1</span> enemies (base <span style=color:#fbe704;">10</span>) on the battlefield, up to a maximum of <span style=color:#fbe704;">6</span> projectiles.<br>
@@ -44,12 +45,6 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 ====Soulbringer Hank====
 Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by an <span style=color:#fbe704;">x3</span> damage node.
 
-===Recommended Path===
-====Hank====
-The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the other two paths as they are ''identical''.<br>
-
-====Soulbringer Hank====
-Once you unlock '''Soulbringer Hank''', the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
 
 ==Strategies==
 [[File:Hank Evolution shop.png|thumb|right|800px|'''Hank's''' evolution quest, purchasable in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}]]
@@ -62,10 +57,10 @@ Once the purchase has been confirmed, you should be able to view the quest in th
 To use the following strategy, you '''MUST''' take the '''middle''' <span style=color:#01ffff;">+piercing</span> node.
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
-*Find a '''Dino''' {{Icon|Dino Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together.
-*Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~30 minutes until the quest is complete.
-'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
+*Find a '''Dino''' {{Icon|Dino Icon.png}} / '''Frosk''' {{Icon|Frosk Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal '''<span style=color:#ff0000;">critical damage</span>''' but do help with '''Crowd Control''' can help with that.
+*Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~15-30 minutes until the quest is complete, depending on the mob you decided to use.
+'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal '''<span style=color:#ff0000;">critical damage</span>''' in the specified circumstances.
 <br>
 With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}.
 
@@ -80,22 +75,30 @@ With that, you should unlock '''Soulbringer Hank''' and now also have the option
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
 
 ===Is '''Hank''' good?===
-No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before unlocking [[Elaine]] {{Icon|Elaine Icon.png}}), he has practically zero uses.
+No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before unlocking [[Elaine]] {{Icon|Elaine Icon.png}} or [[Garp]] {{Icon|Garp Icon.png}}), he has practically zero uses.
 
 ===Is '''Soulbringer Hank''' good?===
-Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#galatine_stall|Galatine Stalling]].
+Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#Galatine Stall|Galatine Stalling]].
+
+===Recommended Path===
+====Hank====
+The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the other two paths as they are ''identical''.<br>
+
+====Soulbringer Hank====
+Once you unlock '''Soulbringer Hank''', the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
+
 
 ===Teams===
 =====[[Campaign]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-In the ultra-early game, before you have any good heroes, '''Hank''' can be slotted into a campaign team. If you unlocked '''Soulbringer Hank''' early, he can be a decent '''CC''' option, though he generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]] (~'''day 3500''') if not earlier.
+In the early game, before you have any good heroes, '''Hank''' can be slotted into a campaign team. If you unlocked '''Soulbringer Hank''' early, he can be a decent '''CC''' option. He generally becomes obsolete around the time you unlock stacking heroes from [[Labyrinth|Labyrinth]] (~'''day 3500'''), though he remains a great option if you're lacking survivability for a couple hundred days after that.
 
 =====[[Rewinding|Rewind]]=====
-It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewinding. Past the early game where you might be lacking in options, their '''CC''' is either unnecessary or lacking, and their damage-dealing potential is basically zero.
+It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewinding. Past the early game where you might be lacking in options, their '''CC''' is either unnecessary or lacking, and their damage-dealing potential is basically zero and both get outshadowed by [[Eleanor]]  {{Icon|Eleanor Icon.png}}.
 
 =====[[Expedition|Expedition]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-'''Hank''' provides mediocre '''CC''' in [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}}. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}}, on the other hand, is a core slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team as well as any early game [[Expedition]] teams as soon as you unlock him. The only exceptions are [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game active [[expedition#galatine_stall|Galatine Stalling]] teams which swap him for an additional '''stacker'''. He is also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">Polymorphs</span>]].
+'''Hank''' provides mediocre '''CC''' in [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}} or [[Garp]] {{Icon|Garp Icon.png}} . '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}}, on the other hand, is a core slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team, as well as [[Expedition]] teams as soon as you unlock him. The only exceptions are [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game [[expedition#galatine_stall|Galatine Stalling]] teams which swap him for an additional '''stacker'''. He is also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">Polymorphs</span>]].
 
 =====[[Hunt|Hunt]]=====
 '''Hank''' is useless as all [[enemies#hunt|Hunt enemies]] are '''knockback''' immune. While all non-'''boss''' [[enemies#hunt|Hunt enemies]] can be '''knocked up''', all [[enemies#hunt|Hunt bosses]] are immune to '''knock up''', meaning '''Soulbringer Hank''' is useless against them. '''Soulbringer Hank''' can be used for the first few [[Hunt#tiers|Hunt tiers]], but will generally be outclassed by proper '''crowd control''' options rather quickly.
@@ -106,7 +109,7 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 =====[[Labyrinth|Labyrinth]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
 
-'''Hank''' is useless in [[Labyrinth]] outside of knocking back banshees in the [[enemies#labyrinth|ancient]] {{Icon|Ancient Icon.png}} room. Unlike his unevolved form, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} offers a great deal of use. He is one of two heroes possessing the <span style="color: #6D9794;">'''Wind'''</span>-element alongside the ability to deal <span style=color:#ff0000;">critical damage</span>, the other of whom is [[Morgan Le Fay|Morgana]] {{icon|MorganLeFay_Icon.png}}, allowing him to clear <span style="color: #6D9794;">'''Wind'''</span>-element [[Labyrinth#lancer|'''Lancer''']] {{Icon|Lancer Icon.png}} rooms. Even in areas without <span style="color: #6D9794;">'''Wind'''</span>-element [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} can be used to solo-clear any early room or be saved for later rooms to '''CC''' [[Labyrinth#templar|'''Templars''']] {{Icon|Templar Icon.png}} and [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}.
+'''Hank''' is useless in [[Labyrinth]] outside of knocking back banshees in the [[enemies#labyrinth|ancient]] {{Icon|Ancient Icon.png}} room. Unlike his unevolved form, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} offers a great deal of use. He is one of two heroes possessing the <span style="color: #6D9794;">'''Wind'''</span>-element alongside the ability to deal '''<span style=color:#ff0000;">critical damage</span>''', the other of whom is [[Morgan Le Fay|Morgana]] {{icon|MorganLeFay_Icon.png}}, allowing him to clear <span style="color: #6D9794;">'''Wind'''</span>-element [[Labyrinth#lancer|'''Lancer''']] {{Icon|Lancer Icon.png}} rooms. Even in areas without <span style="color: #6D9794;">'''Wind'''</span>-element [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}, '''Soulbringer Hank''' {{icon|Soulbringer Hank Icon.png}} can be used to solo-clear any early room or be saved for later rooms to '''CC''' [[Labyrinth#templar|'''Templars''']] {{Icon|Templar Icon.png}} and [[Labyrinth#lancer|'''Lancers''']] {{Icon|Lancer Icon.png}}.
 
 =====[[Cyber|Cyber]]=====
 '''Soulbringer Hank''' is '''NOT''' recommended for use in [[Cyber|'''Cyber''']]. He can help '''CC''' '''drones''', but is incapable of '''knocking up''' [[cyber#trojan|'''Trojan''']] and is therefore generally heavily overshadowed by stackers and other '''CC''' options.
