@@ -101,20 +101,20 @@ To use the following strategy, you '''MUST''' take the '''middle''' <span style=
 With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}.
 
 === <span style="color:#00ff88;">Pros</span> ===
-*<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|New Age, Classic and rate-up banners]].
+*<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|'''New Age, Classic''' and '''rate-up banners''']].
 *<span style="color:#00ff88;">[EVOLVED]</span> Great '''CC''' with both '''knockback''' and '''knockup''', highly effective against '''small mobs'''.
-*<span style="color:#00ff88;">[EVOLVED]</span> Can easily solo-clear an early [[Labyrinth]] room.
+*<span style="color:#00ff88;">[EVOLVED]</span> Can easily solo-clear an early '''[[Labyrinth]]''' room.
 
 === <span style="color:#ff4444;">Cons</span> ===
-*'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">orbitals</span>.
+*'''Hank's''' '''Bolt Action''' {{Icon|BoltaCTION.png}} projectiles can get absorbed by <span style=color:#dd4b21;">'''orbitals'''</span>.
 *Not good before '''evolution''', having mediocre '''CC'''.
 *<span style="color:#00ff88;">[EVOLVED]</span> '''Souls Of The Damned''' {{Icon|Soulsofthedamnedicon.png}} projectiles are very RNG-dependent, being especially inconsistent before taking the 2 '''End Nodes'''.
 
 ===Is '''Hank''' good?===
-No. Aside from ultra-early game [[Campaign]] and [[Expedition]] teams (before unlocking [[Elaine]] {{Icon|Elaine Icon.png}} or [[Garp]] {{Icon|Garp Icon.png}}), he has practically zero uses.
+No. Aside from ultra-early game '''[[Campaign]]''' and '''[[Expedition]]''' teams (before unlocking '''[[Elaine]]''' {{Icon|Elaine Icon.png}} or '''[[Garp]]''' {{Icon|Garp Icon.png}}), he has practically zero uses.
 
 ===Is '''Soulbringer Hank''' good?===
-Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in [[Expedition]] for [[Expedition#Galatine Stall|Galatine Stalling]].
+Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''CC''' in the early game and is also massively useful in '''[[Expedition]]''' for [[Expedition#Galatine Stall|'''Galatine Stalling''']].
 
 ===Recommended Path===
 ====Hank====
