@@ -69,7 +69,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 
 [[File:BoltaCTION.png|32px]] '''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by <span style=color:#fbe704;">2.50</span> units (base <span style=color:#fbe704;">0.50</span>) on impact.<br>
 [[File:Tacticalinsighticon.png|32px]] '''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every <span style=color:#fbe704;">1</span> enemies (base <span style=color:#fbe704;">10</span>) on the battlefield, up to a maximum of <span style=color:#fbe704;">6</span> projectiles.<br>
-[[File:Soulsofthedamnedicon.png|32px]] '''Souls Of The Damned''' - ''Passive'' - Whenever '''Hank''' shoots, <span style=color:#fbe704;">8</span> <span style=color:#01ffff;">piercing</span> projectiles (base <span style=color:#fbe704;">4</span>) erupt from the ground, critically striking enemies for <span style=color:#fbe704;">10%</span> <span style=color:#ff0000;">of your critical damage</span>, and '''knocking''' them '''up''' for <span style=color:#fbe704;">0.5s</span>. '''NOTE''' ''This ability is available '''ONLY''' after unlocking '''Hank's''' evolution.''<br>
+[[File:Soulsofthedamnedicon.png|32px]] '''Souls Of The Damned''' - ''Passive'' - Whenever '''Hank''' shoots, <span style=color:#fbe704;">8</span> <span style=color:#01ffff;">piercing</span> projectiles (base <span style=color:#fbe704;">4</span>) erupt from the ground, critically striking enemies for <span style=color:#fbe704;">10%</span> <span style=color:#ff0000;">'''of your critical damage'''</span>, and '''knocking''' them '''up''' for <span style=color:#fbe704;">0.5s</span>. '''NOTE''' ''This ability is available '''ONLY''' after unlocking '''Hank's''' evolution.''<br>
 
 ===Skills===
 <details>
@@ -81,7 +81,6 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 
 ====Soulbringer Hank====
 Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by an <span style=color:#fbe704;">x3</span> damage node.
-
 
 ==Strategies==
 [[File:Hank Evolution shop.png|thumb|right|800px|'''Hank's''' evolution quest, purchasable in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}]]
@@ -95,9 +94,9 @@ To use the following strategy, you '''MUST''' take the '''middle''' <span style=
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
 *Find a '''Dino''' {{Icon|Dino Icon.png}} / '''Frosk''' {{Icon|Frosk Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">critical damage</span> but do help with '''Crowd Control''' can help with that.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">'''critical damage'''</span> but do help with '''Crowd Control''' can help with that.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~15-30 minutes until the quest is complete, depending on the mob you decided to use.
-'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">critical damage</span> in the specified circumstances.
+'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">'''critical damage'''</span> in the specified circumstances.
 <br>
 With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}.
 
