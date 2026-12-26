@@ -1,0 +1,57 @@
+
+This a guide for formatting and writing wiki pages. Make sure you read this guide fully and abide by it, else your contributions may be edited over or even removed.
+
+===Before you start===
+
+Whether you're new or experienced, please contact the wiki administrators before you start editing, as they will help you make whatever you want to make, while also assessing your knowledge of the topic you want to talk about.
+To contact the wiki administrators, join the [https://discord.com/invite/rTnST57tuW| official Days Bygone discord server] and ping one of the wiki helpers, preferably "death9208". '''Before posting anything, make sure you send it to the wiki administrators for review.'''
+
+===Templates===
+
+There are two main templates currently in use in the wiki:
+
+[[Template:Icon|The Icon template]] - used for every icon in the wiki, usually to add visual context to an item (for example, the critical damage rune {{Icon|CriticalDamage_Rune.png}}). Do not use this for full screen images.
+
+[[Template:Infobox|The infobox template]] - used at the start of pages revolving around an area (See [[Cyber]], [[Wasteland]], or [[Dark]]).
+
+Note we also have [[Template:MultiInfobox|The Multi infobox template]] that you can see in [[Runes]], but that one will be remade in the future due it currently being a mess.
+
+Make sure you read the documentation of the templates to see how you can use them, as well as review existing wiki content using these templates to see how they're being used.
+
+==Formatting==
+
+Note the following sections will '''NOT''' explain how to accomplish all of the things below; most of this information can be copied over from other wiki pages that follow the same formula.
+
+===Usage of AI===
+
+Please do '''NOT''' use AI to write content pages as it will be wrong and will lead to the content getting removed. If you do decide to use AI to do stuff like styling elements or creating tables, make sure to proof read everything it does and make sure it's being doe properly.
+
+===Styling===
+
+Some text needs to have different colors using css styling, including but not limited to: the rarities <span class="common-gradient"> Common </span>, <span class="rare-gradient"> Rare </span>, <span class="epic-gradient"> Epic </span>, <span class="legendary-gradient"> Legendary </span> for heroes and weapons; <span class="gold-gradient"> Gold </span>, <span style="color: #ff00ff;">'''Elixir'''</span>, <span style="color: #00EC00;">'''Health'''</span>, <span style="color: #0066FF;">'''Mana'''</span>, <span style="color: #FF00FF;">'''Current% health'''</span>,<span style="color: #FF0000;">'''Max% health'''</span>, and more. For the most part, if it has a color in game, it should also have on in the wiki. 
+
+===File Names===
+
+Most files currently have rather inconsistent naming; they're all named in PascalCase, but some end in _Icon, while others end in suffixes explaining what they are, such as _Pet or _Skill. use the search function to search for files by writing "File:" at the start. 
+
+===Tables===
+
+Almost all info pages should have a table to categorize something, whether it is a list of all [[Skills]] or [[Weapons]] in game, or even a table for a hero's skins. Tables, unless really essential to the page or really tiny, should be made collapsible using the summary and details HTML headers.
+
+===Info first, Strategy later===
+
+Just like the name implies, start by talking about factual and verifiable information (for example, "Elixir Mastery {{Icon|ElixirMastery_Skill.png}} increases <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}}") first, then later in the page, under a strategy header, mention strategies that a player should follow (for example, "You should level Elixir Mastery {{Icon|ElixirMastery_Skill.png}} before the other skills"). 
+Make sure that you can get your point across clearly in the strategy guides, without accidentally misleading other players who may follow your advice, and try to explain edge cases to a degree where it makes sense, like explaining what to do if you don't have Elixir Mastery {{Icon|ElixirMastery_Skill.png}} discovered yet.
+
+===Does this topic deserve it's own page?===
+
+For resources such as <span style="color: #ff00ff;">'''Elixir'''</span> {{Icon|Elixir_Resource.png}} and <span class="gold-gradient"> Gold </span>, explain them in relevant pages such as [[Rewinds]] and [[Stats]] inside headers, make a page, and place a redirect inside the page to a header where the resource is being explained.
+
+For niche topics such as challenge runs, in game trivia, or stuff not clearly game related, consult the wiki administrators.
+
+===Additional notes===
+Do not use abbreviations in the wiki such as calling Elixir Mastery {{Icon|ElixirMastery_Skill.png}} EM, but do explain them in the page if they exist; a good place to do would be in a table.
+
+==The Roadmap==
+
+Although it hasn't been made yet, the [[Roadmap]] is a wiki page listing wiki pages that need to be worked on, with varying levels of difficulty and urgenty for each page. If a page is not on the roadmap, that means it's not important enough to be added yet.
