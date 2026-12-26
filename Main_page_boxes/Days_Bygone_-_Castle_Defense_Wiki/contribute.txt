@@ -1,5 +1,5 @@
 {{Main page box/start
-| title = How can I write a proper wiki page?
+| title = Contribute to the Wiki
 }}
 This a guide for formatting and writing wiki pages. Make sure you read this guide fully and abide by it, else your contributions may be edited over or even removed.
 
