@@ -1,0 +1,32 @@
+==Info==
+
+This page serves as a Roadmap for the Days Bygone - Castle Defense '''wiki'''. It is NOT related to any in game roadmaps posted on the game's discord.
+
+
+The wiki is a work in progress project, with a lot of crucial content still missing from it. This page exists to note all missing content and categorize it by their urgency. While all wiki work is highly appreciated and helps us grow the project, it is recommended to try and follow the roadmap so that we can get important information available on it as soon as possible.
+
+
+Each page listed here will have some personal notes attached to it, including important things to keep in mind if you wish to work on the page, and how difficult it would be to write ([[Skills]] for example required a lot of writing due to it having a lot of exceptions and unorthodox strategies meant for certain people, while something like [[Walls]] doesn't require as much game knowledge).
+
+Lastly, the Urgency of a page dictates how much of a priority it should be. <span style="color: #FF0000;">'''Urgent'''</span> pages should be worked on first, followed by <span style="color: #FB6400;">'''Somewhat Urgent'''</span> pages, <span style="color: #EE7F00;">'''Moderate'''</span> pages, <span style="color: #FDBA00;">'''Not Very Urgent'''</span> pages and lastly <span style="color: #FFEB00;">'''Not Urgent'''</span> pages. Pages considered to be complete would be marked as <span style="color: #00EC00;">'''Done'''</span>. As said above, you're not forced to work on pages in this order and all work is appreciated, but note this is the recommended order.
+
+{|class="wikitable"
+|+ The book of heroes
+|-
+! Page Name !! Urgency Level !! Notes
+|-
+| [[Tristan]] {{icon|Tristan Icon.png}} || <span style="color: #FFEB00;">'''Not Urgent'''</span> || The page itself needs some rewording and reformatting to better match the existing [[Book of Heroes]] style, and it contains Em dashes, but is not a priority due to not being about a very important hero.
+|-
+| [[Hank]] {{icon|Hank Icon.png}} / [[Soulbringer Hank]] {{icon|Soulbringer Hank Icon.png}} || <span style="color: #00EC00;">'''Done'''</span> || This page is currently complete.
+|-
+| [[Paul]] {{icon|Paul Icon.png}} / [[Saul]] {{icon|Saul Icon.png}} || <span style="color: #EE7F00;">'''Moderate'''</span> || This page requires some reformatting and deletion of outdated wiki practices, marked as <span style="color: #EE7F00;">'''Moderate'''</span> because Paul/Saul is a relatively important hero.
+|-
+| [[Gwen]] {{icon|Gwen Icon.png}} || <span style="color: #FB6400;">'''Somewhat Urgent'''</span> || This page hasn't been made yet. The strategy revolving around Gwen in [[Cyber]] needs to be mentioned in this page.
+|-
+| [[Job]] {{icon|Job Icon.png}} / [[Job Stormborn]] {{icon|Job Stormborn Icon.png}} || <span style="color: #FB6400;">'''Somewhat Urgent'''</span> || This page hasn't been made yet. This page needs to mention Job Stormborn's evolution being useful for those who use the [[World Tree/Conjurer|Conjurer]] playstyle.
+|- 
+| [[Fred]] {{icon|Fred Icon.png}} / [[Siegfried]] {{icon|Siegfried Icon.png}} || <span style="color: #FB6400;">'''Somewhat Urgent'''</span> || This page has some outdated and wrong information in it, is missing a lot of information, and needs to be reformatted. The Siegfried page needs to be a redirect to the [[Fred]] page.
+|- 
+| [[Arthur]] {{icon|Arthur Icon.png}} / [[Arthur Pendragon]] {{icon|Arthur Pendragon Icon.png}} || <span style="color: #EE7F00;">'''Moderate'''</span> || Most of the info about Arthur is fine, but there is no mention of Arthur Pendragon. Needs some punctuation.
+|-
+|}
