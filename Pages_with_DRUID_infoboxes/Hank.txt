@@ -83,8 +83,8 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0.25s</span> cooldown reduction node at the end of his '''middle path''' alongside the two new <span style=color:#fbe704;">+2</span> '''Souls Of The Damned''' projectile '''End Nodes''', preceded by an <span style=color:#fbe704;">x3</span> damage node.
 
 ==Strategies==
-[[File:Hank Evolution shop.png|thumb|right|800px|'''Hank's''' evolution quest, purchasable in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}]]
-[[File:Hank Evolution Quest.png|thumb|right|400px|'''Hank's''' quest in the evolution quest section [[File:Evolution quest icon.png|32px]]]]
+[[File:Hank Evolution shop.png|thumb|right|800px|'''Hank's''' evolution quest, purchasable in the [[Store|'''Friendship Store''']] {{Icon|Amity_Resource.png}}]]
+[[File:Hank Evolution Quest.png|thumb|right|400px|'''Hank's''' quest in the '''evolution quest''' section [[File:Evolution quest icon.png|32px]]]]
 It is usually recommended to place '''Hank''' or '''Soulbringer Hank''' in '''slot 1''' (the topmost slot), although all three '''top''' slots are generally fine and do not cause targeting issues.
 ===Evolution Quest===
 To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|'''Friendship Store''']].<br>
