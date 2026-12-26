@@ -87,18 +87,18 @@ Once ''evolved'', '''Soulbringer Hank''' unlocks a <span style=color:#fbe704;">0
 [[File:Hank Evolution Quest.png|thumb|right|400px|'''Hank's''' quest in the evolution quest section [[File:Evolution quest icon.png|32px]]]]
 It is usually recommended to place '''Hank''' or '''Soulbringer Hank''' in '''slot 1''' (the topmost slot), although all three '''top''' slots are generally fine and do not cause targeting issues.
 ===Evolution Quest===
-To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|Friendship Store]].<br>
+To evolve '''Hank''' into '''Soulbringer Hank''', you must purchase his evolution quest in the [[Store|'''Friendship Store''']].<br>
 You can do this after gathering 300 Amity {{Icon|Amity_Resource.png}} and ascending '''Hank''' to 5 {{Icon|StarGold Resource.png}}.<br>
 Once the purchase has been confirmed, you should be able to view the quest in the new evolution quest section {{icon|Evolution quest icon.png}}, accessible through the normal quest menu.
 To use the following strategy, you '''MUST''' take the '''middle''' <span style=color:#01ffff;">'''+piercing'''</span> node.
-*Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
+*Equip '''Hank''' {{Icon|Hank Icon.png}} and '''[[Dash]]''' {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
-*Find a '''Dino''' {{Icon|Dino Icon.png}} or '''Frosk''' {{Icon|Frosk Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You might need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">'''critical damage'''</span> but do help with '''Crowd Control''' can help with that.
+*Find a '''Dino''' {{Icon|Dino Icon.png}} or '''Frosk''' {{Icon|Frosk Icon.png}} '''[[Dungeon]]''' floor where '''[[Dash]]''' {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You might need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like '''[[Garp]]''' {{Icon|Garp Icon.png}} and '''[[Elaine]]''' {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">'''critical damage'''</span> but do help with '''Crowd Control''' can help with that.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~15-30 minutes until the quest is complete, depending on the mob you decided to use.
-'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">'''critical damage'''</span> in the specified circumstances.
+'''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like [[Spells#tier1|'''Gust''']] {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">'''critical damage'''</span> in the specified circumstances.
 <br>
-With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|Friendship Store]] {{Icon|Amity_Resource.png}}.
+With that, you should unlock '''Soulbringer Hank''' and now also have the option to purchase [[Greg|'''Greg's''']] {{Icon|Greg Icon.png}} evolution, [[Greg|'''Ser Gregor''']] {{Icon|Ser Gregor Icon.png}} in the [[Store|'''Friendship Store''']] {{Icon|Amity_Resource.png}}.
 
 === <span style="color:#00ff88;">Pros</span> ===
 *<span class="common-gradient"> Common </span> hero, so you will gain copies naturally in the [[hero summoning#banners|'''New Age, Classic''' and '''rate-up banners''']].
