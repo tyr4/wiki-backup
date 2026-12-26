@@ -25,15 +25,16 @@
 }}
 
 '''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
-He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} if Hank is ascended up to at least 5 {{Icon|StarGold Resource.png}}.<br>
+He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} if '''Hank''' is ascended up to at least 5 {{Icon|StarGold Resource.png}}.<br>
 == Abilities and Skills ==
 
 === Abilities ===
-Hank has two abilities by default being '''Bolt Action''' and '''Tactical Insight'''. After evolving to Soulbringer Hank, it gains the ability '''Souls Of The Damned'''.
+'''Hank''' has two abilities by default: '''Bolt Action''' and '''Tactical Insight'''. After evolving to Soulbringer Hank, it gains the ability '''Souls Of The Damned'''.
 
 [[File:BoltaCTION.png|32px]] '''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by <span style=color:#fbe704;">2.50</span> units (base <span style=color:#fbe704;">0.50</span>) on impact.<br>
 [[File:Tacticalinsighticon.png|32px]] '''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every <span style=color:#fbe704;">1</span> enemies (base <span style=color:#fbe704;">10</span>) on the battlefield, up to a maximum of <span style=color:#fbe704;">6</span> projectiles.<br>
 [[File:Soulsofthedamnedicon.png|32px]] '''Souls Of The Damned''' - ''Passive'' - Whenever '''Hank''' shoots, <span style=color:#fbe704;">8</span> <span style=color:#01ffff;">piercing</span> projectiles (base <span style=color:#fbe704;">4</span>) erupt from the ground, critically striking enemies for <span style=color:#fbe704;">10%</span> <span style=color:#ff0000;">of your critical damage</span>, and '''knocking''' them '''up''' for <span style=color:#fbe704;">0.5s</span>. '''NOTE''' ''This ability is available '''ONLY''' after unlocking '''Hank's''' evolution.''<br>
+
 ===Skills===
 <details>
 <summary> Skill Tree </summary>
