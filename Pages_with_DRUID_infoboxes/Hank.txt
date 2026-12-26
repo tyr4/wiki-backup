@@ -26,6 +26,41 @@
 
 '''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the New Age and Classic banners]] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
 He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|Friendship Store]] at the cost of 300 Amity {{Icon|Amity_Resource.png}} if '''Hank''' is ascended up to at least 5 {{Icon|StarGold Resource.png}}.<br>
+
+== Lore ==
+<details> 
+<summary> Lore </summary>
+{| style="width:35%; vertical-align:top;"
+| style="width:50%; vertical-align:top;" |
+{| class="wikitable" style="width:100%;"
+! <span style="font-size:180%; font-weight:bold;">Hank</span>
+|-
+| '''Hank''' hasn't been much of a fighter his entire life. He had only wanted to live a simple life.
+|-
+| One day, '''Hank''' was forced to take up arms in order to defend his village against the Humans.
+|-
+| However, before the Humans even came, '''Hank''' defected and fled from his village with only a crossbow to fend for himself.
+|}
+| style="width:50%; vertical-align:top;" |
+{| class="wikitable" style="width:100%;"
+! <span style="font-size:180%; font-weight:bold;">Soulbringer Hank</span>
+|-
+| After the downfall of his village, '''Hank''' ran into a balding old man and the two decided to group up, becoming very good friends.
+|-
+| Years go by and on one rainy day, they were approached by a friendly man looking to recruit groups into his network. '''Hank''' did not know this man but somehow, the man knew him all too well. The man knew about '''Hank's''' village, and what happened to his people.
+|-
+| Before the attack, his brother, Walt, betrayed his kind and made a deal with the Slayer so '''Hank''' would be spared from the ensuing genocide. It did not matter that '''Hank''' fled for his life. The Slayer would've hunted him down regardless, if not for Walt.
+|-
+| '''Hank''' had always tried not to think about what happened to his village after he fled, but upon listening to the cold hard truth that his people had been wiped out, he broke down and went into a spiral.
+|-
+| By the time the rain cleared up and the sun shone down, '''Hank''' had fully regained his memories and his mind, for the first time in a long time, was finally clear.
+|-
+| '''Hank''' now remembers everything. It wasn't that he wasn't much of a fighter. It was that he was too strong, and an incident with Walt when they were young caused '''Hank''' to unconsciously suppress himself ever since. Had '''Hank''' stayed behind to defend his village, they would've stood a chance.
+|-
+| '''Hank''' now realizes what he has to do, but it is a journey he has to set out on alone.
+|}
+|}
+
 == Abilities and Skills ==
 
 === Abilities ===
@@ -118,39 +153,6 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 =====[[Void|Void]]=====
 '''Soulbringer Hank''' is '''NOT''' recommended for use in [[Void|'''Void''']], as although he can help [[Morgan Le Fay|Morgana]] {{icon|MorganLeFay_Icon.png}} gain Fae stacks and '''CC''' '''void boars''' before they '''enrage''' as well as '''Void Dragons''', he is vastly outclassed at this stage of the game in both '''crowd control''' and '''stacking''' capability.
 
-== Lore ==
-<details> 
-<summary> Lore </summary>
-{| style="width:35%; vertical-align:top;"
-| style="width:50%; vertical-align:top;" |
-{| class="wikitable" style="width:100%;"
-! <span style="font-size:180%; font-weight:bold;">Hank</span>
-|-
-| '''Hank''' hasn't been much of a fighter his entire life. He had only wanted to live a simple life.
-|-
-| One day, '''Hank''' was forced to take up arms in order to defend his village against the Humans.
-|-
-| However, before the Humans even came, '''Hank''' defected and fled from his village with only a crossbow to fend for himself.
-|}
-| style="width:50%; vertical-align:top;" |
-{| class="wikitable" style="width:100%;"
-! <span style="font-size:180%; font-weight:bold;">Soulbringer Hank</span>
-|-
-| After the downfall of his village, '''Hank''' ran into a balding old man and the two decided to group up, becoming very good friends.
-|-
-| Years go by and on one rainy day, they were approached by a friendly man looking to recruit groups into his network. '''Hank''' did not know this man but somehow, the man knew him all too well. The man knew about '''Hank's''' village, and what happened to his people.
-|-
-| Before the attack, his brother, Walt, betrayed his kind and made a deal with the Slayer so '''Hank''' would be spared from the ensuing genocide. It did not matter that '''Hank''' fled for his life. The Slayer would've hunted him down regardless, if not for Walt.
-|-
-| '''Hank''' had always tried not to think about what happened to his village after he fled, but upon listening to the cold hard truth that his people had been wiped out, he broke down and went into a spiral.
-|-
-| By the time the rain cleared up and the sun shone down, '''Hank''' had fully regained his memories and his mind, for the first time in a long time, was finally clear.
-|-
-| '''Hank''' now remembers everything. It wasn't that he wasn't much of a fighter. It was that he was too strong, and an incident with Walt when they were young caused '''Hank''' to unconsciously suppress himself ever since. Had '''Hank''' stayed behind to defend his village, they would've stood a chance.
-|-
-| '''Hank''' now realizes what he has to do, but it is a journey he has to set out on alone.
-|}
-|}
 
 </details>
 
