@@ -94,7 +94,7 @@ To use the following strategy, you '''MUST''' take the '''middle''' <span style=
 *Equip '''Hank''' {{Icon|Hank Icon.png}} and [[Dash]] {{Icon|Dash Icon.png}}
 *Equip '''Tornado''' {{Icon|Tornado Icon.png}}
 *Find a '''Dino''' {{Icon|Dino Icon.png}} or '''Frosk''' {{Icon|Frosk Icon.png}} [[Dungeon]] floor where [[Dash]] {{Icon|Dash Icon.png}} can one-shot '''Sieges''' but not '''small mobs'''.
-*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You may also need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">'''critical damage'''</span> but do help with '''Crowd Control''' can help with that.
+*Use '''Tornado''' {{Icon|Tornado Icon.png}} until you reach the mob cap of 400, all '''Sieges''' are dead and the '''small mobs''' are tightly grouped together. If you're performing the strategy against '''Frosks''' {{Icon|Frosk Icon.png}}, You might need to cast Revelation {{Icon|Revelation Icon.png}} and other slow spells in order to have everything under control. Heroes like [[Garp]] {{Icon|Garp Icon.png}} and [[Elaine]] {{Icon|Elaine Icon.png}} who do not deal <span style=color:#ff0000;">'''critical damage'''</span> but do help with '''Crowd Control''' can help with that.
 *Disable [[Shop#Essential|'''AFK Assist''']] if you purchased it and let '''Hank''' {{Icon|Hank Icon.png}} '''knock back''' the small mobs for ~15-30 minutes until the quest is complete, depending on the mob you decided to use.
 '''NOTE''' Depending on '''Hank's''' ascension {{Icon|StarGold Resource.png}} and the nodes you picked, you '''may''' occasionally need to attack with your weapon, use a different <span style="color: #6D9794;">'''Wind'''</span> spell like '''Gust''' {{Icon|Gust Icon.png}} or equip another crowd control hero that does '''NOT''' deal <span style=color:#ff0000;">'''critical damage'''</span> in the specified circumstances.
 <br>
@@ -118,11 +118,10 @@ Yes. '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}} is decent as '''C
 
 ===Recommended Path===
 ====Hank====
-The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">piercing</span> node, greatly increasing his area of effect, followed by either of the other two paths as they are ''identical''.<br>
+The best path for '''Hank''' is to go for the '''middle''' <span style=color:#01ffff;">'''piercing'''</span> node, greatly increasing his area of effect, followed by either of the other two paths as they are ''identical''.<br>
 
 ====Soulbringer Hank====
 Once you unlock '''Soulbringer Hank''', the option to perform a free '''Skill Tree Reset''' appears. This will refund all your catalysts, allowing you to go for the '''Middle''' path, after which you can either follow the '''Top''' or '''Bottom''' '''End Node''' path as the Skill Tree remains symmetrical.
-
 
 ===Teams===
 =====[[Campaign]]=====
@@ -134,7 +133,7 @@ It is '''NOT''' recommended to use '''Hank''' or '''Soulbringer Hank''' for rewi
 
 =====[[Expedition|Expedition]]=====
 {{Icon|Soulbringer Hank Icon.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}{{Icon|Generic Hero.png}}<br>
-'''Hank''' provides mediocre '''CC''' in [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">orbitals</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}} or [[Garp]] {{Icon|Garp Icon.png}} . '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}}, on the other hand, is a core slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team, as well as [[Expedition]] teams as soon as you unlock him. The only exceptions are [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game [[expedition#galatine_stall|Galatine Stalling]] teams which swap him for an additional '''stacker'''. He is also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">Polymorphs</span>]].
+'''Hank''' provides mediocre '''CC''' in [[Expedition|Expedition]] as his projectiles get absorbed by <span style=color:#dd4b21;">'''orbitals'''</span>, becoming obsolete as soon as you unlock [[Elaine]] {{Icon|Elaine Icon.png}} or [[Garp]] {{Icon|Garp Icon.png}} . '''Soulbringer Hank''' {{Icon|Soulbringer Hank Icon.png}}, on the other hand, is a core slot in any AFK [[Expedition#galatine_stall|Galatine Stall]] team, as well as [[Expedition]] teams as soon as you unlock him. The only exceptions are [[Abel]] {{Icon|Abel Icon.png}} [[Expedition#Nightmare|Nightmares]] and late game [[expedition#galatine_stall|Galatine Stalling]] teams which swap him for an additional '''stacker'''. He is also highly useful to the [[expedition#polymorph strat|Polymorph strat]], allowing you to conserve your mana for multiple [[Spells#Tier_4_Spells|<span style=color:#5f5e5f;">'''Polymorphs'''</span>]].
 
 =====[[Hunt|Hunt]]=====
 '''Hank''' is useless as all [[enemies#hunt|Hunt enemies]] are '''knockback''' immune. While all non-'''boss''' [[enemies#hunt|Hunt enemies]] can be '''knocked up''', all [[enemies#hunt|Hunt bosses]] are immune to '''knock up''', meaning '''Soulbringer Hank''' is useless against them. '''Soulbringer Hank''' can be used for the first few [[Hunt#tiers|Hunt tiers]], but will generally be outclassed by proper '''crowd control''' options rather quickly.
