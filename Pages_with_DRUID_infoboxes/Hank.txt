@@ -29,7 +29,7 @@ He can later be evolved into '''Soulbringer Hank''' by completing his evolution 
 == Abilities and Skills ==
 
 === Abilities ===
-'''Hank''' has two abilities by default: '''Bolt Action''' and '''Tactical Insight'''. After evolving to Soulbringer Hank, it gains the ability '''Souls Of The Damned'''.
+'''Hank''' has two abilities by default: '''Bolt Action''' and '''Tactical Insight'''. After evolving to '''Soulbringer Hank''', he gains the ability '''Souls Of The Damned'''.
 
 [[File:BoltaCTION.png|32px]] '''Bolt Action''' - ''Attack'' - '''Hank's''' projectiles knock enemies back by <span style=color:#fbe704;">2.50</span> units (base <span style=color:#fbe704;">0.50</span>) on impact.<br>
 [[File:Tacticalinsighticon.png|32px]] '''Tactical Insight''' - ''Conditional'' - '''Hank''' shoots an additional projectile for every <span style=color:#fbe704;">1</span> enemies (base <span style=color:#fbe704;">10</span>) on the battlefield, up to a maximum of <span style=color:#fbe704;">6</span> projectiles.<br>
