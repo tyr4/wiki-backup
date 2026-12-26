@@ -24,7 +24,7 @@
 |Stats (Base / Maxed / Maxed+)=Damage,Attack Speed
 }}
 
-'''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the '''New Age''' and '''Classic''' '''banners''']] and can be summoned with Tickets {{Icon|Ticket_Resource.png}}. <br>
+'''Hank''' is one of 6 <span class="common-gradient"> Common </span> heroes available from the very start of the game. He is obtainable in [[hero summoning#banners|both the '''New Age''' and '''Classic''' '''banners''']] and can be summoned with [[Resources|'''Tickets''']] {{Icon|Ticket_Resource.png}}. <br>
 He can later be evolved into '''Soulbringer Hank''' by completing his evolution quest, which can be purchased in the [[Store|'''Friendship Store''']] at the cost of 300 Amity {{Icon|Amity_Resource.png}} if '''Hank''' is ascended up to at least 5 {{Icon|StarGold Resource.png}}.<br>
 
 == Lore ==
